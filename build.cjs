@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path');
 let html=fs.readFileSync(path.join(__dirname,'base','index_base.html'),'utf8');
 // v48: sprite tangan (2,7 MB base64) tidak dipakai lagi — UI sudah flat/vector.
-const parts=['v47_hand','v24','v25','v26','v27','v28','v29','v33','v35','v37','v39_data','v39','v40','v42','v43','v44','v45','v46','v47_hook','materi_data','v48_clean','v49_interactive','v50_mobile','v52_play','v53_premium','v54_cat','v55_lab','v56_sim','v57_icons','v58_narrator','v58_theme','v60_bg','v61_fullscreen'].map(n=>{let t=fs.readFileSync(path.join(__dirname,'src',n+'.js'),'utf8');
+const parts=['v47_hand','v24','v25','v26','v27','v28','v29','v33','v35','v37','v39_data','v39','v40','v42','v43','v44','v45','v46','v47_hook','materi_data','v48_clean','v49_interactive','v50_mobile','v52_play','v53_premium','v54_cat','v55_lab','v56_sim','v57_icons','v58_narrator','v58_theme','v60_bg','v61_fullscreen','v62_feedback'].map(n=>{let t=fs.readFileSync(path.join(__dirname,'src',n+'.js'),'utf8');
  if(n==='v28'){const m=fs.readFileSync(path.join(__dirname,'src','v46_menu.js'),'utf8'),i=t.lastIndexOf('})();');if(i<0)throw new Error('v28 tanpa penutup');t=t.slice(0,i)+m+'\n'+t.slice(i)}
  return t});
 let block=parts.map(p=>'<script>\n'+p+'\n</script>\n').join('');

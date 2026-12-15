@@ -37,7 +37,7 @@
  {const f0=fail;fail=function(){f0.apply(this,arguments);if(cur!=='play'||done)return;const n=now();if(n-C.start<2.3)return;C.failT=n;C.mood='fail';C.moodT=n;
    const H3=['Ups! Coba lagi ya!','Hampir! Aku bantu lihat…','Tenang, kita coba bareng!'];sayIt(H3[(Math.random()*3)|0],3.6)}}
  {const w0=win;win=function(){w0.apply(this,arguments);if(cur!=='play')return;C.mood='win';C.moodT=now();C.cheerT=now();
-   C.tx=clampX(W*.16);C.ty=H-6;sayIt('Yeay! Kamu hebat!',4)}}
+   C.tx=clampX(W*.16);C.ty=H-6;sayIt('Yeay! Kamu hebat!'+((L.insight&&!/^Pelan-pelan/i.test(L.insight))?' '+String(L.insight).trim():''),4)}}
  {const sd=startLevel;startLevel=function(){sd.apply(this,arguments);if(!L)return;
    C.start=now();C.mood='enter';C.moodT=C.start;C.x=-60;C.y=H-8;C.down=false;C.px=W*.8;C.py=H*.5;C.idleSaid=0;C.lastTouch=C.start;
    const h=home();C.tx=h.x;C.ty=h.y;C.vx=C.vy=0;

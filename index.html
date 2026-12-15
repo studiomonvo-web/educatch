@@ -6220,7 +6220,7 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
  {const f0=fail;fail=function(){f0.apply(this,arguments);if(cur!=='play'||done)return;const n=now();if(n-C.start<2.3)return;C.failT=n;C.mood='fail';C.moodT=n;
    const H3=['Ups! Coba lagi ya!','Hampir! Aku bantu lihat…','Tenang, kita coba bareng!'];sayIt(H3[(Math.random()*3)|0],3.6)}}
  {const w0=win;win=function(){w0.apply(this,arguments);if(cur!=='play')return;C.mood='win';C.moodT=now();C.cheerT=now();
-   C.tx=clampX(W*.16);C.ty=H-6;sayIt('Yeay! Kamu hebat!',4)}}
+   C.tx=clampX(W*.16);C.ty=H-6;sayIt('Yeay! Kamu hebat!'+((L.insight&&!/^Pelan-pelan/i.test(L.insight))?' '+String(L.insight).trim():''),4)}}
  {const sd=startLevel;startLevel=function(){sd.apply(this,arguments);if(!L)return;
    C.start=now();C.mood='enter';C.moodT=C.start;C.x=-60;C.y=H-8;C.down=false;C.px=W*.8;C.py=H*.5;C.idleSaid=0;C.lastTouch=C.start;
    const h=home();C.tx=h.x;C.ty=h.y;C.vx=C.vy=0;
@@ -7296,6 +7296,43 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
   setTimeout(()=>{fitCss();try{window.dispatchEvent(new Event('resize'))}catch(e){}},40);
  });
  document.addEventListener('fullscreenerror',()=>{busy=false});
+})();
+
+</script>
+<script>
+// ===== v62: ADAPTER FEEDBACK & HINT — tanpa mengubah layout atau data bank soal =====
+// Data lama ±1.205 level menyimpan pola bocor jawaban pada L.e ("... Jawabannya: X. Baca lagi pelan-pelan ya.")
+// dan L.h ("Jawabannya diawali ..."). Adapter ini membersihkannya saat level mulai:
+//  feedback salah -> penjelasan konsep (insight) atau panduan proses,
+//  hint bocor   -> petunjuk proses bertahap (baca soal -> kata kunci -> ingat materi).
+// Kontrak data LV tetap; tidak ada UI/panel baru. Diverifikasi tools/validate_bank.cjs.
+(()=>{
+ const PH=[
+  'Baca soalnya pelan-pelan dari awal sampai akhir.',
+  'Cari kata kuncinya pada soal, lalu periksa pilihanmu satu per satu.'
+ ];
+ const genericIns=s=>!s||/^Pelan-pelan/i.test(s)||s==='Seret hurufnya berurutan dari kiri ke kanan.'||s.length<12;
+ const s0=startLevel;
+ startLevel=function(){
+  s0.apply(this,arguments);
+  if(!L)return;
+  try{
+   const ans=L.c&&L.c.a!=null?String(L.c.a):'';
+   if(typeof L.e==='string'&&/Jawabannya\s*:/i.test(L.e)){
+    const ins=String(L.insight||'').replace(/\s+/g,' ').trim();
+    L.e=genericIns(ins)
+     ?'Belum tepat. Baca soalnya pelan-pelan, cari kata kuncinya, lalu coba lagi ya!'
+     :'Belum tepat. '+ins;
+   }
+   if(Array.isArray(L.h))L.h=L.h.map((h,i)=>{
+    const s=String(h||'');
+    const leak=/diawali/i.test(s)||(/jawab/i.test(s)&&ans&&s.includes(ans));
+    if(!leak)return s;
+    if(i===2&&L.t)return 'Ingat materinya: '+L.t+'. Pakai itu untuk memeriksa pilihanmu.';
+    return PH[Math.min(i,PH.length-1)];
+   });
+  }catch(e){}
+ };
 })();
 
 </script>
