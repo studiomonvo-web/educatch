@@ -1,0 +1,3456 @@
+[
+ {
+  "id": "TKB-001",
+  "grade": "TK B",
+  "level": 1,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "menghitung benda 1–10",
+  "difficulty": 1,
+  "module": "count",
+  "locale": {
+   "id": {
+    "prompt": "Masukkan 5 apel ke keranjang!"
+   }
+  },
+  "config": {
+   "n": 5,
+   "f": 0,
+   "x": 2
+  },
+  "hints": [
+   "Hitung satu-satu sambil menunjuk.",
+   "Cari buah yang jenisnya sama dengan gambar.",
+   "Berhenti setelah jumlahnya tepat."
+  ],
+  "explainOnFail": "Hitung satu-satu sampai 5 apel. Buah lain jangan dimasukkan.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"menghitung benda 1–10\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"menghitung benda 1–10\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menghitung benda 1–10\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-002",
+  "grade": "TK B",
+  "level": 2,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal lambang angka 1–10",
+  "difficulty": 1,
+  "module": "count",
+  "locale": {
+   "id": {
+    "prompt": "Masukkan 6 pir ke keranjang!"
+   }
+  },
+  "config": {
+   "n": 6,
+   "f": 1,
+   "x": 3
+  },
+  "hints": [
+   "Hitung satu-satu sambil menunjuk.",
+   "Cari buah yang jenisnya sama dengan gambar.",
+   "Berhenti setelah jumlahnya tepat."
+  ],
+  "explainOnFail": "Hitung satu-satu sampai 6 pir. Buah lain jangan dimasukkan.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"mengenal lambang angka 1–10\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengenal lambang angka 1–10\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal lambang angka 1–10\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-003",
+  "grade": "TK B",
+  "level": 3,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "membandingkan jumlah",
+  "difficulty": 1,
+  "module": "count",
+  "locale": {
+   "id": {
+    "prompt": "Masukkan 10 pir ke keranjang!"
+   }
+  },
+  "config": {
+   "n": 10,
+   "f": 1,
+   "x": 3
+  },
+  "hints": [
+   "Hitung satu-satu sambil menunjuk.",
+   "Cari buah yang jenisnya sama dengan gambar.",
+   "Berhenti setelah jumlahnya tepat."
+  ],
+  "explainOnFail": "Hitung satu-satu sampai 10 pir. Buah lain jangan dimasukkan.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"membandingkan jumlah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"membandingkan jumlah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membandingkan jumlah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-004",
+  "grade": "TK B",
+  "level": 4,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "pola AB dan ABB",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pola ABAB: apel, jeruk, apel, jeruk, berikutnya…",
+   "a": "Apel",
+   "o": [
+    "Pisang",
+    "Apel",
+    "Jeruk"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Pola ABAB: apel, jeruk, apel, jeruk, berikutnya… Jawabannya: Apel. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"pola AB dan ABB\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"pola AB dan ABB\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pola AB dan ABB\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-005",
+  "grade": "TK B",
+  "level": 5,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengurutkan ukuran dan panjang",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengurutkan ukuran dan panjang!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"mengurutkan ukuran dan panjang\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengurutkan ukuran dan panjang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengurutkan ukuran dan panjang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-006",
+  "grade": "TK B",
+  "level": 6,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal bentuk 2D",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal bentuk 2D!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"mengenal bentuk 2D\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal bentuk 2D\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bentuk 2D\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-007",
+  "grade": "TK B",
+  "level": 7,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal bentuk ruang sederhana",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal bentuk ruang sederhana!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"mengenal bentuk ruang sederhana\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal bentuk ruang sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bentuk ruang sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-008",
+  "grade": "TK B",
+  "level": 8,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal posisi dan arah",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal posisi dan arah!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"mengenal posisi dan arah\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengenal posisi dan arah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal posisi dan arah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-009",
+  "grade": "TK B",
+  "level": 9,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "menggabungkan dan memisahkan kelompok",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soal hitungnya!"
+   }
+  },
+  "config": {
+   "q": "4 + 1 = …",
+   "a": "5",
+   "o": [
+    "5",
+    "7",
+    "15"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"5\"."
+  ],
+  "explainOnFail": "4 + 1 = … Jawabannya: 5. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"menggabungkan dan memisahkan kelompok\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menggabungkan dan memisahkan kelompok\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menggabungkan dan memisahkan kelompok\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-010",
+  "grade": "TK B",
+  "level": 10,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "membaca grafik gambar sederhana",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membaca grafik gambar sederhana!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Numerasi awal difokuskan pada \"membaca grafik gambar sederhana\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"membaca grafik gambar sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membaca grafik gambar sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-011",
+  "grade": "TK B",
+  "level": 11,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "menyimak cerita berurutan",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyimak cerita berurutan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"menyimak cerita berurutan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"menyimak cerita berurutan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyimak cerita berurutan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-012",
+  "grade": "TK B",
+  "level": 12,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "menceritakan kembali cerita",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menceritakan kembali cerita!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"menceritakan kembali cerita\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menceritakan kembali cerita\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menceritakan kembali cerita\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-013",
+  "grade": "TK B",
+  "level": 13,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenal huruf dan bunyinya",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Huruf pertama kata \"apel\" adalah…",
+   "a": "A",
+   "o": [
+    "E",
+    "A",
+    "M"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Huruf pertama kata \"apel\" adalah… Jawabannya: A. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"mengenal huruf dan bunyinya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengenal huruf dan bunyinya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal huruf dan bunyinya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-014",
+  "grade": "TK B",
+  "level": 14,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenali nama sendiri",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenali nama sendiri!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"mengenali nama sendiri\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenali nama sendiri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenali nama sendiri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-015",
+  "grade": "TK B",
+  "level": 15,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mencocokkan kata dan gambar",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mencocokkan kata dan gambar!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"mencocokkan kata dan gambar\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mencocokkan kata dan gambar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mencocokkan kata dan gambar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-016",
+  "grade": "TK B",
+  "level": 16,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenal suku kata sederhana",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Huruf pertama kata \"apel\" adalah…",
+   "a": "A",
+   "o": [
+    "A",
+    "E",
+    "M"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Huruf pertama kata \"apel\" adalah… Jawabannya: A. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"mengenal suku kata sederhana\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal suku kata sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal suku kata sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-017",
+  "grade": "TK B",
+  "level": 17,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "membuat kalimat lisan",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat kalimat lisan!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"membuat kalimat lisan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"membuat kalimat lisan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat kalimat lisan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-018",
+  "grade": "TK B",
+  "level": 18,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "memahami instruksi dua langkah",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memahami instruksi dua langkah!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"memahami instruksi dua langkah\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"memahami instruksi dua langkah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memahami instruksi dua langkah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-019",
+  "grade": "TK B",
+  "level": 19,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "memprediksi akhir cerita",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memprediksi akhir cerita!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"memprediksi akhir cerita\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"memprediksi akhir cerita\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memprediksi akhir cerita\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-020",
+  "grade": "TK B",
+  "level": 20,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengekspresikan pendapat sederhana",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengekspresikan pendapat sederhana!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Bahasa & literasi difokuskan pada \"mengekspresikan pendapat sederhana\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengekspresikan pendapat sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengekspresikan pendapat sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-021",
+  "grade": "TK B",
+  "level": 21,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengamati dengan semua pancaindra",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengamati dengan semua pancaindra!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"mengamati dengan semua pancaindra\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengamati dengan semua pancaindra\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengamati dengan semua pancaindra\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-022",
+  "grade": "TK B",
+  "level": 22,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "membandingkan tekstur benda",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membandingkan tekstur benda!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"membandingkan tekstur benda\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membandingkan tekstur benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membandingkan tekstur benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-023",
+  "grade": "TK B",
+  "level": 23,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "memprediksi benda terapung dan tenggelam",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memprediksi benda terapung dan tenggelam!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"memprediksi benda terapung dan tenggelam\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"memprediksi benda terapung dan tenggelam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memprediksi benda terapung dan tenggelam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-024",
+  "grade": "TK B",
+  "level": 24,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengenal panas dan dingin dengan aman",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal panas dan dingin dengan aman!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"mengenal panas dan dingin dengan aman\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal panas dan dingin dengan aman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal panas dan dingin dengan aman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-025",
+  "grade": "TK B",
+  "level": 25,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "membuat bayangan dengan senter",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat bayangan dengan senter!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"membuat bayangan dengan senter\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membuat bayangan dengan senter\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat bayangan dengan senter\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-026",
+  "grade": "TK B",
+  "level": 26,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengenal kebutuhan cahaya tanaman",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal kebutuhan cahaya tanaman!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"mengenal kebutuhan cahaya tanaman\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal kebutuhan cahaya tanaman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal kebutuhan cahaya tanaman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-027",
+  "grade": "TK B",
+  "level": 27,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengamati es mencair menjadi air",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengamati es mencair menjadi air!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"mengamati es mencair menjadi air\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengamati es mencair menjadi air\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengamati es mencair menjadi air\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-028",
+  "grade": "TK B",
+  "level": 28,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "membandingkan bunyi keras dan pelan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membandingkan bunyi keras dan pelan!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"membandingkan bunyi keras dan pelan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membandingkan bunyi keras dan pelan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membandingkan bunyi keras dan pelan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-029",
+  "grade": "TK B",
+  "level": 29,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengelompokkan hewan dan tumbuhan",
+  "difficulty": 2,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    1,
+    3
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"mengelompokkan hewan dan tumbuhan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama dengan gambar.",
+   "contoh": "Terapkan \"mengelompokkan hewan dan tumbuhan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan hewan dan tumbuhan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-030",
+  "grade": "TK B",
+  "level": 30,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "menceritakan kembali hasil percobaannya",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menceritakan kembali hasil percobaannya!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sains & eksplorasi difokuskan pada \"menceritakan kembali hasil percobaannya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menceritakan kembali hasil percobaannya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menceritakan kembali hasil percobaannya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-031",
+  "grade": "TK B",
+  "level": 31,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "mengenali perasaan marah dan takut",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenali perasaan marah dan takut!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"mengenali perasaan marah dan takut\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenali perasaan marah dan takut\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenali perasaan marah dan takut\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-032",
+  "grade": "TK B",
+  "level": 32,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menyebutkan keinginan diri sendiri",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyebutkan keinginan diri sendiri!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"menyebutkan keinginan diri sendiri\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menyebutkan keinginan diri sendiri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyebutkan keinginan diri sendiri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-033",
+  "grade": "TK B",
+  "level": 33,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menunggu giliran dengan sabar",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menunggu giliran dengan sabar!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"menunggu giliran dengan sabar\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menunggu giliran dengan sabar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menunggu giliran dengan sabar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-034",
+  "grade": "TK B",
+  "level": 34,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "bermain bersama teman kelompok",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bermain bersama teman kelompok!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"bermain bersama teman kelompok\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bermain bersama teman kelompok\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bermain bersama teman kelompok\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-035",
+  "grade": "TK B",
+  "level": 35,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "meminta tolong dengan sopan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang meminta tolong dengan sopan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"meminta tolong dengan sopan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"meminta tolong dengan sopan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"meminta tolong dengan sopan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-036",
+  "grade": "TK B",
+  "level": 36,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "berbagi bekal dan alat dengan teman",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang berbagi bekal dan alat dengan teman!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"berbagi bekal dan alat dengan teman\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"berbagi bekal dan alat dengan teman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"berbagi bekal dan alat dengan teman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-037",
+  "grade": "TK B",
+  "level": 37,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "mengenali perasaan teman dari wajahnya",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenali perasaan teman dari wajahnya!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"mengenali perasaan teman dari wajahnya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenali perasaan teman dari wajahnya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenali perasaan teman dari wajahnya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-038",
+  "grade": "TK B",
+  "level": 38,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menenangkan diri dengan napas pelan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menenangkan diri dengan napas pelan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"menenangkan diri dengan napas pelan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menenangkan diri dengan napas pelan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menenangkan diri dengan napas pelan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-039",
+  "grade": "TK B",
+  "level": 39,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "bekerja sama menyelesaikan proyek kecil",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bekerja sama menyelesaikan proyek kecil!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"bekerja sama menyelesaikan proyek kecil\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bekerja sama menyelesaikan proyek kecil\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bekerja sama menyelesaikan proyek kecil\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-040",
+  "grade": "TK B",
+  "level": 40,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menyelesaikan perselisihan dengan bicara baik",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyelesaikan perselisihan dengan bicara baik!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Sosial-emosional difokuskan pada \"menyelesaikan perselisihan dengan bicara baik\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menyelesaikan perselisihan dengan bicara baik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyelesaikan perselisihan dengan bicara baik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-041",
+  "grade": "TK B",
+  "level": 41,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "koordinasi mata tangan: meronce manik",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang meronce manik!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"koordinasi mata tangan: meronce manik\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"koordinasi mata tangan: meronce manik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"koordinasi mata tangan: meronce manik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-042",
+  "grade": "TK B",
+  "level": 42,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "berjalan di atas garis lurus",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang berjalan di atas garis lurus!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"berjalan di atas garis lurus\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"berjalan di atas garis lurus\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"berjalan di atas garis lurus\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-043",
+  "grade": "TK B",
+  "level": 43,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "melompat melewati rintangan kecil",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang melompat melewati rintangan kecil!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"melompat melewati rintangan kecil\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"melompat melewati rintangan kecil\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"melompat melewati rintangan kecil\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-044",
+  "grade": "TK B",
+  "level": 44,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "melempar dan menangkap bola",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang melempar dan menangkap bola!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"melempar dan menangkap bola\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"melempar dan menangkap bola\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"melempar dan menangkap bola\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-045",
+  "grade": "TK B",
+  "level": 45,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "menjaga kebersihan diri sebelum makan",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga kebersihan diri sebelum makan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"menjaga kebersihan diri sebelum makan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menjaga kebersihan diri sebelum makan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga kebersihan diri sebelum makan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-046",
+  "grade": "TK B",
+  "level": 46,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "mengenal makanan sehat beragam",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal makanan sehat beragam!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"mengenal makanan sehat beragam\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal makanan sehat beragam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal makanan sehat beragam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-047",
+  "grade": "TK B",
+  "level": 47,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "mengenal anggota tubuh dan fungsinya",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal anggota tubuh dan fungsinya!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"mengenal anggota tubuh dan fungsinya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal anggota tubuh dan fungsinya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal anggota tubuh dan fungsinya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-048",
+  "grade": "TK B",
+  "level": 48,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "bermain aman di halaman sekolah",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bermain aman di halaman sekolah!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"bermain aman di halaman sekolah\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bermain aman di halaman sekolah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bermain aman di halaman sekolah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-049",
+  "grade": "TK B",
+  "level": 49,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "berdiri seimbang satu kaki sebentar",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang berdiri seimbang satu kaki sebentar!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"berdiri seimbang satu kaki sebentar\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"berdiri seimbang satu kaki sebentar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"berdiri seimbang satu kaki sebentar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-050",
+  "grade": "TK B",
+  "level": 50,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "istirahat cukup dan bermain aktif",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang istirahat cukup dan bermain aktif!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Motorik & kesehatan difokuskan pada \"istirahat cukup dan bermain aktif\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"istirahat cukup dan bermain aktif\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"istirahat cukup dan bermain aktif\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-051",
+  "grade": "TK B",
+  "level": 51,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "mencampur warna primer menjadi warna baru",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mencampur warna primer menjadi warna baru!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"mencampur warna primer menjadi warna baru\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mencampur warna primer menjadi warna baru\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mencampur warna primer menjadi warna baru\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-052",
+  "grade": "TK B",
+  "level": 52,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "membuat cap dari bahan alam",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat cap dari bahan alam!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"membuat cap dari bahan alam\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membuat cap dari bahan alam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat cap dari bahan alam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-053",
+  "grade": "TK B",
+  "level": 53,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "menggambar bentuk dan mewarnainya",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menggambar bentuk dan mewarnainya!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"menggambar bentuk dan mewarnainya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menggambar bentuk dan mewarnainya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menggambar bentuk dan mewarnainya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-054",
+  "grade": "TK B",
+  "level": 54,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "mengenal cepat lambat dan kuat lemah bunyi",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal cepat lambat dan kuat lemah bunyi!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"mengenal cepat lambat dan kuat lemah bunyi\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal cepat lambat dan kuat lemah bunyi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal cepat lambat dan kuat lemah bunyi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-055",
+  "grade": "TK B",
+  "level": 55,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "menirukan pola tepuk dan gerak lagu",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menirukan pola tepuk dan gerak lagu!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"menirukan pola tepuk dan gerak lagu\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menirukan pola tepuk dan gerak lagu\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menirukan pola tepuk dan gerak lagu\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-056",
+  "grade": "TK B",
+  "level": 56,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "bergerak mengikuti irama musik",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bergerak mengikuti irama musik!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"bergerak mengikuti irama musik\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bergerak mengikuti irama musik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bergerak mengikuti irama musik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-057",
+  "grade": "TK B",
+  "level": 57,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "membuat kolase dari bahan bekas",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat kolase dari bahan bekas!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"membuat kolase dari bahan bekas\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membuat kolase dari bahan bekas\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat kolase dari bahan bekas\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-058",
+  "grade": "TK B",
+  "level": 58,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "bermain peran menjadi tokoh cerita",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bermain peran menjadi tokoh cerita!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"bermain peran menjadi tokoh cerita\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bermain peran menjadi tokoh cerita\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bermain peran menjadi tokoh cerita\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-059",
+  "grade": "TK B",
+  "level": 59,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "membuat karya dari daun dan ranting",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat karya dari daun dan ranting!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"membuat karya dari daun dan ranting\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membuat karya dari daun dan ranting\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat karya dari daun dan ranting\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-060",
+  "grade": "TK B",
+  "level": 60,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "menceritakan gambar karyanya",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menceritakan gambar karyanya!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Seni & kreativitas difokuskan pada \"menceritakan gambar karyanya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menceritakan gambar karyanya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menceritakan gambar karyanya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-061",
+  "grade": "TK B",
+  "level": 61,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal cuaca dan pakaian yang cocok",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal cuaca dan pakaian yang cocok!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"mengenal cuaca dan pakaian yang cocok\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal cuaca dan pakaian yang cocok\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal cuaca dan pakaian yang cocok\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-062",
+  "grade": "TK B",
+  "level": 62,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal bagian tanaman di kebun sekolah",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal bagian tanaman di kebun sekolah!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"mengenal bagian tanaman di kebun sekolah\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal bagian tanaman di kebun sekolah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bagian tanaman di kebun sekolah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-063",
+  "grade": "TK B",
+  "level": 63,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal hewan peliharaan dan hewan liar",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal hewan peliharaan dan hewan liar!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"mengenal hewan peliharaan dan hewan liar\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal hewan peliharaan dan hewan liar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal hewan peliharaan dan hewan liar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-064",
+  "grade": "TK B",
+  "level": 64,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "membuang sampah sesuai jenisnya",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuang sampah sesuai jenisnya!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"membuang sampah sesuai jenisnya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"membuang sampah sesuai jenisnya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuang sampah sesuai jenisnya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-065",
+  "grade": "TK B",
+  "level": 65,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "menghemat air saat mencuci tangan",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menghemat air saat mencuci tangan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"menghemat air saat mencuci tangan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menghemat air saat mencuci tangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menghemat air saat mencuci tangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-066",
+  "grade": "TK B",
+  "level": 66,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal siang malam dan bintang",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal siang malam dan bintang!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"mengenal siang malam dan bintang\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal siang malam dan bintang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal siang malam dan bintang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-067",
+  "grade": "TK B",
+  "level": 67,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "merawat tanaman dengan menyiramnya",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang merawat tanaman dengan menyiramnya!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"merawat tanaman dengan menyiramnya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"merawat tanaman dengan menyiramnya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"merawat tanaman dengan menyiramnya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-068",
+  "grade": "TK B",
+  "level": 68,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "membedakan tempat bersih dan kotor",
+  "difficulty": 4,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    4,
+    2
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"membedakan tempat bersih dan kotor\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama dengan gambar.",
+   "contoh": "Terapkan \"membedakan tempat bersih dan kotor\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membedakan tempat bersih dan kotor\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-069",
+  "grade": "TK B",
+  "level": 69,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal suara hewan dan suara alam",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal suara hewan dan suara alam!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"mengenal suara hewan dan suara alam\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal suara hewan dan suara alam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal suara hewan dan suara alam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-070",
+  "grade": "TK B",
+  "level": 70,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "menjaga hewan dan tanaman di sekolah",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga hewan dan tanaman di sekolah!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Alam & lingkungan difokuskan pada \"menjaga hewan dan tanaman di sekolah\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menjaga hewan dan tanaman di sekolah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga hewan dan tanaman di sekolah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-071",
+  "grade": "TK B",
+  "level": 71,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengenal alat di rumah dan sekolah",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal alat di rumah dan sekolah!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mengenal alat di rumah dan sekolah\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal alat di rumah dan sekolah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal alat di rumah dan sekolah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-072",
+  "grade": "TK B",
+  "level": 72,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengurutkan kegiatan pagi hari",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengurutkan kegiatan pagi hari!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mengurutkan kegiatan pagi hari\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengurutkan kegiatan pagi hari\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengurutkan kegiatan pagi hari\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-073",
+  "grade": "TK B",
+  "level": 73,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mencocokkan gambar dengan bendanya",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mencocokkan gambar dengan bendanya!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mencocokkan gambar dengan bendanya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mencocokkan gambar dengan bendanya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mencocokkan gambar dengan bendanya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-074",
+  "grade": "TK B",
+  "level": 74,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "menyusun balok menjadi bangunan sederhana",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyusun balok menjadi bangunan sederhana!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"menyusun balok menjadi bangunan sederhana\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menyusun balok menjadi bangunan sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyusun balok menjadi bangunan sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-075",
+  "grade": "TK B",
+  "level": 75,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengenal sebab dan akibat sehari-hari",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal sebab dan akibat sehari-hari!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mengenal sebab dan akibat sehari-hari\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal sebab dan akibat sehari-hari\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal sebab dan akibat sehari-hari\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-076",
+  "grade": "TK B",
+  "level": 76,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "menyelesaikan masalah sederhana dengan mencoba",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyelesaikan masalah sederhana dengan mencoba!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"menyelesaikan masalah sederhana dengan mencoba\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menyelesaikan masalah sederhana dengan mencoba\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyelesaikan masalah sederhana dengan mencoba\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-077",
+  "grade": "TK B",
+  "level": 77,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengenal aturan aman memakai gawai",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal aturan aman memakai gawai!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mengenal aturan aman memakai gawai\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal aturan aman memakai gawai\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal aturan aman memakai gawai\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-078",
+  "grade": "TK B",
+  "level": 78,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengikuti pola gerak dan lagu",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengikuti pola gerak dan lagu!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mengikuti pola gerak dan lagu\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengikuti pola gerak dan lagu\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengikuti pola gerak dan lagu\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-079",
+  "grade": "TK B",
+  "level": 79,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengelompokkan alat dapur dan alat belajar",
+  "difficulty": 4,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    4,
+    0
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"mengelompokkan alat dapur dan alat belajar\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama dengan gambar.",
+   "contoh": "Terapkan \"mengelompokkan alat dapur dan alat belajar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan alat dapur dan alat belajar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-080",
+  "grade": "TK B",
+  "level": 80,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "menyusun gambar cerita berurutan",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyusun gambar cerita berurutan!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Teknologi & logika difokuskan pada \"menyusun gambar cerita berurutan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menyusun gambar cerita berurutan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyusun gambar cerita berurutan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-081",
+  "grade": "TK B",
+  "level": 81,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "mengucapkan salam dengan senyum",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengucapkan salam dengan senyum!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"mengucapkan salam dengan senyum\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengucapkan salam dengan senyum\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengucapkan salam dengan senyum\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-082",
+  "grade": "TK B",
+  "level": 82,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "bersikap jujur saat bermain",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bersikap jujur saat bermain!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"bersikap jujur saat bermain\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bersikap jujur saat bermain\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bersikap jujur saat bermain\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-083",
+  "grade": "TK B",
+  "level": 83,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "merapikan alat main setelah dipakai",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang merapikan alat main setelah dipakai!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"merapikan alat main setelah dipakai\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"merapikan alat main setelah dipakai\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"merapikan alat main setelah dipakai\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-084",
+  "grade": "TK B",
+  "level": 84,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menghargai teman berbeda agama dan budaya",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menghargai teman berbeda agama dan budaya!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"menghargai teman berbeda agama dan budaya\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menghargai teman berbeda agama dan budaya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menghargai teman berbeda agama dan budaya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-085",
+  "grade": "TK B",
+  "level": 85,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menyayangi ayah, ibu dan keluarga",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyayangi ayah, ibu dan keluarga!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"menyayangi ayah, ibu dan keluarga\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menyayangi ayah, ibu dan keluarga\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyayangi ayah, ibu dan keluarga\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-086",
+  "grade": "TK B",
+  "level": 86,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menjaga mainan bersama di kelas",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga mainan bersama di kelas!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"menjaga mainan bersama di kelas\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menjaga mainan bersama di kelas\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga mainan bersama di kelas\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-087",
+  "grade": "TK B",
+  "level": 87,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "meminta maaf dan memaafkan teman",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang meminta maaf dan memaafkan teman!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"meminta maaf dan memaafkan teman\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"meminta maaf dan memaafkan teman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"meminta maaf dan memaafkan teman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-088",
+  "grade": "TK B",
+  "level": 88,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menolong teman yang terjatuh",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menolong teman yang terjatuh!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"menolong teman yang terjatuh\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"menolong teman yang terjatuh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menolong teman yang terjatuh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-089",
+  "grade": "TK B",
+  "level": 89,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "mengenal aturan di rumah dan sekolah",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal aturan di rumah dan sekolah!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"mengenal aturan di rumah dan sekolah\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"mengenal aturan di rumah dan sekolah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal aturan di rumah dan sekolah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-090",
+  "grade": "TK B",
+  "level": 90,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "bersyukur atas nikmat dan lingkungan",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bersyukur atas nikmat dan lingkungan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Nilai & kebiasaan baik difokuskan pada \"bersyukur atas nikmat dan lingkungan\".",
+   "rumus": "Geser pelan-pelan ke bawah.",
+   "insight": "Lihat gambar yang terbuka.",
+   "contoh": "Terapkan \"bersyukur atas nikmat dan lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bersyukur atas nikmat dan lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-091",
+  "grade": "TK B",
+  "level": 91,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "mengenal huruf vokal",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Huruf pertama kata \"apel\" adalah…",
+   "a": "A",
+   "o": [
+    "M",
+    "A",
+    "E"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Huruf pertama kata \"apel\" adalah… Jawabannya: A. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"mengenal huruf vokal\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal huruf vokal\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal huruf vokal\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-092",
+  "grade": "TK B",
+  "level": 92,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "menulis bentuk pra-menulis",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menulis bentuk pra-menulis!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"menulis bentuk pra-menulis\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menulis bentuk pra-menulis\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menulis bentuk pra-menulis\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-093",
+  "grade": "TK B",
+  "level": 93,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "menghitung 1–20",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Hitung: ada 7 pensil, ditambah 3 pensil. Semuanya…",
+   "a": "10",
+   "o": [
+    "11",
+    "10",
+    "9"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Hitung: ada 7 pensil, ditambah 3 pensil. Semuanya… Jawabannya: 10. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"menghitung 1–20\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menghitung 1–20\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menghitung 1–20\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-094",
+  "grade": "TK B",
+  "level": 94,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "mengenal aturan kelas",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal aturan kelas!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"mengenal aturan kelas\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal aturan kelas\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal aturan kelas\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-095",
+  "grade": "TK B",
+  "level": 95,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "mengikuti instruksi kelompok",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengikuti instruksi kelompok!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"mengikuti instruksi kelompok\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengikuti instruksi kelompok\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengikuti instruksi kelompok\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-096",
+  "grade": "TK B",
+  "level": 96,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "menyelesaikan pola",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyelesaikan pola!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"menyelesaikan pola\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"menyelesaikan pola\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyelesaikan pola\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-097",
+  "grade": "TK B",
+  "level": 97,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "mengelompokkan informasi gambar",
+  "difficulty": 5,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    4,
+    0
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"mengelompokkan informasi gambar\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengelompokkan informasi gambar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan informasi gambar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-098",
+  "grade": "TK B",
+  "level": 98,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "bercerita runtut",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bercerita runtut!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"bercerita runtut\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"bercerita runtut\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bercerita runtut\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-099",
+  "grade": "TK B",
+  "level": 99,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "menyelesaikan tugas sampai tuntas",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyelesaikan tugas sampai tuntas!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"menyelesaikan tugas sampai tuntas\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menyelesaikan tugas sampai tuntas\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyelesaikan tugas sampai tuntas\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKB-100",
+  "grade": "TK B",
+  "level": 100,
+  "band": "TK",
+  "subject": "Kesiapan sekolah",
+  "conceptTag": "beradaptasi dengan rutinitas belajar",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang beradaptasi dengan rutinitas belajar!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK B, materi Kesiapan sekolah difokuskan pada \"beradaptasi dengan rutinitas belajar\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"beradaptasi dengan rutinitas belajar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"beradaptasi dengan rutinitas belajar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK B. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ }
+]

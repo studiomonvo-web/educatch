@@ -1,0 +1,3 @@
+Total level: 1400
+Gagal selfTest: 0
+Semua level: modul ada, difficulty 1-5, hints=3, explainOnFail terisi, jawaban unik dalam opsi / target di 0.08-0.92.

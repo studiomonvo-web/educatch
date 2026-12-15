@@ -1,0 +1,15 @@
+EDUCATCHGAMES v39 (src/v39.js, dibangun lewat node build.cjs)
+1. Simulasi listrik 'circ': kabel dihubungkan sendiri (seret dari terminal ke terminal, ketuk tengah kabel untuk lepas). Solver rangkaian nyata:
+   rangkaian tertutup = lampu nyala, saklar terbuka = mati, kabel langsung + ke - = KORSLETING (percikan, lampu tidak nyala).
+   Varian A: kucing berjalan & menekan saklar (ketuk kucing/saklar). Varian B: kucing berlari di roda, dinamo menghasilkan listrik, terang lampu mengikuti kecepatan (ketuk cepat).
+2. Bedah katak 'dis' (tampak perut): sayat mengikuti garis -> pasang 2 pin kulit -> letakkan 12 organ ke posisi anatomi aslinya
+   (jantung di tengah dada, paru kiri-kanan jantung, hati besar 3 gelambir di bawah jantung, empedu di bawah hati, lambung di sisi kiri katak sebagian tertutup hati,
+   limpa, usus halus menggulung, usus besar ke kloaka, ginjal menempel punggung, kandung kemih di dasar). Salah taruh -> kembali ke nampan + petunjuk.
+   Sisi kanan katak ada di KIRI layar (pandangan perut).
+Level yang teksnya memuat bedah/katak/amfibi dan level listrik (fisika/IPA/teknologi) dialihkan otomatis ke modul ini.
+Tambahan: bedah IKAN (insang, jantung 2 ruang, hati, lambung, usus, gelembung renang, gonad, ginjal) dan BURUNG (tembolok, jantung, paru, hati, lambung kelenjar, empedal, usus, ginjal, kloaka). Hewan dipilih dari teks level (ikan/burung/katak), selain itu bergantian.
+Preview: recording/EDUCATCHGAMES_v39_preview.mp4
+Aset hewan/organ kini DIGENERATE LEWAT KODE berlapis (shading + kontur), bukan gambar asal di canvas:
+  python3 aset/prop_hewan.py -> assets/organ/*.png (16 organ), assets/hewan/*.png (tubuh, rongga, kulit, lipatan x katak/ikan/burung), aset/Hewan_Organ.psd (grup Organ & Hewan).
+Kartu "Bagus!": bar kuning di kiri dibuang, kartu putih bersih dengan bayangan lembut (base/index_base.html).
+v39b: organ kini SISTEM TERSAMBUNG (aset/prop_hewan.py -> assets/sistem/*.png + src/v39_data.js): pipa pencernaan utuh (kerongkongan-lambung-usus berkelok sambung-usus besar-kloaka, limpa menempel), jantung+paru lewat pembuluh, hati+empedu lewat saluran, ginjal+kandung kemih lewat ureter. Satu keping, seret satu = semua ikut (miring mengikuti gerak). Kepala katak/ikan/burung digambar ulang (mata, nostril, paruh, tutup insang).

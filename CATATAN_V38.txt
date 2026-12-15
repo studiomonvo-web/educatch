@@ -1,0 +1,13 @@
+EDUCATCHGAMES v38
+
+1. Latar baru: pola alat lab biru (assets/bg_lab.jpg, 1920x1072) dipakai di menu dan semua game.
+   Latar laut hand-drawn (ikan, rumput laut, pasir) tidak digambar lagi. Judul menu jadi putih supaya terbaca.
+2. Percakapan situasional: ketuk kartu kata -> kartu terbang ke tangan kucing -> kucing pegang sebentar
+   -> kucing melempar kartu ke kotak jawaban berikutnya. Satu per satu: ketukan cepat masuk antrean,
+   dilempar bergiliran. Kucing lama yang muncul dari bawah sudah dibuang (cuma satu kucing).
+   CEK dan hapus-per-kotak menunggu lemparan selesai; HAPUS mengosongkan semua termasuk antrean.
+3. Kucing pendamping dapat bayangan tipis di bawah kaki.
+
+Kode: src/v37.js (latar + percakapan + kucing), src/v28.js (warna judul menu).
+Build: node build.cjs | Jalan: node serve.cjs -> http://127.0.0.1:8123
+Preview: recording/EDUCATCHGAMES_v38_preview.mp4, preview_v38_*.png

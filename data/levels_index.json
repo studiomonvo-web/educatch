@@ -1,0 +1,86 @@
+[
+ {
+  "grade": "TK A",
+  "band": "TK",
+  "file": "levels/TK_A.json",
+  "count": 100
+ },
+ {
+  "grade": "TK B",
+  "band": "TK",
+  "file": "levels/TK_B.json",
+  "count": 100
+ },
+ {
+  "grade": "SD 1",
+  "band": "SD_1_3",
+  "file": "levels/SD_1.json",
+  "count": 100
+ },
+ {
+  "grade": "SD 2",
+  "band": "SD_1_3",
+  "file": "levels/SD_2.json",
+  "count": 100
+ },
+ {
+  "grade": "SD 3",
+  "band": "SD_1_3",
+  "file": "levels/SD_3.json",
+  "count": 100
+ },
+ {
+  "grade": "SD 4",
+  "band": "SD_4_6",
+  "file": "levels/SD_4.json",
+  "count": 100
+ },
+ {
+  "grade": "SD 5",
+  "band": "SD_4_6",
+  "file": "levels/SD_5.json",
+  "count": 100
+ },
+ {
+  "grade": "SD 6",
+  "band": "SD_4_6",
+  "file": "levels/SD_6.json",
+  "count": 100
+ },
+ {
+  "grade": "SMP 7",
+  "band": "SMP",
+  "file": "levels/SMP_7.json",
+  "count": 100
+ },
+ {
+  "grade": "SMP 8",
+  "band": "SMP",
+  "file": "levels/SMP_8.json",
+  "count": 100
+ },
+ {
+  "grade": "SMP 9",
+  "band": "SMP",
+  "file": "levels/SMP_9.json",
+  "count": 100
+ },
+ {
+  "grade": "SMA 10",
+  "band": "SMA",
+  "file": "levels/SMA_10.json",
+  "count": 100
+ },
+ {
+  "grade": "SMA 11",
+  "band": "SMA",
+  "file": "levels/SMA_11.json",
+  "count": 100
+ },
+ {
+  "grade": "SMA 12",
+  "band": "SMA",
+  "file": "levels/SMA_12.json",
+  "count": 100
+ }
+]

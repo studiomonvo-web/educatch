@@ -1,0 +1,4202 @@
+[
+ {
+  "id": "SMP7-001",
+  "grade": "SMP 7",
+  "level": 1,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "bilangan bulat dan rasional",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perbandingan 3 : 3 disederhanakan (bagi keduanya dengan FPB) — penyebutnya…",
+   "a": "1",
+   "o": [
+    "1 (lain)",
+    "1",
+    "3"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Perbandingan 3 : 3 disederhanakan (bagi keduanya dengan FPB) — penyebutnya… Jawabannya: 1. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"bilangan bulat dan rasional\".",
+   "rumus": "operasi dengan tanda: (−)(−)=+",
+   "insight": "Tanda sering bikin salah",
+   "contoh": "Terapkan \"bilangan bulat dan rasional\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bilangan bulat dan rasional\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-002",
+  "grade": "SMP 7",
+  "level": 2,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "operasi pecahan dan desimal",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Manakah yang senilai dengan 1/5?",
+   "a": "10/20",
+   "o": [
+    "20/20",
+    "11/20",
+    "10/20"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Manakah yang senilai dengan 1/5? Jawabannya: 10/20. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"operasi pecahan dan desimal\".",
+   "rumus": "a/b + c/d = (ad+bc)/bd",
+   "insight": "Samakan penyebut dulu",
+   "contoh": "Terapkan \"operasi pecahan dan desimal\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"operasi pecahan dan desimal\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-003",
+  "grade": "SMP 7",
+  "level": 3,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "rasio dan proporsi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perbandingan 4 : 8 disederhanakan (bagi keduanya dengan FPB) — penyebutnya…",
+   "a": "2",
+   "o": [
+    "2",
+    "4",
+    "8"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"2\"."
+  ],
+  "explainOnFail": "Perbandingan 4 : 8 disederhanakan (bagi keduanya dengan FPB) — penyebutnya… Jawabannya: 2. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"rasio dan proporsi\".",
+   "rumus": "a:b = c:d ⇒ ad = bc",
+   "insight": "Perkalian silang cepat",
+   "contoh": "Terapkan \"rasio dan proporsi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"rasio dan proporsi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-004",
+  "grade": "SMP 7",
+  "level": 4,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "aljabar: bentuk dan operasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "8x + 9 = 65. Nilai x adalah…",
+   "a": "7",
+   "o": [
+    "8",
+    "7",
+    "6"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"7\"."
+  ],
+  "explainOnFail": "8x + 9 = 65. Nilai x adalah… Jawabannya: 7. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"aljabar: bentuk dan operasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"aljabar: bentuk dan operasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"aljabar: bentuk dan operasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-005",
+  "grade": "SMP 7",
+  "level": 5,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "persamaan linear satu variabel",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "9x + 11 = 38. Nilai x adalah…",
+   "a": "3",
+   "o": [
+    "2",
+    "4",
+    "3"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"3\"."
+  ],
+  "explainOnFail": "9x + 11 = 38. Nilai x adalah… Jawabannya: 3. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"persamaan linear satu variabel\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"persamaan linear satu variabel\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"persamaan linear satu variabel\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-006",
+  "grade": "SMP 7",
+  "level": 6,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "himpunan dan diagram Venn",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Himpunan A=8 siswa, B=5 siswa, keduanya 3. Yang hanya di A… siswa",
+   "a": "5",
+   "o": [
+    "8",
+    "3",
+    "5"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"5\"."
+  ],
+  "explainOnFail": "Himpunan A=8 siswa, B=5 siswa, keduanya 3. Yang hanya di A… siswa Jawabannya: 5. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"himpunan dan diagram Venn\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"himpunan dan diagram Venn\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"himpunan dan diagram Venn\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-007",
+  "grade": "SMP 7",
+  "level": 7,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "garis dan sudut",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sudut segitiga 180°. Jika dua sudutnya 52° dan 66°, sudut ketiga…°",
+   "a": "62",
+   "o": [
+    "62",
+    "52",
+    "72"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"6\"."
+  ],
+  "explainOnFail": "Sudut segitiga 180°. Jika dua sudutnya 52° dan 66°, sudut ketiga…° Jawabannya: 62. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"garis dan sudut\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"garis dan sudut\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"garis dan sudut\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-008",
+  "grade": "SMP 7",
+  "level": 8,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "segitiga dan segiempat",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku…",
+   "a": "Persegi",
+   "o": [
+    "Persegi panjang",
+    "Persegi",
+    "Segitiga"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku… Jawabannya: Persegi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"segitiga dan segiempat\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"segitiga dan segiempat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"segitiga dan segiempat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-009",
+  "grade": "SMP 7",
+  "level": 9,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "data: mean median modus",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Median dari [8, 2, 6, 15, 6] adalah…",
+   "a": "6",
+   "o": [
+    "6",
+    "6 (lain)",
+    "7"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"6\"."
+  ],
+  "explainOnFail": "Median dari [8, 2, 6, 15, 6] adalah… Jawabannya: 6. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"data: mean median modus\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"data: mean median modus\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"data: mean median modus\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-010",
+  "grade": "SMP 7",
+  "level": 10,
+  "band": "SMP",
+  "subject": "Matematika",
+  "conceptTag": "peluang dasar",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dari 11 kelereng, 9 berwarna merah. Peluang mengambil merah adalah…",
+   "a": "9/11",
+   "o": [
+    "1/11",
+    "2/11",
+    "9/11"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"9\"."
+  ],
+  "explainOnFail": "Dari 11 kelereng, 9 berwarna merah. Peluang mengambil merah adalah… Jawabannya: 9/11. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Matematika difokuskan pada \"peluang dasar\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"peluang dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"peluang dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-011",
+  "grade": "SMP 7",
+  "level": 11,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menyimak informasi dan instruksi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, informasi penting ditangkap dengan…",
+   "a": "Mendengarkan kata kunci siapa-apa-di mana",
+   "o": [
+    "Menebak tanpa mendengar",
+    "Mendengarkan kata kunci siapa-apa-di mana",
+    "Menghafal semua kata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, informasi penting ditangkap dengan… Jawabannya: Mendengarkan kata kunci siapa-apa-di mana. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: menyimak informasi dan instruksi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menyimak informasi dan instruksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menyimak informasi dan instruksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-012",
+  "grade": "SMP 7",
+  "level": 12,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kosakata dan makna kata",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kata \"melakukan\" berarti…",
+   "a": "Mengerjakan sesuatu",
+   "o": [
+    "Berhenti bekerja",
+    "Mengerjakan sesuatu",
+    "Melihat saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Kata \"melakukan\" berarti… Jawabannya: Mengerjakan sesuatu. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: kosakata dan makna kata\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kosakata dan makna kata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kosakata dan makna kata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-013",
+  "grade": "SMP 7",
+  "level": 13,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: membaca teks narasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Unsur utama teks narasi antara lain…",
+   "a": "Tokoh, latar dan alur cerita",
+   "o": [
+    "Tokoh, latar dan alur cerita",
+    "Data dan grafik",
+    "Daftar harga"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Unsur utama teks narasi antara lain… Jawabannya: Tokoh, latar dan alur cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: membaca teks narasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: membaca teks narasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: membaca teks narasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-014",
+  "grade": "SMP 7",
+  "level": 14,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: membaca teks informasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Teks informasi terutama berisi…",
+   "a": "Fakta dan data yang jelas",
+   "o": [
+    "Khayalan tokoh",
+    "Fakta dan data yang jelas",
+    "Pantun lucu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"F\"."
+  ],
+  "explainOnFail": "Teks informasi terutama berisi… Jawabannya: Fakta dan data yang jelas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: membaca teks informasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: membaca teks informasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: membaca teks informasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-015",
+  "grade": "SMP 7",
+  "level": 15,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menemukan gagasan utama",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gagasan utama paragraf terdapat pada…",
+   "a": "Kalimat utama",
+   "o": [
+    "Kalimat utama",
+    "Kata terakhir saja",
+    "Judul selalu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Gagasan utama paragraf terdapat pada… Jawabannya: Kalimat utama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: menemukan gagasan utama\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menemukan gagasan utama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menemukan gagasan utama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-016",
+  "grade": "SMP 7",
+  "level": 16,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menyusun kalimat efektif",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat efektif harus…",
+   "a": "Jelas, hemat kata dan bersubjek-predikat lengkap",
+   "o": [
+    "Panjang dan bertele-tele",
+    "Menggunakan kata asing semua",
+    "Jelas, hemat kata dan bersubjek-predikat lengkap"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat efektif harus… Jawabannya: Jelas, hemat kata dan bersubjek-predikat lengkap. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: menyusun kalimat efektif\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menyusun kalimat efektif\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menyusun kalimat efektif\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-017",
+  "grade": "SMP 7",
+  "level": 17,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menulis paragraf/teks",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Paragraf yang baik tersusun dari…",
+   "a": "Beberapa kalimat dengan satu ide pokok",
+   "o": [
+    "Satu kata saja",
+    "Kata-kata acak",
+    "Beberapa kalimat dengan satu ide pokok"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Paragraf yang baik tersusun dari… Jawabannya: Beberapa kalimat dengan satu ide pokok. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: menulis paragraf/teks\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menulis paragraf/teks\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menulis paragraf/teks\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-018",
+  "grade": "SMP 7",
+  "level": 18,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: berbicara dan presentasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat presentasi, penyaji sebaiknya…",
+   "a": "Berbicara jelas menghadap pendengar",
+   "o": [
+    "Membaca membelakangi pendengar",
+    "Berbicara jelas menghadap pendengar",
+    "Berbisik pelan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Saat presentasi, penyaji sebaiknya… Jawabannya: Berbicara jelas menghadap pendengar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: berbicara dan presentasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: berbicara dan presentasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: berbicara dan presentasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-019",
+  "grade": "SMP 7",
+  "level": 19,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: mengenali fakta dan opini",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat fakta adalah…",
+   "a": "Jakarta adalah ibu kota Indonesia",
+   "o": [
+    "Jakarta kota paling indah",
+    "Aku suka Jakarta",
+    "Jakarta adalah ibu kota Indonesia"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat fakta adalah… Jawabannya: Jakarta adalah ibu kota Indonesia. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: mengenali fakta dan opini\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: mengenali fakta dan opini\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: mengenali fakta dan opini\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-020",
+  "grade": "SMP 7",
+  "level": 20,
+  "band": "SMP",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menanggapi teks secara kritis",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Tanggapan kritis terhadap teks sebaiknya disertai…",
+   "a": "Alasan dan bukti",
+   "o": [
+    "Emosi saja",
+    "Tuduhan tanpa dasar",
+    "Alasan dan bukti"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Tanggapan kritis terhadap teks sebaiknya disertai… Jawabannya: Alasan dan bukti. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Indonesia difokuskan pada \"Menganalisis dan memecahkan masalah: menanggapi teks secara kritis\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menanggapi teks secara kritis\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menanggapi teks secara kritis\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-021",
+  "grade": "SMP 7",
+  "level": 21,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: classroom language and everyday expressions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Good morning\" artinya…",
+   "a": "Selamat pagi",
+   "o": [
+    "Selamat pagi",
+    "Selamat malam",
+    "Sampai jumpa"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "\"Good morning\" artinya… Jawabannya: Selamat pagi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: classroom language and everyday expressions\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: classroom language and everyday expressions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: classroom language and everyday expressions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-022",
+  "grade": "SMP 7",
+  "level": 22,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: vocabulary: people, places and things",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"guru\" adalah…",
+   "a": "Teacher",
+   "o": [
+    "Teacher",
+    "Doctor",
+    "Student"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"guru\" adalah… Jawabannya: Teacher. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: vocabulary: people, places and things\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: vocabulary: people, places and things\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: vocabulary: people, places and things\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-023",
+  "grade": "SMP 7",
+  "level": 23,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: listening for key information",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, kata kunci berguna untuk…",
+   "a": "Menangkap informasi penting",
+   "o": [
+    "Menangkap informasi penting",
+    "Mengingat semua kata",
+    "Menebak isi tanpa mendengar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, kata kunci berguna untuk… Jawabannya: Menangkap informasi penting. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: listening for key information\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: listening for key information\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: listening for key information\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-024",
+  "grade": "SMP 7",
+  "level": 24,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: reading short functional texts",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Tulisan \"No littering\" artinya…",
+   "a": "Dilarang buang sampah",
+   "o": [
+    "Jangan berisik",
+    "Dilarang buang sampah",
+    "Dilarang berlari"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Tulisan \"No littering\" artinya… Jawabannya: Dilarang buang sampah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: reading short functional texts\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: reading short functional texts\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: reading short functional texts\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-025",
+  "grade": "SMP 7",
+  "level": 25,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: describing people and objects",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Lawan kata \"happy\" adalah…",
+   "a": "Sad",
+   "o": [
+    "Sad",
+    "Tired",
+    "Angry"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Lawan kata \"happy\" adalah… Jawabannya: Sad. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: describing people and objects\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: describing people and objects\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: describing people and objects\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-026",
+  "grade": "SMP 7",
+  "level": 26,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: asking and answering questions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Kata tanya untuk menanyakan orang…",
+   "a": "Who",
+   "o": [
+    "Who",
+    "Where",
+    "Why"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"W\"."
+  ],
+  "explainOnFail": "Kata tanya untuk menanyakan orang… Jawabannya: Who. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: asking and answering questions\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: asking and answering questions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: asking and answering questions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-027",
+  "grade": "SMP 7",
+  "level": 27,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: simple sentence construction",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "I ___ to school every day.",
+   "a": "go",
+   "o": [
+    "goes",
+    "going",
+    "go"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"g\"."
+  ],
+  "explainOnFail": "I ___ to school every day. Jawabannya: go. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: simple sentence construction\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: simple sentence construction\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: simple sentence construction\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-028",
+  "grade": "SMP 7",
+  "level": 28,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: telling events and experiences",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Last night we ___ a movie.",
+   "a": "watched",
+   "o": [
+    "watching",
+    "watched",
+    "watch"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"w\"."
+  ],
+  "explainOnFail": "Last night we ___ a movie. Jawabannya: watched. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: telling events and experiences\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: telling events and experiences\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: telling events and experiences\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-029",
+  "grade": "SMP 7",
+  "level": 29,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: writing a short text",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bagian surat yang berisi nama pengirim di…",
+   "a": "Kepala surat",
+   "o": [
+    "Kepala surat",
+    "Lampiran",
+    "Tanda tangan saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Bagian surat yang berisi nama pengirim di… Jawabannya: Kepala surat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: writing a short text\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: writing a short text\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: writing a short text\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-030",
+  "grade": "SMP 7",
+  "level": 30,
+  "band": "SMP",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis dan memecahkan masalah: speaking interaction and pronunciation",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Thank you\" dibalas…",
+   "a": "You are welcome",
+   "o": [
+    "You are welcome",
+    "Good luck",
+    "Sorry"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"Y\"."
+  ],
+  "explainOnFail": "\"Thank you\" dibalas… Jawabannya: You are welcome. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Bahasa Inggris difokuskan pada \"Menganalisis dan memecahkan masalah: speaking interaction and pronunciation\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: speaking interaction and pronunciation\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: speaking interaction and pronunciation\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-031",
+  "grade": "SMP 7",
+  "level": 31,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "hakikat sains dan metode ilmiah",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Satuan SI untuk panjang…",
+   "a": "Meter",
+   "o": [
+    "Mil",
+    "Inci",
+    "Meter"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Satuan SI untuk panjang… Jawabannya: Meter. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"hakikat sains dan metode ilmiah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"hakikat sains dan metode ilmiah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"hakikat sains dan metode ilmiah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-032",
+  "grade": "SMP 7",
+  "level": 32,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "klasifikasi makhluk hidup",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keanekaragaman hayati Indonesia tinggi karena…",
+   "a": "Posisi tropis dan banyak pulau",
+   "o": [
+    "Posisi tropis dan banyak pulau",
+    "Gurun luas",
+    "Musim dingin panjang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Keanekaragaman hayati Indonesia tinggi karena… Jawabannya: Posisi tropis dan banyak pulau. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"klasifikasi makhluk hidup\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"klasifikasi makhluk hidup\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"klasifikasi makhluk hidup\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-033",
+  "grade": "SMP 7",
+  "level": 33,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "organisasi kehidupan dan sel",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mata berfungsi untuk…",
+   "a": "Melihat",
+   "o": [
+    "Mencium",
+    "Melihat",
+    "Mendengar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Mata berfungsi untuk… Jawabannya: Melihat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"organisasi kehidupan dan sel\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"organisasi kehidupan dan sel\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"organisasi kehidupan dan sel\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-034",
+  "grade": "SMP 7",
+  "level": 34,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "zat dan perubahannya",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Air dipanaskan hingga mendidih lalu menguap: wujudnya berubah…",
+   "a": "Cair menjadi gas",
+   "o": [
+    "Cair menjadi gas",
+    "Gas menjadi padat",
+    "Padat menjadi cair"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"C\"."
+  ],
+  "explainOnFail": "Air dipanaskan hingga mendidih lalu menguap: wujudnya berubah… Jawabannya: Cair menjadi gas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"zat dan perubahannya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"zat dan perubahannya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"zat dan perubahannya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-035",
+  "grade": "SMP 7",
+  "level": 35,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "suhu dan kalor",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perpindahan kalor tanpa zat perantara disebut…",
+   "a": "Radiasi",
+   "o": [
+    "Konduksi",
+    "Konveksi",
+    "Radiasi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"R\"."
+  ],
+  "explainOnFail": "Perpindahan kalor tanpa zat perantara disebut… Jawabannya: Radiasi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"suhu dan kalor\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"suhu dan kalor\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"suhu dan kalor\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-036",
+  "grade": "SMP 7",
+  "level": 36,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "gerak dan gaya",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gaya gesek antara ban dan jalan membantu kendaraan…",
+   "a": "Bergerak dan berhenti dengan aman",
+   "o": [
+    "Terbang",
+    "Bergerak dan berhenti dengan aman",
+    "Menghilang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Gaya gesek antara ban dan jalan membantu kendaraan… Jawabannya: Bergerak dan berhenti dengan aman. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"gerak dan gaya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"gerak dan gaya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"gerak dan gaya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-037",
+  "grade": "SMP 7",
+  "level": 37,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "energi dan usaha",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Momentum adalah hasil kali…",
+   "a": "Massa × kecepatan",
+   "o": [
+    "Massa × kecepatan",
+    "Gaya × waktu",
+    "Massa × percepatan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Momentum adalah hasil kali… Jawabannya: Massa × kecepatan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"energi dan usaha\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"energi dan usaha\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"energi dan usaha\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-038",
+  "grade": "SMP 7",
+  "level": 38,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "ekosistem",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Hubungan makan-makan dalam ekosistem disebut…",
+   "a": "Rantai makanan",
+   "o": [
+    "Simbiosis",
+    "Adaptasi",
+    "Rantai makanan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"R\"."
+  ],
+  "explainOnFail": "Hubungan makan-makan dalam ekosistem disebut… Jawabannya: Rantai makanan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"ekosistem\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"ekosistem\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"ekosistem\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-039",
+  "grade": "SMP 7",
+  "level": 39,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "pencemaran lingkungan",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sumber energi terbarukan contohnya…",
+   "a": "Matahari dan angin",
+   "o": [
+    "Matahari dan angin",
+    "Minyak bumi",
+    "Batu bara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sumber energi terbarukan contohnya… Jawabannya: Matahari dan angin. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"pencemaran lingkungan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"pencemaran lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pencemaran lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-040",
+  "grade": "SMP 7",
+  "level": 40,
+  "band": "SMP",
+  "subject": "IPA terpadu",
+  "conceptTag": "bumi, tata surya dan mitigasi",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Peristiwa Bulan menutupi Matahari disebut…",
+   "a": "Gerhana Matahari",
+   "o": [
+    "Transit",
+    "Gerhana Matahari",
+    "Gerhana Bulan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"G\"."
+  ],
+  "explainOnFail": "Peristiwa Bulan menutupi Matahari disebut… Jawabannya: Gerhana Matahari. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPA terpadu difokuskan pada \"bumi, tata surya dan mitigasi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"bumi, tata surya dan mitigasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bumi, tata surya dan mitigasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-041",
+  "grade": "SMP 7",
+  "level": 41,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: interaksi sosial dan lembaga sosial",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mobilitas sosial adalah…",
+   "a": "Perpindahan kedudukan sosial",
+   "o": [
+    "Perpindahan rumah saja",
+    "Perpindahan kedudukan sosial",
+    "Perjalanan wisata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Mobilitas sosial adalah… Jawabannya: Perpindahan kedudukan sosial. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: interaksi sosial dan lembaga sosial\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: interaksi sosial dan lembaga sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: interaksi sosial dan lembaga sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-042",
+  "grade": "SMP 7",
+  "level": 42,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: ruang dan konektivitas antarruang",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Skala peta 1:100.000 artinya 1 cm di peta = … km asli",
+   "a": "1 km",
+   "o": [
+    "1 km",
+    "10 km",
+    "100 km"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Skala peta 1:100.000 artinya 1 cm di peta = … km asli Jawabannya: 1 km. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: ruang dan konektivitas antarruang\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: ruang dan konektivitas antarruang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: ruang dan konektivitas antarruang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-043",
+  "grade": "SMP 7",
+  "level": 43,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kegiatan ekonomi dan pasar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pasar adalah tempat…",
+   "a": "Terjadinya transaksi jual beli",
+   "o": [
+    "Rumah saja",
+    "Sekolah",
+    "Terjadinya transaksi jual beli"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Pasar adalah tempat… Jawabannya: Terjadinya transaksi jual beli. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: kegiatan ekonomi dan pasar\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kegiatan ekonomi dan pasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kegiatan ekonomi dan pasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-044",
+  "grade": "SMP 7",
+  "level": 44,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: permintaan, penawaran dan harga",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Harga terbentuk oleh pertemuan…",
+   "a": "Permintaan dan penawaran",
+   "o": [
+    "Pemerintah selalu",
+    "Permintaan dan penawaran",
+    "Keinginan penjual saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Harga terbentuk oleh pertemuan… Jawabannya: Permintaan dan penawaran. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: permintaan, penawaran dan harga\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: permintaan, penawaran dan harga\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: permintaan, penawaran dan harga\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-045",
+  "grade": "SMP 7",
+  "level": 45,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: perubahan sosial dan globalisasi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perubahan sosial terjadi karena…",
+   "a": "Masyarakat beradaptasi dengan hal baru",
+   "o": [
+    "Masyarakat beradaptasi dengan hal baru",
+    "Alam saja",
+    "Tidak ada sebab"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Perubahan sosial terjadi karena… Jawabannya: Masyarakat beradaptasi dengan hal baru. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: perubahan sosial dan globalisasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: perubahan sosial dan globalisasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: perubahan sosial dan globalisasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-046",
+  "grade": "SMP 7",
+  "level": 46,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: sejarah Indonesia dan kronologi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kronologi membantu kita memahami…",
+   "a": "Urutan peristiwa secara runtut",
+   "o": [
+    "Warna bendera",
+    "Urutan peristiwa secara runtut",
+    "Nama kota"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"U\"."
+  ],
+  "explainOnFail": "Kronologi membantu kita memahami… Jawabannya: Urutan peristiwa secara runtut. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: sejarah Indonesia dan kronologi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: sejarah Indonesia dan kronologi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: sejarah Indonesia dan kronologi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-047",
+  "grade": "SMP 7",
+  "level": 47,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: geografi penduduk dan lingkungan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Migrasi adalah…",
+   "a": "Perpindahan penduduk antarwilayah",
+   "o": [
+    "Perdagangan",
+    "Perpindahan penduduk antarwilayah",
+    "Perjalanan wisata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Migrasi adalah… Jawabannya: Perpindahan penduduk antarwilayah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: geografi penduduk dan lingkungan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: geografi penduduk dan lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: geografi penduduk dan lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-048",
+  "grade": "SMP 7",
+  "level": 48,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: keragaman budaya dan konflik",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keragaman budaya Indonesia terlihat pada…",
+   "a": "Bahasa, adat dan rumah adat tiap daerah",
+   "o": [
+    "Satu pakaian saja",
+    "Bahasa, adat dan rumah adat tiap daerah",
+    "Satu bahasa saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Keragaman budaya Indonesia terlihat pada… Jawabannya: Bahasa, adat dan rumah adat tiap daerah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: keragaman budaya dan konflik\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: keragaman budaya dan konflik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: keragaman budaya dan konflik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-049",
+  "grade": "SMP 7",
+  "level": 49,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: pembangunan dan ketimpangan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pemanfaatan sumber daya harus…",
+   "a": "Bijak agar berkelanjutan",
+   "o": [
+    "Boros",
+    "Dihabiskan sekaligus",
+    "Bijak agar berkelanjutan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Pemanfaatan sumber daya harus… Jawabannya: Bijak agar berkelanjutan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: pembangunan dan ketimpangan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: pembangunan dan ketimpangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: pembangunan dan ketimpangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-050",
+  "grade": "SMP 7",
+  "level": 50,
+  "band": "SMP",
+  "subject": "IPS terpadu",
+  "conceptTag": "Menganalisis dan memecahkan masalah: literasi data sosial",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Data sosial disajikan agar…",
+   "a": "Mudah dibaca dan dibandingkan",
+   "o": [
+    "Mudah dibaca dan dibandingkan",
+    "Dirahasiakan",
+    "Sulit dipahami"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Data sosial disajikan agar… Jawabannya: Mudah dibaca dan dibandingkan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi IPS terpadu difokuskan pada \"Menganalisis dan memecahkan masalah: literasi data sosial\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: literasi data sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: literasi data sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Lower Secondary Stage 7",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMP7-051",
+  "grade": "SMP 7",
+  "level": 51,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: identitas diri dan keberagaman",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Toleransi",
+    "Egois",
+    "Acuh tak acuh"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: identitas diri dan keberagaman\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: identitas diri dan keberagaman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: identitas diri dan keberagaman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-052",
+  "grade": "SMP 7",
+  "level": 52,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: aturan dan tanggung jawab",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyelesaikan tugas tepat waktu menunjukkan…",
+   "a": "Tanggung jawab",
+   "o": [
+    "Tanggung jawab",
+    "Kemalasan",
+    "Pemborosan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menyelesaikan tugas tepat waktu menunjukkan… Jawabannya: Tanggung jawab. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: aturan dan tanggung jawab\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: aturan dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: aturan dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-053",
+  "grade": "SMP 7",
+  "level": 53,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: hak dan kewajiban",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Hak dan kewajiban harus…",
+   "a": "Dilakukan seimbang",
+   "o": [
+    "Dilakukan seimbang",
+    "Mengabaikan kewajiban",
+    "Hanya mengambil hak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Hak dan kewajiban harus… Jawabannya: Dilakukan seimbang. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: hak dan kewajiban\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: hak dan kewajiban\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: hak dan kewajiban\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-054",
+  "grade": "SMP 7",
+  "level": 54,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: nilai Pancasila dalam tindakan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap yang paling tepat terkait \"nilai Pancasila dalam tindakan\" adalah…",
+   "a": "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+   "o": [
+    "Mengabaikan orang lain",
+    "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+    "Mementingkan diri sendiri"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Sikap yang paling tepat terkait \"nilai Pancasila dalam tindakan\" adalah… Jawabannya: Bersikap baik, bertanggung jawab dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: nilai Pancasila dalam tindakan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: nilai Pancasila dalam tindakan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: nilai Pancasila dalam tindakan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-055",
+  "grade": "SMP 7",
+  "level": 55,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: musyawarah dan keputusan bersama",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Paksa seenaknya",
+    "Musyawarah mufakat",
+    "Undi tanpa diskusi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: musyawarah dan keputusan bersama\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: musyawarah dan keputusan bersama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: musyawarah dan keputusan bersama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-056",
+  "grade": "SMP 7",
+  "level": 56,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: simbol dan makna kebangsaan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Lambang negara Indonesia…",
+   "a": "Garuda Pancasila",
+   "o": [
+    "Pohon beringin",
+    "Bunga melati",
+    "Garuda Pancasila"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"G\"."
+  ],
+  "explainOnFail": "Lambang negara Indonesia… Jawabannya: Garuda Pancasila. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: simbol dan makna kebangsaan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: simbol dan makna kebangsaan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: simbol dan makna kebangsaan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-057",
+  "grade": "SMP 7",
+  "level": 57,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: hidup rukun dan toleransi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Acuh tak acuh",
+    "Toleransi",
+    "Egois"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: hidup rukun dan toleransi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: hidup rukun dan toleransi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: hidup rukun dan toleransi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-058",
+  "grade": "SMP 7",
+  "level": 58,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: gotong royong dan kepedulian",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap tepat saat teman kesulitan adalah…",
+   "a": "Membantu dengan tulus",
+   "o": [
+    "Membantu dengan tulus",
+    "Meninggalkan",
+    "Menertawakan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sikap tepat saat teman kesulitan adalah… Jawabannya: Membantu dengan tulus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: gotong royong dan kepedulian\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: gotong royong dan kepedulian\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: gotong royong dan kepedulian\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-059",
+  "grade": "SMP 7",
+  "level": 59,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: konstitusi dan norma dasar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Norma berfungsi untuk…",
+   "a": "Mengatur perilaku agar tertib",
+   "o": [
+    "Menghukum tanpa sebab",
+    "Mengatur perilaku agar tertib",
+    "Membatasi kebebasan tanpa alasan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Norma berfungsi untuk… Jawabannya: Mengatur perilaku agar tertib. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: konstitusi dan norma dasar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: konstitusi dan norma dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: konstitusi dan norma dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-060",
+  "grade": "SMP 7",
+  "level": 60,
+  "band": "SMP",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Menganalisis dan memecahkan masalah: partisipasi warga dan refleksi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Paksa seenaknya",
+    "Musyawarah mufakat",
+    "Undi tanpa diskusi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Pendidikan Pancasila difokuskan pada \"Menganalisis dan memecahkan masalah: partisipasi warga dan refleksi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: partisipasi warga dan refleksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: partisipasi warga dan refleksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-061",
+  "grade": "SMP 7",
+  "level": 61,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: sistem komputer dan perangkat",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perangkat keras adalah bagian komputer yang…",
+   "a": "Dapat disentuh/dilihat bentuknya",
+   "o": [
+    "Dapat disentuh/dilihat bentuknya",
+    "Hanya suara",
+    "Tidak terlihat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Perangkat keras adalah bagian komputer yang… Jawabannya: Dapat disentuh/dilihat bentuknya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: sistem komputer dan perangkat\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: sistem komputer dan perangkat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: sistem komputer dan perangkat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-062",
+  "grade": "SMP 7",
+  "level": 62,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: representasi data",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bilangan biner 1010 dalam desimal adalah…",
+   "a": "10",
+   "o": [
+    "11",
+    "10",
+    "9"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Bilangan biner 1010 dalam desimal adalah… Jawabannya: 10. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: representasi data\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: representasi data\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: representasi data\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-063",
+  "grade": "SMP 7",
+  "level": 63,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: berpikir komputasional",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berpikir komputasional dimulai dengan…",
+   "a": "Memecah masalah menjadi bagian kecil",
+   "o": [
+    "Memecah masalah menjadi bagian kecil",
+    "Menghafal kode rumit",
+    "Menebak jawaban"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Berpikir komputasional dimulai dengan… Jawabannya: Memecah masalah menjadi bagian kecil. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: berpikir komputasional\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: berpikir komputasional\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: berpikir komputasional\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-064",
+  "grade": "SMP 7",
+  "level": 64,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: algoritma dan pemrograman",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Tidak membagikan data pribadi sembarangan",
+    "Mengunggah semua foto",
+    "Membagikan kata sandi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: algoritma dan pemrograman\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: algoritma dan pemrograman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: algoritma dan pemrograman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-065",
+  "grade": "SMP 7",
+  "level": 65,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: jaringan komputer dan internet",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Internet adalah…",
+   "a": "Jaringan komputer global yang terhubung",
+   "o": [
+    "Radio saja",
+    "Satu komputer besar",
+    "Jaringan komputer global yang terhubung"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Internet adalah… Jawabannya: Jaringan komputer global yang terhubung. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: jaringan komputer dan internet\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: jaringan komputer dan internet\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: jaringan komputer dan internet\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-066",
+  "grade": "SMP 7",
+  "level": 66,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: keamanan dan privasi digital",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Tidak membagikan data pribadi sembarangan",
+    "Mengunggah semua foto",
+    "Membagikan kata sandi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: keamanan dan privasi digital\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: keamanan dan privasi digital\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: keamanan dan privasi digital\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-067",
+  "grade": "SMP 7",
+  "level": 67,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: analisis data",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Data [11, 15, 6, 6]. Nilai terbesarnya…",
+   "a": "15",
+   "o": [
+    "15",
+    "6",
+    "15 (lain)"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Data [11, 15, 6, 6]. Nilai terbesarnya… Jawabannya: 15. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: analisis data\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: analisis data\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: analisis data\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-068",
+  "grade": "SMP 7",
+  "level": 68,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: dampak sosial informatika",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kolaborasi proyek digital berarti…",
+   "a": "Bekerja sama dalam tim secara daring",
+   "o": [
+    "Mengerjakan sendiri semua",
+    "Meniru proyek orang",
+    "Bekerja sama dalam tim secara daring"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kolaborasi proyek digital berarti… Jawabannya: Bekerja sama dalam tim secara daring. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: dampak sosial informatika\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: dampak sosial informatika\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: dampak sosial informatika\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-069",
+  "grade": "SMP 7",
+  "level": 69,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kolaborasi dan proyek digital",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kolaborasi proyek digital berarti…",
+   "a": "Bekerja sama dalam tim secara daring",
+   "o": [
+    "Mengerjakan sendiri semua",
+    "Bekerja sama dalam tim secara daring",
+    "Meniru proyek orang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kolaborasi proyek digital berarti… Jawabannya: Bekerja sama dalam tim secara daring. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: kolaborasi dan proyek digital\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kolaborasi dan proyek digital\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kolaborasi dan proyek digital\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-070",
+  "grade": "SMP 7",
+  "level": 70,
+  "band": "SMP",
+  "subject": "Informatika",
+  "conceptTag": "Menganalisis dan memecahkan masalah: evaluasi solusi komputasional",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengevaluasi solusi komputasi berarti…",
+   "a": "Memeriksa apakah solusi tepat dan efisien",
+   "o": [
+    "Mengabaikan hasil",
+    "Memeriksa apakah solusi tepat dan efisien",
+    "Menghapus program"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Mengevaluasi solusi komputasi berarti… Jawabannya: Memeriksa apakah solusi tepat dan efisien. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Informatika difokuskan pada \"Menganalisis dan memecahkan masalah: evaluasi solusi komputasional\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: evaluasi solusi komputasional\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: evaluasi solusi komputasional\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-071",
+  "grade": "SMP 7",
+  "level": 71,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: unsur rupa dan prinsip desain",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Prinsip desain keseimbangan membuat karya…",
+   "a": "Terlihat seimbang dan nyaman",
+   "o": [
+    "Selalu simetris",
+    "Terlihat seimbang dan nyaman",
+    "Tidak beraturan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Prinsip desain keseimbangan membuat karya… Jawabannya: Terlihat seimbang dan nyaman. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: unsur rupa dan prinsip desain\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: unsur rupa dan prinsip desain\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: unsur rupa dan prinsip desain\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-072",
+  "grade": "SMP 7",
+  "level": 72,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: musik dan pola ritme",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Ritme adalah…",
+   "a": "Pola keteraturan bunyi/ketukan",
+   "o": [
+    "Pola keteraturan bunyi/ketukan",
+    "Alat musik saja",
+    "Warna lagu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Ritme adalah… Jawabannya: Pola keteraturan bunyi/ketukan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: musik dan pola ritme\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: musik dan pola ritme\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: musik dan pola ritme\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-073",
+  "grade": "SMP 7",
+  "level": 73,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: gerak tari dan ekspresi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gerak tari mengekspresikan…",
+   "a": "Perasaan dan cerita",
+   "o": [
+    "Perasaan dan cerita",
+    "Tulisan saja",
+    "Hitungan matematika"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Gerak tari mengekspresikan… Jawabannya: Perasaan dan cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: gerak tari dan ekspresi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: gerak tari dan ekspresi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: gerak tari dan ekspresi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-074",
+  "grade": "SMP 7",
+  "level": 74,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: teater dan peran",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Teater adalah…",
+   "a": "Pertunjukan peran di panggung",
+   "o": [
+    "Lagu saja",
+    "Lukisan di dinding",
+    "Pertunjukan peran di panggung"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Teater adalah… Jawabannya: Pertunjukan peran di panggung. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: teater dan peran\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: teater dan peran\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: teater dan peran\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-075",
+  "grade": "SMP 7",
+  "level": 75,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: seni tradisi dan kontemporer",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Seni tradisi berkembang dari…",
+   "a": "Budaya masyarakat setempat",
+   "o": [
+    "Budaya masyarakat setempat",
+    "Negara lain saja",
+    "Mesin saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Seni tradisi berkembang dari… Jawabannya: Budaya masyarakat setempat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: seni tradisi dan kontemporer\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: seni tradisi dan kontemporer\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: seni tradisi dan kontemporer\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-076",
+  "grade": "SMP 7",
+  "level": 76,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: apresiasi dan kritik karya",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Apresiasi karya berarti…",
+   "a": "Menghargai dan memahami karya",
+   "o": [
+    "Menghargai dan memahami karya",
+    "Meniru persis",
+    "Mencela tanpa alasan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Apresiasi karya berarti… Jawabannya: Menghargai dan memahami karya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: apresiasi dan kritik karya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: apresiasi dan kritik karya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: apresiasi dan kritik karya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-077",
+  "grade": "SMP 7",
+  "level": 77,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: eksplorasi media dan teknik",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menggambar dari pengamatan dimulai dengan…",
+   "a": "Mengamati bentuk objek dengan saksama",
+   "o": [
+    "Menebak bentuk",
+    "Mengamati bentuk objek dengan saksama",
+    "Mewarnai dulu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menggambar dari pengamatan dimulai dengan… Jawabannya: Mengamati bentuk objek dengan saksama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: eksplorasi media dan teknik\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: eksplorasi media dan teknik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: eksplorasi media dan teknik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-078",
+  "grade": "SMP 7",
+  "level": 78,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: perancangan karya",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Teater adalah…",
+   "a": "Pertunjukan peran di panggung",
+   "o": [
+    "Lukisan di dinding",
+    "Pertunjukan peran di panggung",
+    "Lagu saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Teater adalah… Jawabannya: Pertunjukan peran di panggung. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: perancangan karya\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: perancangan karya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: perancangan karya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-079",
+  "grade": "SMP 7",
+  "level": 79,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kolaborasi artistik",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kolaborasi seni berarti…",
+   "a": "Bekerja sama membuat karya",
+   "o": [
+    "Bekerja sama membuat karya",
+    "Bekerja sendiri selalu",
+    "Meniru karya orang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kolaborasi seni berarti… Jawabannya: Bekerja sama membuat karya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: kolaborasi artistik\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kolaborasi artistik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kolaborasi artistik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-080",
+  "grade": "SMP 7",
+  "level": 80,
+  "band": "SMP",
+  "subject": "Seni & budaya",
+  "conceptTag": "Menganalisis dan memecahkan masalah: presentasi portofolio",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Portofolio karya berisi…",
+   "a": "Kumpulan karya dan proses pembuatannya",
+   "o": [
+    "Kumpulan karya dan proses pembuatannya",
+    "Satu foto saja",
+    "Nilai ulangan saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Portofolio karya berisi… Jawabannya: Kumpulan karya dan proses pembuatannya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Seni & budaya difokuskan pada \"Menganalisis dan memecahkan masalah: presentasi portofolio\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: presentasi portofolio\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: presentasi portofolio\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-081",
+  "grade": "SMP 7",
+  "level": 81,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: gerak lokomotor dan nonlokomotor",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gerak lokomotor adalah gerak yang…",
+   "a": "Berpindah tempat",
+   "o": [
+    "Berpindah tempat",
+    "Berputar saja",
+    "Di tempat saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Gerak lokomotor adalah gerak yang… Jawabannya: Berpindah tempat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: gerak lokomotor dan nonlokomotor\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: gerak lokomotor dan nonlokomotor\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: gerak lokomotor dan nonlokomotor\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-082",
+  "grade": "SMP 7",
+  "level": 82,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: permainan dan kerja sama",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dalam permainan beregu, kerja sama membuat…",
+   "a": "Tim bermain lebih baik",
+   "o": [
+    "Aturan diabaikan",
+    "Satu orang mendominasi",
+    "Tim bermain lebih baik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Dalam permainan beregu, kerja sama membuat… Jawabannya: Tim bermain lebih baik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: permainan dan kerja sama\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: permainan dan kerja sama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: permainan dan kerja sama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-083",
+  "grade": "SMP 7",
+  "level": 83,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kebugaran jasmani",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Latihan kebugaran membuat tubuh…",
+   "a": "Lebih kuat dan bugar",
+   "o": [
+    "Lebih kuat dan bugar",
+    "Lebih lemas",
+    "Cepat sakit"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Latihan kebugaran membuat tubuh… Jawabannya: Lebih kuat dan bugar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: kebugaran jasmani\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kebugaran jasmani\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kebugaran jasmani\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-084",
+  "grade": "SMP 7",
+  "level": 84,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: koordinasi dan keseimbangan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keseimbangan dilatih dengan…",
+   "a": "Berdiri satu kaki",
+   "o": [
+    "Berbaring",
+    "Duduk diam",
+    "Berdiri satu kaki"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Keseimbangan dilatih dengan… Jawabannya: Berdiri satu kaki. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: koordinasi dan keseimbangan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: koordinasi dan keseimbangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: koordinasi dan keseimbangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-085",
+  "grade": "SMP 7",
+  "level": 85,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: pola hidup bersih dan sehat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makanan bergizi seimbang mengandung…",
+   "a": "Karbohidrat, protein, vitamin dan mineral",
+   "o": [
+    "Karbohidrat, protein, vitamin dan mineral",
+    "Gula saja",
+    "Lemak saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Makanan bergizi seimbang mengandung… Jawabannya: Karbohidrat, protein, vitamin dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: pola hidup bersih dan sehat\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: pola hidup bersih dan sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: pola hidup bersih dan sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-086",
+  "grade": "SMP 7",
+  "level": 86,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: gizi dan hidrasi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makanan bergizi seimbang mengandung…",
+   "a": "Karbohidrat, protein, vitamin dan mineral",
+   "o": [
+    "Lemak saja",
+    "Gula saja",
+    "Karbohidrat, protein, vitamin dan mineral"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Makanan bergizi seimbang mengandung… Jawabannya: Karbohidrat, protein, vitamin dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: gizi dan hidrasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: gizi dan hidrasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: gizi dan hidrasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-087",
+  "grade": "SMP 7",
+  "level": 87,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: keselamatan diri",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keselamatan saat olahraga berarti…",
+   "a": "Pemanasan dan memakai pelindung seperlunya",
+   "o": [
+    "Bermain tanpa aturan",
+    "Pemanasan dan memakai pelindung seperlunya",
+    "Memaksakan diri saat cedera"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Keselamatan saat olahraga berarti… Jawabannya: Pemanasan dan memakai pelindung seperlunya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: keselamatan diri\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: keselamatan diri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: keselamatan diri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-088",
+  "grade": "SMP 7",
+  "level": 88,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: olahraga dan aturan permainan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dalam permainan beregu, kerja sama membuat…",
+   "a": "Tim bermain lebih baik",
+   "o": [
+    "Aturan diabaikan",
+    "Satu orang mendominasi",
+    "Tim bermain lebih baik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Dalam permainan beregu, kerja sama membuat… Jawabannya: Tim bermain lebih baik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: olahraga dan aturan permainan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: olahraga dan aturan permainan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: olahraga dan aturan permainan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-089",
+  "grade": "SMP 7",
+  "level": 89,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kesehatan mental dan emosi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga kesehatan mental dapat dengan…",
+   "a": "Istirahat cukup dan bercerita pada orang tepercaya",
+   "o": [
+    "Memendam masalah",
+    "Marah-marah",
+    "Istirahat cukup dan bercerita pada orang tepercaya"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"I\"."
+  ],
+  "explainOnFail": "Menjaga kesehatan mental dapat dengan… Jawabannya: Istirahat cukup dan bercerita pada orang tepercaya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: kesehatan mental dan emosi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kesehatan mental dan emosi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kesehatan mental dan emosi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-090",
+  "grade": "SMP 7",
+  "level": 90,
+  "band": "SMP",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Menganalisis dan memecahkan masalah: evaluasi kebiasaan sehat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengevaluasi kebiasaan sehat…",
+   "a": "Melihat mana yang sudah baik dan diperbaiki",
+   "o": [
+    "Menyalahkan orang lain",
+    "Melihat mana yang sudah baik dan diperbaiki",
+    "Mengabaikan kebiasaan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Mengevaluasi kebiasaan sehat… Jawabannya: Melihat mana yang sudah baik dan diperbaiki. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi PJOK & kesehatan difokuskan pada \"Menganalisis dan memecahkan masalah: evaluasi kebiasaan sehat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: evaluasi kebiasaan sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: evaluasi kebiasaan sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-091",
+  "grade": "SMP 7",
+  "level": 91,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: mengenal nilai kebaikan dan kasih",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mengabaikan adik",
+    "Melawan orang tua",
+    "Mendengarkan dan membantu orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: mengenal nilai kebaikan dan kasih\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: mengenal nilai kebaikan dan kasih\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: mengenal nilai kebaikan dan kasih\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-092",
+  "grade": "SMP 7",
+  "level": 92,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: rasa syukur dan refleksi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Ungkapan syukur yang tepat…",
+   "a": "Berterima kasih dan menjaga nikmat",
+   "o": [
+    "Mengeluh terus",
+    "Berterima kasih dan menjaga nikmat",
+    "Boros merayakan nikmat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Ungkapan syukur yang tepat… Jawabannya: Berterima kasih dan menjaga nikmat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: rasa syukur dan refleksi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: rasa syukur dan refleksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: rasa syukur dan refleksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-093",
+  "grade": "SMP 7",
+  "level": 93,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kejujuran dan tanggung jawab",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Berkata benar walau mengaku salah itu…",
+   "a": "Jujur",
+   "o": [
+    "Menyembunyikan kesalahan",
+    "Berbohong",
+    "Jujur"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Berkata benar walau mengaku salah itu… Jawabannya: Jujur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: kejujuran dan tanggung jawab\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kejujuran dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kejujuran dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-094",
+  "grade": "SMP 7",
+  "level": 94,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menghormati keluarga dan sesama",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mendengarkan dan membantu orang tua",
+    "Mengabaikan adik",
+    "Melawan orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: menghormati keluarga dan sesama\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menghormati keluarga dan sesama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menghormati keluarga dan sesama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-095",
+  "grade": "SMP 7",
+  "level": 95,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: ibadah dan praktik sesuai keyakinan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Berdoa sebelum belajar menunjukkan…",
+   "a": "Bersyukur dan memohon petunjuk",
+   "o": [
+    "Bersyukur dan memohon petunjuk",
+    "Malas belajar",
+    "Sombong"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Berdoa sebelum belajar menunjukkan… Jawabannya: Bersyukur dan memohon petunjuk. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: ibadah dan praktik sesuai keyakinan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: ibadah dan praktik sesuai keyakinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: ibadah dan praktik sesuai keyakinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-096",
+  "grade": "SMP 7",
+  "level": 96,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: kepedulian dan berbagi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap tepat saat teman kesulitan adalah…",
+   "a": "Membantu dengan tulus",
+   "o": [
+    "Menertawakan",
+    "Membantu dengan tulus",
+    "Meninggalkan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sikap tepat saat teman kesulitan adalah… Jawabannya: Membantu dengan tulus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: kepedulian dan berbagi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: kepedulian dan berbagi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: kepedulian dan berbagi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-097",
+  "grade": "SMP 7",
+  "level": 97,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: mengelola diri dan perilaku",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Etika dalam pergaulan menuntut kita…",
+   "a": "Sopan dan menghormati orang lain",
+   "o": [
+    "Memotong pembicaraan",
+    "Sopan dan menghormati orang lain",
+    "Berbicara kasar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Etika dalam pergaulan menuntut kita… Jawabannya: Sopan dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: mengelola diri dan perilaku\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: mengelola diri dan perilaku\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: mengelola diri dan perilaku\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-098",
+  "grade": "SMP 7",
+  "level": 98,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: menghargai perbedaan keyakinan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Acuh tak acuh",
+    "Egois",
+    "Toleransi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: menghargai perbedaan keyakinan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: menghargai perbedaan keyakinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: menghargai perbedaan keyakinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-099",
+  "grade": "SMP 7",
+  "level": 99,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: etika dalam kehidupan sehari-hari",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Etika dalam pergaulan menuntut kita…",
+   "a": "Sopan dan menghormati orang lain",
+   "o": [
+    "Memotong pembicaraan",
+    "Berbicara kasar",
+    "Sopan dan menghormati orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Etika dalam pergaulan menuntut kita… Jawabannya: Sopan dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: etika dalam kehidupan sehari-hari\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: etika dalam kehidupan sehari-hari\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: etika dalam kehidupan sehari-hari\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMP7-100",
+  "grade": "SMP 7",
+  "level": 100,
+  "band": "SMP",
+  "subject": "Agama & karakter",
+  "conceptTag": "Menganalisis dan memecahkan masalah: proyek kebaikan di lingkungan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mendengarkan dan membantu orang tua",
+    "Melawan orang tua",
+    "Mengabaikan adik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMP 7, materi Agama & karakter difokuskan pada \"Menganalisis dan memecahkan masalah: proyek kebaikan di lingkungan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis dan memecahkan masalah: proyek kebaikan di lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis dan memecahkan masalah: proyek kebaikan di lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMP 7. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ }
+]

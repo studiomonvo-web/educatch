@@ -1,0 +1,24 @@
+EDUCATCHGAMES v37 — kucing pendamping, materi tetap
+
+Perubahan:
+- v36 (9 tugas acak: lap kaca, tarik mainan, susun bentuk, palu, tirai, siram, perahu)
+  DICABUT dari build. Semua permainan kembali ke modul materi aslinya per mapel:
+  susun kata, campur warna, percakapan situasional, aksi & dampak (Pancasila),
+  linimasa sejarah, neraca persamaan, bengkel angka, bilangan biner, dll.
+- src/v37.js: kucing pendamping di semua permainan, memakai 20 pose (assets/v37/cat_01..20.webp,
+  diambil dari assets/cat_pack, sudah dikecilkan):
+    mulai level  -> melambai
+    menyeret     -> lari kiri/kanan mengikuti arah gerak jari, pegang saat jari diam
+    diam 4 detik -> menunjuk ke arah area main (atas / kiri / kanan)
+    salah        -> malu + bergoyang (kucing setengah badan "shy" dari tepi)
+    menang       -> tada & lompat bergantian + kucing gantung bersorak dari atas
+    diam lama    -> kucing gantung mengintip / melambai / makan dari atas
+- Kucing berdiri di pojok kanan bawah (area pasir) supaya tidak menutup soal/tombol;
+  pindah ke pojok kiri kalau jari bermain di pojok kanan bawah.
+- v30 (chip acak "KEREN!/GG!/SUPER") dan v34 (paksa satu pose) dikeluarkan dari build.
+- Latar, menu, HUD, ikon, kartu "Bagus!" tidak diubah.
+
+Build & jalan:
+  node build.cjs
+  node serve.cjs   -> http://127.0.0.1:8123
+Preview: recording/EDUCATCHGAMES_v37_preview.mp4, preview_v37_story.png, preview_v37_menang.png

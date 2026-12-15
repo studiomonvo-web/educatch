@@ -1,0 +1,4195 @@
+[
+ {
+  "id": "SD1-001",
+  "grade": "SD 1",
+  "level": 1,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "membilang 1–10",
+  "difficulty": 1,
+  "module": "count",
+  "locale": {
+   "id": {
+    "prompt": "Masukkan 9 anggur ke keranjang!"
+   }
+  },
+  "config": {
+   "n": 9,
+   "f": 4,
+   "x": 3
+  },
+  "hints": [
+   "Hitung satu-satu sambil menunjuk.",
+   "Cari buah yang jenisnya sama dengan gambar.",
+   "Berhenti setelah jumlahnya tepat."
+  ],
+  "explainOnFail": "Hitung satu-satu sampai 9 anggur. Buah lain jangan dimasukkan.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"membilang 1–10\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"membilang 1–10\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membilang 1–10\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-002",
+  "grade": "SD 1",
+  "level": 2,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "membaca dan menulis angka",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Angka 4 dibaca…",
+   "a": "Empat",
+   "o": [
+    "Empat",
+    "Lima",
+    "Tiga"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"E\"."
+  ],
+  "explainOnFail": "Angka 4 dibaca… Jawabannya: Empat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"membaca dan menulis angka\".",
+   "rumus": "0–9 dilafalkan satu per satu",
+   "insight": "12 dibaca dua belas, bukan satu dua",
+   "contoh": "Terapkan \"membaca dan menulis angka\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membaca dan menulis angka\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-003",
+  "grade": "SD 1",
+  "level": 3,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "membandingkan bilangan",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Manakah yang lebih besar: 7 atau 9?",
+   "a": "9",
+   "o": [
+    "9",
+    "17",
+    "7"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"9\"."
+  ],
+  "explainOnFail": "Manakah yang lebih besar: 7 atau 9? Jawabannya: 9. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"membandingkan bilangan\".",
+   "rumus": "garis bilangan: yang kanan lebih besar",
+   "insight": "Jangan hanya lihat digit depan",
+   "contoh": "Terapkan \"membandingkan bilangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membandingkan bilangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-004",
+  "grade": "SD 1",
+  "level": 4,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "penjumlahan sampai 10",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "2 + 6 = …",
+   "a": "8",
+   "o": [
+    "8",
+    "9",
+    "7"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"8\"."
+  ],
+  "explainOnFail": "2 + 6 = … Jawabannya: 8. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"penjumlahan sampai 10\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"penjumlahan sampai 10\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"penjumlahan sampai 10\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-005",
+  "grade": "SD 1",
+  "level": 5,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "pengurangan sampai 10",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "6 + 9 = …",
+   "a": "15",
+   "o": [
+    "15",
+    "14",
+    "16"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "6 + 9 = … Jawabannya: 15. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"pengurangan sampai 10\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"pengurangan sampai 10\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pengurangan sampai 10\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-006",
+  "grade": "SD 1",
+  "level": 6,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "bentuk datar dasar",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku…",
+   "a": "Persegi",
+   "o": [
+    "Persegi",
+    "Segitiga",
+    "Persegi panjang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku… Jawabannya: Persegi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"bentuk datar dasar\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"bentuk datar dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bentuk datar dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-007",
+  "grade": "SD 1",
+  "level": 7,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "pola berulang",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pola merah, biru, merah, biru, merah, … berikutnya…",
+   "a": "Biru",
+   "o": [
+    "Kuning",
+    "Merah",
+    "Biru"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Pola merah, biru, merah, biru, merah, … berikutnya… Jawabannya: Biru. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"pola berulang\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"pola berulang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pola berulang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-008",
+  "grade": "SD 1",
+  "level": 8,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "posisi dan arah",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Arah matahari terbit adalah…",
+   "a": "Timur",
+   "o": [
+    "Barat",
+    "Timur",
+    "Utara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Arah matahari terbit adalah… Jawabannya: Timur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"posisi dan arah\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"posisi dan arah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"posisi dan arah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-009",
+  "grade": "SD 1",
+  "level": 9,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "mengukur panjang nonbaku",
+  "difficulty": 1,
+  "module": "pour",
+  "locale": {
+   "id": {
+    "prompt": "Isi gelas sampai 1/2"
+   }
+  },
+  "config": {
+   "v": 0.5,
+   "l": "1/2",
+   "t": 4,
+   "tol": 0.04
+  },
+  "hints": [
+   "Lihat garis targetnya.",
+   "Berhenti tepat di garis, bukan mirip-mirip.",
+   "Hampir tepat, sesuaikan lagi."
+  ],
+  "explainOnFail": "1/2 harus pas dengan garis, bukan cuma mirip.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"mengukur panjang nonbaku\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengukur panjang nonbaku\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengukur panjang nonbaku\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-010",
+  "grade": "SD 1",
+  "level": 10,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "membaca piktogram",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Diagram kunjungan: Senin 4, Selasa 7, Rabu 6, Kamis 4, Jumat 7. Hari paling ramai…",
+   "a": "Selasa",
+   "o": [
+    "Senin",
+    "Selasa",
+    "Rabu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Diagram kunjungan: Senin 4, Selasa 7, Rabu 6, Kamis 4, Jumat 7. Hari paling ramai… Jawabannya: Selasa. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Matematika difokuskan pada \"membaca piktogram\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"membaca piktogram\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membaca piktogram\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-011",
+  "grade": "SD 1",
+  "level": 11,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menyimak informasi dan instruksi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, informasi penting ditangkap dengan…",
+   "a": "Mendengarkan kata kunci siapa-apa-di mana",
+   "o": [
+    "Mendengarkan kata kunci siapa-apa-di mana",
+    "Menebak tanpa mendengar",
+    "Menghafal semua kata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, informasi penting ditangkap dengan… Jawabannya: Mendengarkan kata kunci siapa-apa-di mana. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menyimak informasi dan instruksi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menyimak informasi dan instruksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menyimak informasi dan instruksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-012",
+  "grade": "SD 1",
+  "level": 12,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: kosakata dan makna kata",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kata untuk benda yang dipakai untuk menulis…",
+   "a": "Pensil",
+   "o": [
+    "Pensil",
+    "Jendela",
+    "Kursi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Kata untuk benda yang dipakai untuk menulis… Jawabannya: Pensil. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: kosakata dan makna kata\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kosakata dan makna kata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kosakata dan makna kata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-013",
+  "grade": "SD 1",
+  "level": 13,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: membaca teks narasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Unsur utama teks narasi antara lain…",
+   "a": "Tokoh, latar dan alur cerita",
+   "o": [
+    "Daftar harga",
+    "Tokoh, latar dan alur cerita",
+    "Data dan grafik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Unsur utama teks narasi antara lain… Jawabannya: Tokoh, latar dan alur cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: membaca teks narasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: membaca teks narasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: membaca teks narasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-014",
+  "grade": "SD 1",
+  "level": 14,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: membaca teks informasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Teks informasi terutama berisi…",
+   "a": "Fakta dan data yang jelas",
+   "o": [
+    "Pantun lucu",
+    "Khayalan tokoh",
+    "Fakta dan data yang jelas"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"F\"."
+  ],
+  "explainOnFail": "Teks informasi terutama berisi… Jawabannya: Fakta dan data yang jelas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: membaca teks informasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: membaca teks informasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: membaca teks informasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-015",
+  "grade": "SD 1",
+  "level": 15,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menemukan gagasan utama",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gagasan utama paragraf terdapat pada…",
+   "a": "Kalimat utama",
+   "o": [
+    "Judul selalu",
+    "Kalimat utama",
+    "Kata terakhir saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Gagasan utama paragraf terdapat pada… Jawabannya: Kalimat utama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menemukan gagasan utama\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menemukan gagasan utama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menemukan gagasan utama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-016",
+  "grade": "SD 1",
+  "level": 16,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menyusun kalimat efektif",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat efektif harus…",
+   "a": "Jelas, hemat kata dan bersubjek-predikat lengkap",
+   "o": [
+    "Panjang dan bertele-tele",
+    "Menggunakan kata asing semua",
+    "Jelas, hemat kata dan bersubjek-predikat lengkap"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat efektif harus… Jawabannya: Jelas, hemat kata dan bersubjek-predikat lengkap. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menyusun kalimat efektif\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menyusun kalimat efektif\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menyusun kalimat efektif\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-017",
+  "grade": "SD 1",
+  "level": 17,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menulis paragraf/teks",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Paragraf yang baik tersusun dari…",
+   "a": "Beberapa kalimat dengan satu ide pokok",
+   "o": [
+    "Beberapa kalimat dengan satu ide pokok",
+    "Kata-kata acak",
+    "Satu kata saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Paragraf yang baik tersusun dari… Jawabannya: Beberapa kalimat dengan satu ide pokok. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menulis paragraf/teks\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menulis paragraf/teks\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menulis paragraf/teks\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-018",
+  "grade": "SD 1",
+  "level": 18,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: berbicara dan presentasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat presentasi, penyaji sebaiknya…",
+   "a": "Berbicara jelas menghadap pendengar",
+   "o": [
+    "Membaca membelakangi pendengar",
+    "Berbisik pelan",
+    "Berbicara jelas menghadap pendengar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Saat presentasi, penyaji sebaiknya… Jawabannya: Berbicara jelas menghadap pendengar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: berbicara dan presentasi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: berbicara dan presentasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: berbicara dan presentasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-019",
+  "grade": "SD 1",
+  "level": 19,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: mengenali fakta dan opini",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat fakta adalah…",
+   "a": "Jakarta adalah ibu kota Indonesia",
+   "o": [
+    "Jakarta kota paling indah",
+    "Jakarta adalah ibu kota Indonesia",
+    "Aku suka Jakarta"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat fakta adalah… Jawabannya: Jakarta adalah ibu kota Indonesia. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: mengenali fakta dan opini\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengenali fakta dan opini\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengenali fakta dan opini\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-020",
+  "grade": "SD 1",
+  "level": 20,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menanggapi teks secara kritis",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Tanggapan kritis terhadap teks sebaiknya disertai…",
+   "a": "Alasan dan bukti",
+   "o": [
+    "Emosi saja",
+    "Tuduhan tanpa dasar",
+    "Alasan dan bukti"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Tanggapan kritis terhadap teks sebaiknya disertai… Jawabannya: Alasan dan bukti. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menanggapi teks secara kritis\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menanggapi teks secara kritis\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menanggapi teks secara kritis\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-021",
+  "grade": "SD 1",
+  "level": 21,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: classroom language and everyday expressions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Good morning\" artinya…",
+   "a": "Selamat pagi",
+   "o": [
+    "Selamat pagi",
+    "Selamat malam",
+    "Sampai jumpa"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "\"Good morning\" artinya… Jawabannya: Selamat pagi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: classroom language and everyday expressions\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: classroom language and everyday expressions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: classroom language and everyday expressions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-022",
+  "grade": "SD 1",
+  "level": 22,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: vocabulary: people, places and things",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"siswa\" adalah…",
+   "a": "Student",
+   "o": [
+    "Teacher",
+    "Friend",
+    "Student"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"siswa\" adalah… Jawabannya: Student. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: vocabulary: people, places and things\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: vocabulary: people, places and things\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: vocabulary: people, places and things\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-023",
+  "grade": "SD 1",
+  "level": 23,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: listening for key information",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, kata kunci berguna untuk…",
+   "a": "Menangkap informasi penting",
+   "o": [
+    "Menangkap informasi penting",
+    "Menebak isi tanpa mendengar",
+    "Mengingat semua kata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, kata kunci berguna untuk… Jawabannya: Menangkap informasi penting. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: listening for key information\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: listening for key information\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: listening for key information\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-024",
+  "grade": "SD 1",
+  "level": 24,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: reading short functional texts",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Tulisan \"No littering\" artinya…",
+   "a": "Dilarang buang sampah",
+   "o": [
+    "Jangan berisik",
+    "Dilarang buang sampah",
+    "Dilarang berlari"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Tulisan \"No littering\" artinya… Jawabannya: Dilarang buang sampah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: reading short functional texts\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: reading short functional texts\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: reading short functional texts\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-025",
+  "grade": "SD 1",
+  "level": 25,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: describing people and objects",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Lawan kata \"happy\" adalah…",
+   "a": "Sad",
+   "o": [
+    "Sad",
+    "Tired",
+    "Angry"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Lawan kata \"happy\" adalah… Jawabannya: Sad. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: describing people and objects\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: describing people and objects\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: describing people and objects\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-026",
+  "grade": "SD 1",
+  "level": 26,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: asking and answering questions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Kata tanya untuk menanyakan orang…",
+   "a": "Who",
+   "o": [
+    "Why",
+    "Where",
+    "Who"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"W\"."
+  ],
+  "explainOnFail": "Kata tanya untuk menanyakan orang… Jawabannya: Who. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: asking and answering questions\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: asking and answering questions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: asking and answering questions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-027",
+  "grade": "SD 1",
+  "level": 27,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: simple sentence construction",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "I ___ to school every day.",
+   "a": "go",
+   "o": [
+    "goes",
+    "going",
+    "go"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"g\"."
+  ],
+  "explainOnFail": "I ___ to school every day. Jawabannya: go. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: simple sentence construction\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: simple sentence construction\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: simple sentence construction\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-028",
+  "grade": "SD 1",
+  "level": 28,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: telling events and experiences",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Yesterday I ___ football with my friends.",
+   "a": "played",
+   "o": [
+    "play",
+    "played",
+    "plays"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"p\"."
+  ],
+  "explainOnFail": "Yesterday I ___ football with my friends. Jawabannya: played. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: telling events and experiences\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: telling events and experiences\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: telling events and experiences\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-029",
+  "grade": "SD 1",
+  "level": 29,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: writing a short text",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Kartu ucapan \"Happy Birthday\" berisi…",
+   "a": "Ucapan selamat ulang tahun",
+   "o": [
+    "Jadwal pelajaran",
+    "Daftar belanja",
+    "Ucapan selamat ulang tahun"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"U\"."
+  ],
+  "explainOnFail": "Kartu ucapan \"Happy Birthday\" berisi… Jawabannya: Ucapan selamat ulang tahun. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: writing a short text\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: writing a short text\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: writing a short text\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-030",
+  "grade": "SD 1",
+  "level": 30,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: speaking interaction and pronunciation",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Thank you\" dibalas…",
+   "a": "You are welcome",
+   "o": [
+    "You are welcome",
+    "Sorry",
+    "Good luck"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"Y\"."
+  ],
+  "explainOnFail": "\"Thank you\" dibalas… Jawabannya: You are welcome. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: speaking interaction and pronunciation\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: speaking interaction and pronunciation\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: speaking interaction and pronunciation\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-031",
+  "grade": "SD 1",
+  "level": 31,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "bagian tubuh dan fungsinya",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Paru-paru berfungsi untuk…",
+   "a": "Bernapas (mengambil oksigen)",
+   "o": [
+    "Bernapas (mengambil oksigen)",
+    "Mencerna",
+    "Memompa darah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Paru-paru berfungsi untuk… Jawabannya: Bernapas (mengambil oksigen). Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"bagian tubuh dan fungsinya\".",
+   "rumus": "mata−lihat, telinga−dengar",
+   "insight": "Bentuk mengikuti fungsi",
+   "contoh": "Terapkan \"bagian tubuh dan fungsinya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bagian tubuh dan fungsinya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-032",
+  "grade": "SD 1",
+  "level": 32,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "pancaindra",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Alat indra untuk mendengar adalah…",
+   "a": "Telinga",
+   "o": [
+    "Mata",
+    "Lidah",
+    "Telinga"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Alat indra untuk mendengar adalah… Jawabannya: Telinga. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"pancaindra\".",
+   "rumus": "lima indra untuk mengamati",
+   "insight": "Gunakan indra yang paling tepat",
+   "contoh": "Terapkan \"pancaindra\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pancaindra\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-033",
+  "grade": "SD 1",
+  "level": 33,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "kebutuhan makhluk hidup",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kebutuhan dasar tumbuhan…",
+   "a": "Air dan cahaya",
+   "o": [
+    "Batu",
+    "Plastik",
+    "Air dan cahaya"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Kebutuhan dasar tumbuhan… Jawabannya: Air dan cahaya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"kebutuhan makhluk hidup\".",
+   "rumus": "makan, minum, udara, cahaya",
+   "insight": "Kebutuhan dasar sama pada semua",
+   "contoh": "Terapkan \"kebutuhan makhluk hidup\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"kebutuhan makhluk hidup\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-034",
+  "grade": "SD 1",
+  "level": 34,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "hewan dan tumbuhan sekitar",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Akar tumbuhan berfungsi…",
+   "a": "Menyerap air dan mineral",
+   "o": [
+    "Menghasilkan biji",
+    "Menyerap air dan mineral",
+    "Membuat makanan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Akar tumbuhan berfungsi… Jawabannya: Menyerap air dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"hewan dan tumbuhan sekitar\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"hewan dan tumbuhan sekitar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"hewan dan tumbuhan sekitar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-035",
+  "grade": "SD 1",
+  "level": 35,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "benda dan sifatnya",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Benda padat memiliki…",
+   "a": "Bentuk dan ukuran tetap",
+   "o": [
+    "Bentuk mengikuti wadahnya",
+    "Menguap selalu",
+    "Bentuk dan ukuran tetap"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Benda padat memiliki… Jawabannya: Bentuk dan ukuran tetap. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"benda dan sifatnya\".",
+   "rumus": "keras, lunak, cair, gas",
+   "insight": "Sifat menentukan kegunaan",
+   "contoh": "Terapkan \"benda dan sifatnya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"benda dan sifatnya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-036",
+  "grade": "SD 1",
+  "level": 36,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "cahaya dan bayangan",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Cahaya merambat…",
+   "a": "Lurus",
+   "o": [
+    "Bengkok selalu",
+    "Lurus",
+    "Berhenti di udara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Cahaya merambat… Jawabannya: Lurus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"cahaya dan bayangan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"cahaya dan bayangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"cahaya dan bayangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-037",
+  "grade": "SD 1",
+  "level": 37,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "bunyi di sekitar",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Satuan frekuensi bunyi adalah…",
+   "a": "Hertz",
+   "o": [
+    "Meter",
+    "Newton",
+    "Hertz"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"H\"."
+  ],
+  "explainOnFail": "Satuan frekuensi bunyi adalah… Jawabannya: Hertz. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"bunyi di sekitar\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"bunyi di sekitar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bunyi di sekitar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-038",
+  "grade": "SD 1",
+  "level": 38,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "cuaca dan musim",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Cuaca adalah keadaan udara…",
+   "a": "Jangka pendek di suatu tempat",
+   "o": [
+    "Selama 30 tahun",
+    "Jangka pendek di suatu tempat",
+    "Di seluruh Bumi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Cuaca adalah keadaan udara… Jawabannya: Jangka pendek di suatu tempat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"cuaca dan musim\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"cuaca dan musim\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"cuaca dan musim\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-039",
+  "grade": "SD 1",
+  "level": 39,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "lingkungan rumah dan sekolah",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Lingkungan sekolah bersih membuat belajar…",
+   "a": "Nyaman dan sehat",
+   "o": [
+    "Kotor",
+    "Berisik",
+    "Nyaman dan sehat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"N\"."
+  ],
+  "explainOnFail": "Lingkungan sekolah bersih membuat belajar… Jawabannya: Nyaman dan sehat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"lingkungan rumah dan sekolah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"lingkungan rumah dan sekolah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"lingkungan rumah dan sekolah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-040",
+  "grade": "SD 1",
+  "level": 40,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "menjaga kesehatan dan lingkungan",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Lingkungan sekolah bersih membuat belajar…",
+   "a": "Nyaman dan sehat",
+   "o": [
+    "Nyaman dan sehat",
+    "Berisik",
+    "Kotor"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"N\"."
+  ],
+  "explainOnFail": "Lingkungan sekolah bersih membuat belajar… Jawabannya: Nyaman dan sehat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPAS difokuskan pada \"menjaga kesehatan dan lingkungan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menjaga kesehatan dan lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga kesehatan dan lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-041",
+  "grade": "SD 1",
+  "level": 41,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: identitas diri dan keberagaman",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Toleransi",
+    "Egois",
+    "Acuh tak acuh"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: identitas diri dan keberagaman\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: identitas diri dan keberagaman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: identitas diri dan keberagaman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-042",
+  "grade": "SD 1",
+  "level": 42,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: aturan dan tanggung jawab",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyelesaikan tugas tepat waktu menunjukkan…",
+   "a": "Tanggung jawab",
+   "o": [
+    "Kemalasan",
+    "Tanggung jawab",
+    "Pemborosan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menyelesaikan tugas tepat waktu menunjukkan… Jawabannya: Tanggung jawab. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: aturan dan tanggung jawab\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: aturan dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: aturan dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-043",
+  "grade": "SD 1",
+  "level": 43,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: hak dan kewajiban",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Hak dan kewajiban harus…",
+   "a": "Dilakukan seimbang",
+   "o": [
+    "Mengabaikan kewajiban",
+    "Dilakukan seimbang",
+    "Hanya mengambil hak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Hak dan kewajiban harus… Jawabannya: Dilakukan seimbang. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: hak dan kewajiban\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: hak dan kewajiban\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: hak dan kewajiban\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-044",
+  "grade": "SD 1",
+  "level": 44,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap yang paling tepat terkait \"nilai Pancasila dalam tindakan\" adalah…",
+   "a": "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+   "o": [
+    "Mementingkan diri sendiri",
+    "Mengabaikan orang lain",
+    "Bersikap baik, bertanggung jawab dan menghormati orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Sikap yang paling tepat terkait \"nilai Pancasila dalam tindakan\" adalah… Jawabannya: Bersikap baik, bertanggung jawab dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-045",
+  "grade": "SD 1",
+  "level": 45,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: musyawarah dan keputusan bersama",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Paksa seenaknya",
+    "Musyawarah mufakat",
+    "Undi tanpa diskusi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: musyawarah dan keputusan bersama\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: musyawarah dan keputusan bersama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: musyawarah dan keputusan bersama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-046",
+  "grade": "SD 1",
+  "level": 46,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: simbol dan makna kebangsaan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Lambang negara Indonesia…",
+   "a": "Garuda Pancasila",
+   "o": [
+    "Garuda Pancasila",
+    "Pohon beringin",
+    "Bunga melati"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"G\"."
+  ],
+  "explainOnFail": "Lambang negara Indonesia… Jawabannya: Garuda Pancasila. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: simbol dan makna kebangsaan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: simbol dan makna kebangsaan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: simbol dan makna kebangsaan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-047",
+  "grade": "SD 1",
+  "level": 47,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: hidup rukun dan toleransi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Egois",
+    "Acuh tak acuh",
+    "Toleransi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: hidup rukun dan toleransi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: hidup rukun dan toleransi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: hidup rukun dan toleransi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-048",
+  "grade": "SD 1",
+  "level": 48,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: gotong royong dan kepedulian",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap tepat saat teman kesulitan adalah…",
+   "a": "Membantu dengan tulus",
+   "o": [
+    "Meninggalkan",
+    "Menertawakan",
+    "Membantu dengan tulus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sikap tepat saat teman kesulitan adalah… Jawabannya: Membantu dengan tulus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: gotong royong dan kepedulian\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gotong royong dan kepedulian\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gotong royong dan kepedulian\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-049",
+  "grade": "SD 1",
+  "level": 49,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: konstitusi dan norma dasar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Norma berfungsi untuk…",
+   "a": "Mengatur perilaku agar tertib",
+   "o": [
+    "Mengatur perilaku agar tertib",
+    "Membatasi kebebasan tanpa alasan",
+    "Menghukum tanpa sebab"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Norma berfungsi untuk… Jawabannya: Mengatur perilaku agar tertib. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: konstitusi dan norma dasar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: konstitusi dan norma dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: konstitusi dan norma dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-050",
+  "grade": "SD 1",
+  "level": 50,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: partisipasi warga dan refleksi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Paksa seenaknya",
+    "Undi tanpa diskusi",
+    "Musyawarah mufakat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: partisipasi warga dan refleksi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: partisipasi warga dan refleksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: partisipasi warga dan refleksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-051",
+  "grade": "SD 1",
+  "level": 51,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keluarga adalah lingkungan…",
+   "a": "Pertama tempat anak tumbuh dan belajar",
+   "o": [
+    "Pertama tempat anak tumbuh dan belajar",
+    "Pasar",
+    "Sekolah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Keluarga adalah lingkungan… Jawabannya: Pertama tempat anak tumbuh dan belajar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-052",
+  "grade": "SD 1",
+  "level": 52,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: peta sederhana dan ruang",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Skala peta 1:100.000 artinya 1 cm di peta = … km asli",
+   "a": "1 km",
+   "o": [
+    "100 km",
+    "10 km",
+    "1 km"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Skala peta 1:100.000 artinya 1 cm di peta = … km asli Jawabannya: 1 km. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: peta sederhana dan ruang\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: peta sederhana dan ruang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: peta sederhana dan ruang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-053",
+  "grade": "SD 1",
+  "level": 53,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kebutuhan manusia yang tidak terbatas menuntut…",
+   "a": "Pengelolaan yang bijak karena sumber terbatas",
+   "o": [
+    "Pengelolaan yang bijak karena sumber terbatas",
+    "Pemborosan",
+    "Mengambil semua yang ada"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Kebutuhan manusia yang tidak terbatas menuntut… Jawabannya: Pengelolaan yang bijak karena sumber terbatas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-054",
+  "grade": "SD 1",
+  "level": 54,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: keragaman budaya Indonesia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keragaman budaya Indonesia terlihat pada…",
+   "a": "Bahasa, adat dan rumah adat tiap daerah",
+   "o": [
+    "Bahasa, adat dan rumah adat tiap daerah",
+    "Satu bahasa saja",
+    "Satu pakaian saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Keragaman budaya Indonesia terlihat pada… Jawabannya: Bahasa, adat dan rumah adat tiap daerah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: keragaman budaya Indonesia\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: keragaman budaya Indonesia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: keragaman budaya Indonesia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-055",
+  "grade": "SD 1",
+  "level": 55,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: sejarah lokal dan tokoh",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sumber sejarah primer adalah…",
+   "a": "Saksi mata/dokumen asli zaman itu",
+   "o": [
+    "Ramalan",
+    "Cerita turun-temurun saja",
+    "Saksi mata/dokumen asli zaman itu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Sumber sejarah primer adalah… Jawabannya: Saksi mata/dokumen asli zaman itu. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: sejarah lokal dan tokoh\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: sejarah lokal dan tokoh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: sejarah lokal dan tokoh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-056",
+  "grade": "SD 1",
+  "level": 56,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: interaksi sosial",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mobilitas sosial adalah…",
+   "a": "Perpindahan kedudukan sosial",
+   "o": [
+    "Perpindahan rumah saja",
+    "Perpindahan kedudukan sosial",
+    "Perjalanan wisata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Mobilitas sosial adalah… Jawabannya: Perpindahan kedudukan sosial. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: interaksi sosial\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: interaksi sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: interaksi sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-057",
+  "grade": "SD 1",
+  "level": 57,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengurangi kemiskinan dapat melalui…",
+   "a": "Pendidikan dan lapangan kerja",
+   "o": [
+    "Membatasi sekolah",
+    "Menutup bantuan",
+    "Pendidikan dan lapangan kerja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Mengurangi kemiskinan dapat melalui… Jawabannya: Pendidikan dan lapangan kerja. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-058",
+  "grade": "SD 1",
+  "level": 58,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: perubahan sosial dan teknologi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perubahan sosial terjadi karena…",
+   "a": "Masyarakat beradaptasi dengan hal baru",
+   "o": [
+    "Masyarakat beradaptasi dengan hal baru",
+    "Tidak ada sebab",
+    "Alam saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Perubahan sosial terjadi karena… Jawabannya: Masyarakat beradaptasi dengan hal baru. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: perubahan sosial dan teknologi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: perubahan sosial dan teknologi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: perubahan sosial dan teknologi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-059",
+  "grade": "SD 1",
+  "level": 59,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: wilayah Indonesia dan dunia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Indonesia terdiri dari…",
+   "a": "Ribuan pulau dari Sabang sampai Merauke",
+   "o": [
+    "Dua kota saja",
+    "Satu pulau besar",
+    "Ribuan pulau dari Sabang sampai Merauke"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"R\"."
+  ],
+  "explainOnFail": "Indonesia terdiri dari… Jawabannya: Ribuan pulau dari Sabang sampai Merauke. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: wilayah Indonesia dan dunia\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: wilayah Indonesia dan dunia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: wilayah Indonesia dan dunia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-060",
+  "grade": "SD 1",
+  "level": 60,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: masalah sosial dan solusi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Masalah sosial diselesaikan dengan…",
+   "a": "Kerja sama dan kebijakan yang tepat",
+   "o": [
+    "Menyalahkan satu pihak",
+    "Mengabaikan",
+    "Kerja sama dan kebijakan yang tepat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Masalah sosial diselesaikan dengan… Jawabannya: Kerja sama dan kebijakan yang tepat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: masalah sosial dan solusi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: masalah sosial dan solusi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: masalah sosial dan solusi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 1",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD1-061",
+  "grade": "SD 1",
+  "level": 61,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: mengenal perangkat dan fungsi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perangkat keras adalah bagian komputer yang…",
+   "a": "Dapat disentuh/dilihat bentuknya",
+   "o": [
+    "Tidak terlihat",
+    "Hanya suara",
+    "Dapat disentuh/dilihat bentuknya"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Perangkat keras adalah bagian komputer yang… Jawabannya: Dapat disentuh/dilihat bentuknya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: mengenal perangkat dan fungsi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengenal perangkat dan fungsi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengenal perangkat dan fungsi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-062",
+  "grade": "SD 1",
+  "level": 62,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: menggunakan perangkat dengan aman",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perangkat keras adalah bagian komputer yang…",
+   "a": "Dapat disentuh/dilihat bentuknya",
+   "o": [
+    "Tidak terlihat",
+    "Hanya suara",
+    "Dapat disentuh/dilihat bentuknya"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Perangkat keras adalah bagian komputer yang… Jawabannya: Dapat disentuh/dilihat bentuknya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: menggunakan perangkat dengan aman\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menggunakan perangkat dengan aman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menggunakan perangkat dengan aman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-063",
+  "grade": "SD 1",
+  "level": 63,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: pola dan instruksi berurutan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Algoritma adalah…",
+   "a": "Langkah-langkah sistematis menyelesaikan masalah",
+   "o": [
+    "Hasil akhir saja",
+    "Urutan acak",
+    "Langkah-langkah sistematis menyelesaikan masalah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Algoritma adalah… Jawabannya: Langkah-langkah sistematis menyelesaikan masalah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: pola dan instruksi berurutan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pola dan instruksi berurutan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pola dan instruksi berurutan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-064",
+  "grade": "SD 1",
+  "level": 64,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: data dan representasi sederhana",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bilangan biner 101 dalam desimal adalah…",
+   "a": "5",
+   "o": [
+    "6",
+    "4",
+    "5"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"5\"."
+  ],
+  "explainOnFail": "Bilangan biner 101 dalam desimal adalah… Jawabannya: 5. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: data dan representasi sederhana\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: data dan representasi sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: data dan representasi sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-065",
+  "grade": "SD 1",
+  "level": 65,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: berpikir komputasional",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berpikir komputasional dimulai dengan…",
+   "a": "Memecah masalah menjadi bagian kecil",
+   "o": [
+    "Menghafal kode rumit",
+    "Memecah masalah menjadi bagian kecil",
+    "Menebak jawaban"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Berpikir komputasional dimulai dengan… Jawabannya: Memecah masalah menjadi bagian kecil. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: berpikir komputasional\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: berpikir komputasional\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: berpikir komputasional\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-066",
+  "grade": "SD 1",
+  "level": 66,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: algoritma dan flowchart",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Algoritma adalah…",
+   "a": "Langkah-langkah sistematis menyelesaikan masalah",
+   "o": [
+    "Urutan acak",
+    "Langkah-langkah sistematis menyelesaikan masalah",
+    "Hasil akhir saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Algoritma adalah… Jawabannya: Langkah-langkah sistematis menyelesaikan masalah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: algoritma dan flowchart\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: algoritma dan flowchart\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: algoritma dan flowchart\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-067",
+  "grade": "SD 1",
+  "level": 67,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: internet dan pencarian informasi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Internet adalah…",
+   "a": "Jaringan komputer global yang terhubung",
+   "o": [
+    "Jaringan komputer global yang terhubung",
+    "Satu komputer besar",
+    "Radio saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Internet adalah… Jawabannya: Jaringan komputer global yang terhubung. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: internet dan pencarian informasi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: internet dan pencarian informasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: internet dan pencarian informasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-068",
+  "grade": "SD 1",
+  "level": 68,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Membagikan kata sandi",
+    "Mengunggah semua foto",
+    "Tidak membagikan data pribadi sembarangan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-069",
+  "grade": "SD 1",
+  "level": 69,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: pemrograman blok/teks dasar",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Mengunggah semua foto",
+    "Tidak membagikan data pribadi sembarangan",
+    "Membagikan kata sandi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: pemrograman blok/teks dasar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pemrograman blok/teks dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pemrograman blok/teks dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-070",
+  "grade": "SD 1",
+  "level": 70,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: membuat produk digital sederhana",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Produk digital contohnya…",
+   "a": "Aplikasi dan dokumen digital",
+   "o": [
+    "Meja kayu",
+    "Aplikasi dan dokumen digital",
+    "Buku cetak saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Produk digital contohnya… Jawabannya: Aplikasi dan dokumen digital. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: membuat produk digital sederhana\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: membuat produk digital sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: membuat produk digital sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-071",
+  "grade": "SD 1",
+  "level": 71,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: garis, bentuk dan warna",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Garis lengkung memberi kesan…",
+   "a": "Lembut dan mengalir",
+   "o": [
+    "Marah",
+    "Lembut dan mengalir",
+    "Kaku dan tegas"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Garis lengkung memberi kesan… Jawabannya: Lembut dan mengalir. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: garis, bentuk dan warna\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: garis, bentuk dan warna\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: garis, bentuk dan warna\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-072",
+  "grade": "SD 1",
+  "level": 72,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: pola, tekstur dan komposisi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Prinsip desain keseimbangan membuat karya…",
+   "a": "Terlihat seimbang dan nyaman",
+   "o": [
+    "Selalu simetris",
+    "Tidak beraturan",
+    "Terlihat seimbang dan nyaman"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Prinsip desain keseimbangan membuat karya… Jawabannya: Terlihat seimbang dan nyaman. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: pola, tekstur dan komposisi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pola, tekstur dan komposisi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pola, tekstur dan komposisi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-073",
+  "grade": "SD 1",
+  "level": 73,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: menggambar dari pengamatan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menggambar dari pengamatan dimulai dengan…",
+   "a": "Mengamati bentuk objek dengan saksama",
+   "o": [
+    "Mengamati bentuk objek dengan saksama",
+    "Mewarnai dulu",
+    "Menebak bentuk"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menggambar dari pengamatan dimulai dengan… Jawabannya: Mengamati bentuk objek dengan saksama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: menggambar dari pengamatan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menggambar dari pengamatan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menggambar dari pengamatan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-074",
+  "grade": "SD 1",
+  "level": 74,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: karya tiga dimensi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menggambar dari pengamatan dimulai dengan…",
+   "a": "Mengamati bentuk objek dengan saksama",
+   "o": [
+    "Menebak bentuk",
+    "Mengamati bentuk objek dengan saksama",
+    "Mewarnai dulu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menggambar dari pengamatan dimulai dengan… Jawabannya: Mengamati bentuk objek dengan saksama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: karya tiga dimensi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: karya tiga dimensi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: karya tiga dimensi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-075",
+  "grade": "SD 1",
+  "level": 75,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: musik, ritme dan melodi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Ritme adalah…",
+   "a": "Pola keteraturan bunyi/ketukan",
+   "o": [
+    "Pola keteraturan bunyi/ketukan",
+    "Alat musik saja",
+    "Warna lagu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Ritme adalah… Jawabannya: Pola keteraturan bunyi/ketukan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: musik, ritme dan melodi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: musik, ritme dan melodi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: musik, ritme dan melodi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-076",
+  "grade": "SD 1",
+  "level": 76,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: gerak dan ekspresi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gerak tari mengekspresikan…",
+   "a": "Perasaan dan cerita",
+   "o": [
+    "Hitungan matematika",
+    "Tulisan saja",
+    "Perasaan dan cerita"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Gerak tari mengekspresikan… Jawabannya: Perasaan dan cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: gerak dan ekspresi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gerak dan ekspresi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gerak dan ekspresi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-077",
+  "grade": "SD 1",
+  "level": 77,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: kerajinan bahan lokal",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kerajinan dari bahan lokal contohnya anyaman bambu…",
+   "a": "Benar dan ramah lingkungan",
+   "o": [
+    "Benar dan ramah lingkungan",
+    "Membuang limbah",
+    "Menggunakan plastik sekali pakai"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kerajinan dari bahan lokal contohnya anyaman bambu… Jawabannya: Benar dan ramah lingkungan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: kerajinan bahan lokal\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kerajinan bahan lokal\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kerajinan bahan lokal\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-078",
+  "grade": "SD 1",
+  "level": 78,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: apresiasi karya seni",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Apresiasi karya berarti…",
+   "a": "Menghargai dan memahami karya",
+   "o": [
+    "Menghargai dan memahami karya",
+    "Mencela tanpa alasan",
+    "Meniru persis"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Apresiasi karya berarti… Jawabannya: Menghargai dan memahami karya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: apresiasi karya seni\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: apresiasi karya seni\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: apresiasi karya seni\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-079",
+  "grade": "SD 1",
+  "level": 79,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: merancang dan membuat produk",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berkarya seni melatih…",
+   "a": "Kreativitas dan kepekaan rasa",
+   "o": [
+    "Kreativitas dan kepekaan rasa",
+    "Kecepatan lari",
+    "Hafalan rumus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Berkarya seni melatih… Jawabannya: Kreativitas dan kepekaan rasa. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: merancang dan membuat produk\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: merancang dan membuat produk\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: merancang dan membuat produk\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-080",
+  "grade": "SD 1",
+  "level": 80,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: pameran dan refleksi karya",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Portofolio karya berisi…",
+   "a": "Kumpulan karya dan proses pembuatannya",
+   "o": [
+    "Nilai ulangan saja",
+    "Kumpulan karya dan proses pembuatannya",
+    "Satu foto saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Portofolio karya berisi… Jawabannya: Kumpulan karya dan proses pembuatannya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: pameran dan refleksi karya\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pameran dan refleksi karya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pameran dan refleksi karya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-081",
+  "grade": "SD 1",
+  "level": 81,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gerak lokomotor adalah gerak yang…",
+   "a": "Berpindah tempat",
+   "o": [
+    "Di tempat saja",
+    "Berputar saja",
+    "Berpindah tempat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Gerak lokomotor adalah gerak yang… Jawabannya: Berpindah tempat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-082",
+  "grade": "SD 1",
+  "level": 82,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: permainan dan kerja sama",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dalam permainan beregu, kerja sama membuat…",
+   "a": "Tim bermain lebih baik",
+   "o": [
+    "Tim bermain lebih baik",
+    "Aturan diabaikan",
+    "Satu orang mendominasi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Dalam permainan beregu, kerja sama membuat… Jawabannya: Tim bermain lebih baik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: permainan dan kerja sama\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: permainan dan kerja sama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: permainan dan kerja sama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-083",
+  "grade": "SD 1",
+  "level": 83,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: kebugaran jasmani",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Latihan kebugaran membuat tubuh…",
+   "a": "Lebih kuat dan bugar",
+   "o": [
+    "Cepat sakit",
+    "Lebih lemas",
+    "Lebih kuat dan bugar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Latihan kebugaran membuat tubuh… Jawabannya: Lebih kuat dan bugar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: kebugaran jasmani\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kebugaran jasmani\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kebugaran jasmani\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-084",
+  "grade": "SD 1",
+  "level": 84,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: koordinasi dan keseimbangan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keseimbangan dilatih dengan…",
+   "a": "Berdiri satu kaki",
+   "o": [
+    "Berbaring",
+    "Duduk diam",
+    "Berdiri satu kaki"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Keseimbangan dilatih dengan… Jawabannya: Berdiri satu kaki. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: koordinasi dan keseimbangan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: koordinasi dan keseimbangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: koordinasi dan keseimbangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-085",
+  "grade": "SD 1",
+  "level": 85,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: pola hidup bersih dan sehat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makanan bergizi seimbang mengandung…",
+   "a": "Karbohidrat, protein, vitamin dan mineral",
+   "o": [
+    "Lemak saja",
+    "Karbohidrat, protein, vitamin dan mineral",
+    "Gula saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Makanan bergizi seimbang mengandung… Jawabannya: Karbohidrat, protein, vitamin dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: pola hidup bersih dan sehat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pola hidup bersih dan sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pola hidup bersih dan sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-086",
+  "grade": "SD 1",
+  "level": 86,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: gizi dan hidrasi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makanan bergizi seimbang mengandung…",
+   "a": "Karbohidrat, protein, vitamin dan mineral",
+   "o": [
+    "Gula saja",
+    "Karbohidrat, protein, vitamin dan mineral",
+    "Lemak saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Makanan bergizi seimbang mengandung… Jawabannya: Karbohidrat, protein, vitamin dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: gizi dan hidrasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gizi dan hidrasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gizi dan hidrasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-087",
+  "grade": "SD 1",
+  "level": 87,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: keselamatan diri",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keselamatan saat olahraga berarti…",
+   "a": "Pemanasan dan memakai pelindung seperlunya",
+   "o": [
+    "Bermain tanpa aturan",
+    "Pemanasan dan memakai pelindung seperlunya",
+    "Memaksakan diri saat cedera"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Keselamatan saat olahraga berarti… Jawabannya: Pemanasan dan memakai pelindung seperlunya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: keselamatan diri\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: keselamatan diri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: keselamatan diri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-088",
+  "grade": "SD 1",
+  "level": 88,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: olahraga dan aturan permainan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dalam permainan beregu, kerja sama membuat…",
+   "a": "Tim bermain lebih baik",
+   "o": [
+    "Tim bermain lebih baik",
+    "Satu orang mendominasi",
+    "Aturan diabaikan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Dalam permainan beregu, kerja sama membuat… Jawabannya: Tim bermain lebih baik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: olahraga dan aturan permainan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: olahraga dan aturan permainan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: olahraga dan aturan permainan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-089",
+  "grade": "SD 1",
+  "level": 89,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: kesehatan mental dan emosi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga kesehatan mental dapat dengan…",
+   "a": "Istirahat cukup dan bercerita pada orang tepercaya",
+   "o": [
+    "Marah-marah",
+    "Istirahat cukup dan bercerita pada orang tepercaya",
+    "Memendam masalah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"I\"."
+  ],
+  "explainOnFail": "Menjaga kesehatan mental dapat dengan… Jawabannya: Istirahat cukup dan bercerita pada orang tepercaya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: kesehatan mental dan emosi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kesehatan mental dan emosi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kesehatan mental dan emosi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-090",
+  "grade": "SD 1",
+  "level": 90,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: evaluasi kebiasaan sehat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengevaluasi kebiasaan sehat…",
+   "a": "Melihat mana yang sudah baik dan diperbaiki",
+   "o": [
+    "Melihat mana yang sudah baik dan diperbaiki",
+    "Mengabaikan kebiasaan",
+    "Menyalahkan orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Mengevaluasi kebiasaan sehat… Jawabannya: Melihat mana yang sudah baik dan diperbaiki. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: evaluasi kebiasaan sehat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: evaluasi kebiasaan sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: evaluasi kebiasaan sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-091",
+  "grade": "SD 1",
+  "level": 91,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mengabaikan adik",
+    "Mendengarkan dan membantu orang tua",
+    "Melawan orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-092",
+  "grade": "SD 1",
+  "level": 92,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: rasa syukur dan refleksi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Ungkapan syukur yang tepat…",
+   "a": "Berterima kasih dan menjaga nikmat",
+   "o": [
+    "Mengeluh terus",
+    "Boros merayakan nikmat",
+    "Berterima kasih dan menjaga nikmat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Ungkapan syukur yang tepat… Jawabannya: Berterima kasih dan menjaga nikmat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: rasa syukur dan refleksi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: rasa syukur dan refleksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: rasa syukur dan refleksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-093",
+  "grade": "SD 1",
+  "level": 93,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: kejujuran dan tanggung jawab",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Berkata benar walau mengaku salah itu…",
+   "a": "Jujur",
+   "o": [
+    "Jujur",
+    "Berbohong",
+    "Menyembunyikan kesalahan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Berkata benar walau mengaku salah itu… Jawabannya: Jujur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: kejujuran dan tanggung jawab\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kejujuran dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kejujuran dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-094",
+  "grade": "SD 1",
+  "level": 94,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: menghormati keluarga dan sesama",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mengabaikan adik",
+    "Melawan orang tua",
+    "Mendengarkan dan membantu orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: menghormati keluarga dan sesama\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menghormati keluarga dan sesama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menghormati keluarga dan sesama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-095",
+  "grade": "SD 1",
+  "level": 95,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Berdoa sebelum belajar menunjukkan…",
+   "a": "Bersyukur dan memohon petunjuk",
+   "o": [
+    "Sombong",
+    "Malas belajar",
+    "Bersyukur dan memohon petunjuk"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Berdoa sebelum belajar menunjukkan… Jawabannya: Bersyukur dan memohon petunjuk. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-096",
+  "grade": "SD 1",
+  "level": 96,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: kepedulian dan berbagi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap tepat saat teman kesulitan adalah…",
+   "a": "Membantu dengan tulus",
+   "o": [
+    "Meninggalkan",
+    "Menertawakan",
+    "Membantu dengan tulus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sikap tepat saat teman kesulitan adalah… Jawabannya: Membantu dengan tulus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: kepedulian dan berbagi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kepedulian dan berbagi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kepedulian dan berbagi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-097",
+  "grade": "SD 1",
+  "level": 97,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: mengelola diri dan perilaku",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Etika dalam pergaulan menuntut kita…",
+   "a": "Sopan dan menghormati orang lain",
+   "o": [
+    "Sopan dan menghormati orang lain",
+    "Memotong pembicaraan",
+    "Berbicara kasar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Etika dalam pergaulan menuntut kita… Jawabannya: Sopan dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: mengelola diri dan perilaku\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengelola diri dan perilaku\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengelola diri dan perilaku\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-098",
+  "grade": "SD 1",
+  "level": 98,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: menghargai perbedaan keyakinan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Toleransi",
+    "Acuh tak acuh",
+    "Egois"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: menghargai perbedaan keyakinan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menghargai perbedaan keyakinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menghargai perbedaan keyakinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-099",
+  "grade": "SD 1",
+  "level": 99,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Etika dalam pergaulan menuntut kita…",
+   "a": "Sopan dan menghormati orang lain",
+   "o": [
+    "Sopan dan menghormati orang lain",
+    "Memotong pembicaraan",
+    "Berbicara kasar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Etika dalam pergaulan menuntut kita… Jawabannya: Sopan dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD1-100",
+  "grade": "SD 1",
+  "level": 100,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: proyek kebaikan di lingkungan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Melawan orang tua",
+    "Mengabaikan adik",
+    "Mendengarkan dan membantu orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 1, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: proyek kebaikan di lingkungan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: proyek kebaikan di lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: proyek kebaikan di lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 1. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ }
+]

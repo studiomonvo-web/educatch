@@ -1,0 +1,3448 @@
+[
+ {
+  "id": "TKA-001",
+  "grade": "TK A",
+  "level": 1,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal banyak dan sedikit",
+  "difficulty": 1,
+  "module": "count",
+  "locale": {
+   "id": {
+    "prompt": "Masukkan 2 jeruk ke keranjang!"
+   }
+  },
+  "config": {
+   "n": 2,
+   "f": 2,
+   "x": 3
+  },
+  "hints": [
+   "Hitung satu-satu sambil menunjuk.",
+   "Cari buah yang jenisnya sama dengan gambar.",
+   "Berhenti setelah jumlahnya tepat."
+  ],
+  "explainOnFail": "Hitung satu-satu sampai 2 jeruk. Buah lain jangan dimasukkan.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengenal banyak dan sedikit\".",
+   "rumus": "banyak = lebih dari 1, sedikit = 1",
+   "insight": "Tunjuk jari satu-satu supaya tidak dobel hitung",
+   "contoh": "Terapkan \"mengenal banyak dan sedikit\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal banyak dan sedikit\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-002",
+  "grade": "TK A",
+  "level": 2,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mencocokkan benda satu-satu",
+  "difficulty": 1,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    3,
+    4
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mencocokkan benda satu-satu\".",
+   "rumus": "pasangan 1 : 1",
+   "insight": "Kalau ada yang tersisa, jumlahnya belum sama",
+   "contoh": "Terapkan \"mencocokkan benda satu-satu\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mencocokkan benda satu-satu\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-003",
+  "grade": "TK A",
+  "level": 3,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengelompokkan berdasarkan warna",
+  "difficulty": 1,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    0,
+    4
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengelompokkan berdasarkan warna\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengelompokkan berdasarkan warna\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan berdasarkan warna\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-004",
+  "grade": "TK A",
+  "level": 4,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengelompokkan berdasarkan bentuk",
+  "difficulty": 1,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    4,
+    2
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengelompokkan berdasarkan bentuk\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengelompokkan berdasarkan bentuk\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan berdasarkan bentuk\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-005",
+  "grade": "TK A",
+  "level": 5,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal pola AB",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pola ABAB: apel, jeruk, apel, jeruk, berikutnya…",
+   "a": "Apel",
+   "o": [
+    "Apel",
+    "Jeruk",
+    "Pisang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Pola ABAB: apel, jeruk, apel, jeruk, berikutnya… Jawabannya: Apel. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengenal pola AB\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengenal pola AB\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal pola AB\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-006",
+  "grade": "TK A",
+  "level": 6,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "membandingkan ukuran",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membandingkan ukuran!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"membandingkan ukuran\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"membandingkan ukuran\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membandingkan ukuran\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-007",
+  "grade": "TK A",
+  "level": 7,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal angka 1–3",
+  "difficulty": 1,
+  "module": "count",
+  "locale": {
+   "id": {
+    "prompt": "Masukkan 3 anggur ke keranjang!"
+   }
+  },
+  "config": {
+   "n": 3,
+   "f": 4,
+   "x": 2
+  },
+  "hints": [
+   "Hitung satu-satu sambil menunjuk.",
+   "Cari buah yang jenisnya sama dengan gambar.",
+   "Berhenti setelah jumlahnya tepat."
+  ],
+  "explainOnFail": "Hitung satu-satu sampai 3 anggur. Buah lain jangan dimasukkan.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengenal angka 1–3\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal angka 1–3\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal angka 1–3\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-008",
+  "grade": "TK A",
+  "level": 8,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengurutkan benda",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengurutkan benda!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengurutkan benda\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengurutkan benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengurutkan benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-009",
+  "grade": "TK A",
+  "level": 9,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal posisi atas-bawah",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal posisi atas-bawah!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengenal posisi atas-bawah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengenal posisi atas-bawah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal posisi atas-bawah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-010",
+  "grade": "TK A",
+  "level": 10,
+  "band": "TK",
+  "subject": "Numerasi awal",
+  "conceptTag": "mengenal bentuk lingkaran dan persegi",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal bentuk lingkaran dan persegi!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Numerasi awal difokuskan pada \"mengenal bentuk lingkaran dan persegi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengenal bentuk lingkaran dan persegi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bentuk lingkaran dan persegi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-011",
+  "grade": "TK A",
+  "level": 11,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenal bunyi lingkungan",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal bunyi lingkungan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"mengenal bunyi lingkungan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal bunyi lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bunyi lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-012",
+  "grade": "TK A",
+  "level": 12,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "menyimak cerita pendek",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyimak cerita pendek!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"menyimak cerita pendek\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menyimak cerita pendek\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyimak cerita pendek\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-013",
+  "grade": "TK A",
+  "level": 13,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "menyebut nama benda",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyebut nama benda!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"menyebut nama benda\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menyebut nama benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyebut nama benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-014",
+  "grade": "TK A",
+  "level": 14,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenal kosakata anggota tubuh",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal kosakata anggota tubuh!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"mengenal kosakata anggota tubuh\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal kosakata anggota tubuh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal kosakata anggota tubuh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-015",
+  "grade": "TK A",
+  "level": 15,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "bercerita dari gambar",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bercerita dari gambar!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"bercerita dari gambar\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"bercerita dari gambar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bercerita dari gambar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-016",
+  "grade": "TK A",
+  "level": 16,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenal bunyi awal kata",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gabungan \"ma\"+\"ta\" menjadi kata…",
+   "a": "Mata",
+   "o": [
+    "Matahari",
+    "Mata",
+    "Meja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Gabungan \"ma\"+\"ta\" menjadi kata… Jawabannya: Mata. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"mengenal bunyi awal kata\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal bunyi awal kata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bunyi awal kata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-017",
+  "grade": "TK A",
+  "level": 17,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "bermain rima sederhana",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bermain rima sederhana!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"bermain rima sederhana\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"bermain rima sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bermain rima sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-018",
+  "grade": "TK A",
+  "level": 18,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengenal simbol dan tanda",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal simbol dan tanda!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"mengenal simbol dan tanda\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengenal simbol dan tanda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal simbol dan tanda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-019",
+  "grade": "TK A",
+  "level": 19,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "mengikuti instruksi satu langkah",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengikuti instruksi satu langkah!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"mengikuti instruksi satu langkah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengikuti instruksi satu langkah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengikuti instruksi satu langkah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-020",
+  "grade": "TK A",
+  "level": 20,
+  "band": "TK",
+  "subject": "Bahasa & literasi",
+  "conceptTag": "menyampaikan kebutuhan",
+  "difficulty": 1,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyampaikan kebutuhan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Bahasa & literasi difokuskan pada \"menyampaikan kebutuhan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menyampaikan kebutuhan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyampaikan kebutuhan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-021",
+  "grade": "TK A",
+  "level": 21,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengamati dengan pancaindra",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengamati dengan pancaindra!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengamati dengan pancaindra\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengamati dengan pancaindra\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengamati dengan pancaindra\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-022",
+  "grade": "TK A",
+  "level": 22,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "membedakan kasar dan halus",
+  "difficulty": 2,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    3,
+    1
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"membedakan kasar dan halus\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"membedakan kasar dan halus\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membedakan kasar dan halus\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-023",
+  "grade": "TK A",
+  "level": 23,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengamati benda terapung dan tenggelam",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengamati benda terapung dan tenggelam!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengamati benda terapung dan tenggelam\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengamati benda terapung dan tenggelam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengamati benda terapung dan tenggelam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-024",
+  "grade": "TK A",
+  "level": 24,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengenal panas dan dingin secara aman",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal panas dan dingin secara aman!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengenal panas dan dingin secara aman\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal panas dan dingin secara aman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal panas dan dingin secara aman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-025",
+  "grade": "TK A",
+  "level": 25,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengamati bayangan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengamati bayangan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengamati bayangan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengamati bayangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengamati bayangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-026",
+  "grade": "TK A",
+  "level": 26,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengenal kebutuhan tanaman",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal kebutuhan tanaman!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengenal kebutuhan tanaman\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal kebutuhan tanaman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal kebutuhan tanaman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-027",
+  "grade": "TK A",
+  "level": 27,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengamati perubahan es dan air",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengamati perubahan es dan air!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengamati perubahan es dan air\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengamati perubahan es dan air\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengamati perubahan es dan air\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-028",
+  "grade": "TK A",
+  "level": 28,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "membandingkan bunyi",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membandingkan bunyi!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"membandingkan bunyi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"membandingkan bunyi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membandingkan bunyi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-029",
+  "grade": "TK A",
+  "level": 29,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "mengelompokkan makhluk hidup dan benda",
+  "difficulty": 2,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    0,
+    1
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"mengelompokkan makhluk hidup dan benda\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengelompokkan makhluk hidup dan benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan makhluk hidup dan benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-030",
+  "grade": "TK A",
+  "level": 30,
+  "band": "TK",
+  "subject": "Sains & eksplorasi",
+  "conceptTag": "menceritakan hasil pengamatan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menceritakan hasil pengamatan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sains & eksplorasi difokuskan pada \"menceritakan hasil pengamatan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menceritakan hasil pengamatan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menceritakan hasil pengamatan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-031",
+  "grade": "TK A",
+  "level": 31,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "mengenali perasaan senang dan sedih",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenali perasaan senang dan sedih!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"mengenali perasaan senang dan sedih\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenali perasaan senang dan sedih\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenali perasaan senang dan sedih\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-032",
+  "grade": "TK A",
+  "level": 32,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menyebutkan kebutuhan diri",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyebutkan kebutuhan diri!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"menyebutkan kebutuhan diri\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menyebutkan kebutuhan diri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyebutkan kebutuhan diri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-033",
+  "grade": "TK A",
+  "level": 33,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menunggu giliran",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menunggu giliran!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"menunggu giliran\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menunggu giliran\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menunggu giliran\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-034",
+  "grade": "TK A",
+  "level": 34,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "bermain berdampingan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bermain berdampingan!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"bermain berdampingan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"bermain berdampingan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bermain berdampingan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-035",
+  "grade": "TK A",
+  "level": 35,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "meminta bantuan dengan kata-kata",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang meminta bantuan dengan kata-kata!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"meminta bantuan dengan kata-kata\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"meminta bantuan dengan kata-kata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"meminta bantuan dengan kata-kata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-036",
+  "grade": "TK A",
+  "level": 36,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "berbagi alat bermain",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang berbagi alat bermain!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"berbagi alat bermain\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"berbagi alat bermain\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"berbagi alat bermain\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-037",
+  "grade": "TK A",
+  "level": 37,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "mengenali perasaan teman",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenali perasaan teman!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"mengenali perasaan teman\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenali perasaan teman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenali perasaan teman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-038",
+  "grade": "TK A",
+  "level": 38,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menenangkan diri dengan bantuan",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menenangkan diri dengan bantuan!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"menenangkan diri dengan bantuan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menenangkan diri dengan bantuan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menenangkan diri dengan bantuan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-039",
+  "grade": "TK A",
+  "level": 39,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "bekerja sama dalam tugas kecil",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bekerja sama dalam tugas kecil!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"bekerja sama dalam tugas kecil\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"bekerja sama dalam tugas kecil\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bekerja sama dalam tugas kecil\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-040",
+  "grade": "TK A",
+  "level": 40,
+  "band": "TK",
+  "subject": "Sosial-emosional",
+  "conceptTag": "menyelesaikan konflik sederhana",
+  "difficulty": 2,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyelesaikan konflik sederhana!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Sosial-emosional difokuskan pada \"menyelesaikan konflik sederhana\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menyelesaikan konflik sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyelesaikan konflik sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-041",
+  "grade": "TK A",
+  "level": 41,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "koordinasi mata dan tangan",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang koordinasi mata dan tangan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"koordinasi mata dan tangan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"koordinasi mata dan tangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"koordinasi mata dan tangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-042",
+  "grade": "TK A",
+  "level": 42,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "berjalan mengikuti jalur",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang berjalan mengikuti jalur!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"berjalan mengikuti jalur\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"berjalan mengikuti jalur\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"berjalan mengikuti jalur\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-043",
+  "grade": "TK A",
+  "level": 43,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "melompat dengan dua kaki",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang melompat dengan dua kaki!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"melompat dengan dua kaki\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"melompat dengan dua kaki\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"melompat dengan dua kaki\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-044",
+  "grade": "TK A",
+  "level": 44,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "melempar bola besar",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang melempar bola besar!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"melempar bola besar\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"melempar bola besar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"melempar bola besar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-045",
+  "grade": "TK A",
+  "level": 45,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "menjaga kebersihan tangan",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga kebersihan tangan!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"menjaga kebersihan tangan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menjaga kebersihan tangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga kebersihan tangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-046",
+  "grade": "TK A",
+  "level": 46,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "mengenal makanan beragam",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal makanan beragam!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"mengenal makanan beragam\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal makanan beragam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal makanan beragam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-047",
+  "grade": "TK A",
+  "level": 47,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "mengenal bagian tubuh",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal bagian tubuh!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"mengenal bagian tubuh\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal bagian tubuh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal bagian tubuh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-048",
+  "grade": "TK A",
+  "level": 48,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "menjaga keamanan saat bermain",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga keamanan saat bermain!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"menjaga keamanan saat bermain\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menjaga keamanan saat bermain\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga keamanan saat bermain\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-049",
+  "grade": "TK A",
+  "level": 49,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "keseimbangan tubuh",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang keseimbangan tubuh!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"keseimbangan tubuh\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"keseimbangan tubuh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"keseimbangan tubuh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-050",
+  "grade": "TK A",
+  "level": 50,
+  "band": "TK",
+  "subject": "Motorik & kesehatan",
+  "conceptTag": "istirahat dan aktivitas sehat",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang istirahat dan aktivitas sehat!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Motorik & kesehatan difokuskan pada \"istirahat dan aktivitas sehat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"istirahat dan aktivitas sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"istirahat dan aktivitas sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-051",
+  "grade": "TK A",
+  "level": 51,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "mengenal warna primer",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Warna primer adalah…",
+   "a": "Merah, kuning, biru",
+   "o": [
+    "Hitam dan putih",
+    "Hijau dan ungu",
+    "Merah, kuning, biru"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Warna primer adalah… Jawabannya: Merah, kuning, biru. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"mengenal warna primer\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal warna primer\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal warna primer\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-052",
+  "grade": "TK A",
+  "level": 52,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "membuat cap sederhana",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat cap sederhana!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"membuat cap sederhana\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"membuat cap sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat cap sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-053",
+  "grade": "TK A",
+  "level": 53,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "menggambar garis dan bentuk",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menggambar garis dan bentuk!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"menggambar garis dan bentuk\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menggambar garis dan bentuk\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menggambar garis dan bentuk\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-054",
+  "grade": "TK A",
+  "level": 54,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "mengenal cepat-lambat dalam musik",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal cepat-lambat dalam musik!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"mengenal cepat-lambat dalam musik\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal cepat-lambat dalam musik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal cepat-lambat dalam musik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-055",
+  "grade": "TK A",
+  "level": 55,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "menirukan pola tepuk",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menirukan pola tepuk!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"menirukan pola tepuk\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menirukan pola tepuk\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menirukan pola tepuk\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-056",
+  "grade": "TK A",
+  "level": 56,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "bergerak mengikuti musik",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bergerak mengikuti musik!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"bergerak mengikuti musik\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"bergerak mengikuti musik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bergerak mengikuti musik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-057",
+  "grade": "TK A",
+  "level": 57,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "membuat kolase",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat kolase!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"membuat kolase\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"membuat kolase\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat kolase\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-058",
+  "grade": "TK A",
+  "level": 58,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "bermain peran",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bermain peran!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"bermain peran\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"bermain peran\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bermain peran\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-059",
+  "grade": "TK A",
+  "level": 59,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "membuat karya dari bahan alam",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuat karya dari bahan alam!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"membuat karya dari bahan alam\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"membuat karya dari bahan alam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuat karya dari bahan alam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-060",
+  "grade": "TK A",
+  "level": 60,
+  "band": "TK",
+  "subject": "Seni & kreativitas",
+  "conceptTag": "menceritakan karya sendiri",
+  "difficulty": 3,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menceritakan karya sendiri!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Seni & kreativitas difokuskan pada \"menceritakan karya sendiri\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menceritakan karya sendiri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menceritakan karya sendiri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-061",
+  "grade": "TK A",
+  "level": 61,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal cuaca cerah dan hujan",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal cuaca cerah dan hujan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"mengenal cuaca cerah dan hujan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal cuaca cerah dan hujan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal cuaca cerah dan hujan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-062",
+  "grade": "TK A",
+  "level": 62,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal tanaman di sekitar",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal tanaman di sekitar!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"mengenal tanaman di sekitar\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengenal tanaman di sekitar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal tanaman di sekitar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-063",
+  "grade": "TK A",
+  "level": 63,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal hewan sekitar",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal hewan sekitar!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"mengenal hewan sekitar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengenal hewan sekitar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal hewan sekitar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-064",
+  "grade": "TK A",
+  "level": 64,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "membuang sampah pada tempatnya",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuang sampah pada tempatnya!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"membuang sampah pada tempatnya\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"membuang sampah pada tempatnya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuang sampah pada tempatnya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-065",
+  "grade": "TK A",
+  "level": 65,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "menghemat air",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menghemat air!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"menghemat air\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menghemat air\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menghemat air\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-066",
+  "grade": "TK A",
+  "level": 66,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal siang dan malam",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal siang dan malam!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"mengenal siang dan malam\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"mengenal siang dan malam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal siang dan malam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-067",
+  "grade": "TK A",
+  "level": 67,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "merawat tanaman",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang merawat tanaman!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"merawat tanaman\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"merawat tanaman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"merawat tanaman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-068",
+  "grade": "TK A",
+  "level": 68,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "membedakan lingkungan bersih dan kotor",
+  "difficulty": 4,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    0,
+    2
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"membedakan lingkungan bersih dan kotor\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"membedakan lingkungan bersih dan kotor\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membedakan lingkungan bersih dan kotor\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-069",
+  "grade": "TK A",
+  "level": 69,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "mengenal suara alam",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal suara alam!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"mengenal suara alam\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengenal suara alam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal suara alam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-070",
+  "grade": "TK A",
+  "level": 70,
+  "band": "TK",
+  "subject": "Alam & lingkungan",
+  "conceptTag": "menjaga makhluk hidup",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga makhluk hidup!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Alam & lingkungan difokuskan pada \"menjaga makhluk hidup\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menjaga makhluk hidup\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga makhluk hidup\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-071",
+  "grade": "TK A",
+  "level": 71,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengenal alat sehari-hari",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal alat sehari-hari!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mengenal alat sehari-hari\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal alat sehari-hari\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal alat sehari-hari\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-072",
+  "grade": "TK A",
+  "level": 72,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengurutkan dua langkah kegiatan",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengurutkan dua langkah kegiatan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mengurutkan dua langkah kegiatan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengurutkan dua langkah kegiatan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengurutkan dua langkah kegiatan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-073",
+  "grade": "TK A",
+  "level": 73,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mencari pasangan benda",
+  "difficulty": 4,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    0,
+    3
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mencari pasangan benda\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mencari pasangan benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mencari pasangan benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-074",
+  "grade": "TK A",
+  "level": 74,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "menyusun balok mengikuti contoh",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyusun balok mengikuti contoh!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"menyusun balok mengikuti contoh\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"menyusun balok mengikuti contoh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyusun balok mengikuti contoh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-075",
+  "grade": "TK A",
+  "level": 75,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengenal sebab dan akibat",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal sebab dan akibat!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mengenal sebab dan akibat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"mengenal sebab dan akibat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal sebab dan akibat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-076",
+  "grade": "TK A",
+  "level": 76,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "memecahkan masalah sederhana",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memecahkan masalah sederhana!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"memecahkan masalah sederhana\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"memecahkan masalah sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memecahkan masalah sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-077",
+  "grade": "TK A",
+  "level": 77,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengenal aturan aman perangkat",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal aturan aman perangkat!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mengenal aturan aman perangkat\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal aturan aman perangkat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal aturan aman perangkat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-078",
+  "grade": "TK A",
+  "level": 78,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengikuti pola gerak",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengikuti pola gerak!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mengikuti pola gerak\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengikuti pola gerak\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengikuti pola gerak\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-079",
+  "grade": "TK A",
+  "level": 79,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "mengelompokkan alat menurut fungsi",
+  "difficulty": 4,
+  "module": "sort",
+  "locale": {
+   "id": {
+    "prompt": "Pilah sesuai kelompoknya: cari buah yang sama dengan gambar di keranjang!"
+   }
+  },
+  "config": {
+   "ty": [
+    0,
+    4
+   ]
+  },
+  "hints": [
+   "Lihat gambar di tiap keranjang.",
+   "Warna dan bentuk buah harus sama dengan gambar.",
+   "Seret buah ke keranjang bergambar sama."
+  ],
+  "explainOnFail": "Cocokkan jenis buahnya dengan keranjang yang bergambar sama.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"mengelompokkan alat menurut fungsi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengelompokkan alat menurut fungsi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengelompokkan alat menurut fungsi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-080",
+  "grade": "TK A",
+  "level": 80,
+  "band": "TK",
+  "subject": "Teknologi & logika",
+  "conceptTag": "menyusun urutan gambar",
+  "difficulty": 4,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyusun urutan gambar!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Teknologi & logika difokuskan pada \"menyusun urutan gambar\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menyusun urutan gambar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyusun urutan gambar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-081",
+  "grade": "TK A",
+  "level": 81,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "mengucapkan salam dan terima kasih",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengucapkan salam dan terima kasih!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"mengucapkan salam dan terima kasih\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengucapkan salam dan terima kasih\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengucapkan salam dan terima kasih\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-082",
+  "grade": "TK A",
+  "level": 82,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "mengenal sikap jujur",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal sikap jujur!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"mengenal sikap jujur\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"mengenal sikap jujur\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal sikap jujur\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-083",
+  "grade": "TK A",
+  "level": 83,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "merapikan mainan",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang merapikan mainan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"merapikan mainan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"merapikan mainan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"merapikan mainan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-084",
+  "grade": "TK A",
+  "level": 84,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menghargai perbedaan",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menghargai perbedaan!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"menghargai perbedaan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"menghargai perbedaan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menghargai perbedaan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-085",
+  "grade": "TK A",
+  "level": 85,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menyayangi keluarga",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyayangi keluarga!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"menyayangi keluarga\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menyayangi keluarga\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyayangi keluarga\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-086",
+  "grade": "TK A",
+  "level": 86,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menjaga barang bersama",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga barang bersama!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"menjaga barang bersama\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"menjaga barang bersama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga barang bersama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-087",
+  "grade": "TK A",
+  "level": 87,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "meminta maaf",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang meminta maaf!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"meminta maaf\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"meminta maaf\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"meminta maaf\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-088",
+  "grade": "TK A",
+  "level": 88,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "menolong teman",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menolong teman!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"menolong teman\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"menolong teman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menolong teman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-089",
+  "grade": "TK A",
+  "level": 89,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "mengenal aturan bersama",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal aturan bersama!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"mengenal aturan bersama\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"mengenal aturan bersama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal aturan bersama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-090",
+  "grade": "TK A",
+  "level": 90,
+  "band": "TK",
+  "subject": "Nilai & kebiasaan baik",
+  "conceptTag": "bersyukur atas lingkungan",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang bersyukur atas lingkungan!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Nilai & kebiasaan baik difokuskan pada \"bersyukur atas lingkungan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"bersyukur atas lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bersyukur atas lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-091",
+  "grade": "TK A",
+  "level": 91,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "mengenal nama dan identitas diri",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal nama dan identitas diri!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"mengenal nama dan identitas diri\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal nama dan identitas diri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal nama dan identitas diri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-092",
+  "grade": "TK A",
+  "level": 92,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "memakai alas kaki",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memakai alas kaki!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"memakai alas kaki\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"memakai alas kaki\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memakai alas kaki\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-093",
+  "grade": "TK A",
+  "level": 93,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "membuka dan menutup wadah",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang membuka dan menutup wadah!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"membuka dan menutup wadah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"membuka dan menutup wadah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membuka dan menutup wadah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-094",
+  "grade": "TK A",
+  "level": 94,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "menyimpan barang pribadi",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyimpan barang pribadi!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"menyimpan barang pribadi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"menyimpan barang pribadi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyimpan barang pribadi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-095",
+  "grade": "TK A",
+  "level": 95,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "memilih aktivitas",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memilih aktivitas!"
+   }
+  },
+  "config": {
+   "art": 2
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"memilih aktivitas\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"memilih aktivitas\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memilih aktivitas\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-096",
+  "grade": "TK A",
+  "level": 96,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "makan dan minum mandiri",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang makan dan minum mandiri!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"makan dan minum mandiri\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"makan dan minum mandiri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"makan dan minum mandiri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-097",
+  "grade": "TK A",
+  "level": 97,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "mengenal anggota keluarga",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang mengenal anggota keluarga!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"mengenal anggota keluarga\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"mengenal anggota keluarga\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"mengenal anggota keluarga\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-098",
+  "grade": "TK A",
+  "level": 98,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "memakai pakaian sederhana",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang memakai pakaian sederhana!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"memakai pakaian sederhana\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"memakai pakaian sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"memakai pakaian sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-099",
+  "grade": "TK A",
+  "level": 99,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "menjaga barang pribadi",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menjaga barang pribadi!"
+   }
+  },
+  "config": {
+   "art": 1
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"menjaga barang pribadi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"menjaga barang pribadi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menjaga barang pribadi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "TKA-100",
+  "grade": "TK A",
+  "level": 100,
+  "band": "TK",
+  "subject": "Kemandirian & kehidupan",
+  "conceptTag": "menyelesaikan rutinitas sederhana",
+  "difficulty": 5,
+  "module": "wipe",
+  "locale": {
+   "id": {
+    "prompt": "Geser kertasnya: kita cari tahu tentang menyelesaikan rutinitas sederhana!"
+   }
+  },
+  "config": {
+   "art": 0
+  },
+  "hints": [
+   "Geser pelan-pelan ke bawah.",
+   "Lihat gambar yang terbuka.",
+   "Kamu sudah bisa menemukannya!"
+  ],
+  "explainOnFail": "Coba lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas TK A, materi Kemandirian & kehidupan difokuskan pada \"menyelesaikan rutinitas sederhana\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"menyelesaikan rutinitas sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"menyelesaikan rutinitas sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang TK A. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ }
+]

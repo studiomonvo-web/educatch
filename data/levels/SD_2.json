@@ -1,0 +1,4199 @@
+[
+ {
+  "id": "SD2-001",
+  "grade": "SD 2",
+  "level": 1,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "nilai tempat puluhan",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Nilai angka 7 pada bilangan 735 adalah…",
+   "a": "700",
+   "o": [
+    "70",
+    "7",
+    "700"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"7\"."
+  ],
+  "explainOnFail": "Nilai angka 7 pada bilangan 735 adalah… Jawabannya: 700. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"nilai tempat puluhan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"nilai tempat puluhan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"nilai tempat puluhan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-002",
+  "grade": "SD 2",
+  "level": 2,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "penjumlahan dan pengurangan sampai 100",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "3 + 8 = …",
+   "a": "11",
+   "o": [
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "3 + 8 = … Jawabannya: 11. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"penjumlahan dan pengurangan sampai 100\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"penjumlahan dan pengurangan sampai 100\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"penjumlahan dan pengurangan sampai 100\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-003",
+  "grade": "SD 2",
+  "level": 3,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "strategi menghitung mental",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "3 + 8 = …",
+   "a": "11",
+   "o": [
+    "11",
+    "12",
+    "10"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "3 + 8 = … Jawabannya: 11. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"strategi menghitung mental\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"strategi menghitung mental\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"strategi menghitung mental\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-004",
+  "grade": "SD 2",
+  "level": 4,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "perkalian sebagai penjumlahan berulang",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "6 + 2 = …",
+   "a": "8",
+   "o": [
+    "9",
+    "7",
+    "8"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"8\"."
+  ],
+  "explainOnFail": "6 + 2 = … Jawabannya: 8. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"perkalian sebagai penjumlahan berulang\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"perkalian sebagai penjumlahan berulang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"perkalian sebagai penjumlahan berulang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-005",
+  "grade": "SD 2",
+  "level": 5,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "pembagian sebagai pengelompokan",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "1 + 2 = …",
+   "a": "3",
+   "o": [
+    "4",
+    "2",
+    "3"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"3\"."
+  ],
+  "explainOnFail": "1 + 2 = … Jawabannya: 3. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"pembagian sebagai pengelompokan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"pembagian sebagai pengelompokan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pembagian sebagai pengelompokan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-006",
+  "grade": "SD 2",
+  "level": 6,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "bangun datar dan cirinya",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku…",
+   "a": "Persegi",
+   "o": [
+    "Segitiga",
+    "Persegi panjang",
+    "Persegi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku… Jawabannya: Persegi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"bangun datar dan cirinya\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"bangun datar dan cirinya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bangun datar dan cirinya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-007",
+  "grade": "SD 2",
+  "level": 7,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "pengukuran panjang dan berat",
+  "difficulty": 1,
+  "module": "pour",
+  "locale": {
+   "id": {
+    "prompt": "Isi gelas sampai 3/4"
+   }
+  },
+  "config": {
+   "v": 0.75,
+   "l": "3/4",
+   "t": 4,
+   "tol": 0.04
+  },
+  "hints": [
+   "Lihat garis targetnya.",
+   "Berhenti tepat di garis, bukan mirip-mirip.",
+   "Hampir tepat, sesuaikan lagi."
+  ],
+  "explainOnFail": "3/4 harus pas dengan garis, bukan cuma mirip.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"pengukuran panjang dan berat\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"pengukuran panjang dan berat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"pengukuran panjang dan berat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-008",
+  "grade": "SD 2",
+  "level": 8,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "waktu dan kalender",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "6 jam = … menit",
+   "a": "360",
+   "o": [
+    "390",
+    "360",
+    "180"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"3\"."
+  ],
+  "explainOnFail": "6 jam = … menit Jawabannya: 360. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"waktu dan kalender\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"waktu dan kalender\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"waktu dan kalender\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-009",
+  "grade": "SD 2",
+  "level": 9,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "uang dan transaksi sederhana",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Harga Rp7000, dibayar Rp9000. Kembalian… (ribu)",
+   "a": "2",
+   "o": [
+    "2",
+    "1",
+    "3"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"2\"."
+  ],
+  "explainOnFail": "Harga Rp7000, dibayar Rp9000. Kembalian… (ribu) Jawabannya: 2. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"uang dan transaksi sederhana\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"uang dan transaksi sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"uang dan transaksi sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-010",
+  "grade": "SD 2",
+  "level": 10,
+  "band": "SD_1_3",
+  "subject": "Matematika",
+  "conceptTag": "diagram gambar dan tabel",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Diagram kunjungan: Senin 7, Selasa 5, Rabu 8, Kamis 9, Jumat 7. Hari paling ramai…",
+   "a": "Kamis",
+   "o": [
+    "Selasa",
+    "Kamis",
+    "Jumat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Diagram kunjungan: Senin 7, Selasa 5, Rabu 8, Kamis 9, Jumat 7. Hari paling ramai… Jawabannya: Kamis. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Matematika difokuskan pada \"diagram gambar dan tabel\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"diagram gambar dan tabel\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"diagram gambar dan tabel\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-011",
+  "grade": "SD 2",
+  "level": 11,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menyimak informasi dan instruksi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, informasi penting ditangkap dengan…",
+   "a": "Mendengarkan kata kunci siapa-apa-di mana",
+   "o": [
+    "Mendengarkan kata kunci siapa-apa-di mana",
+    "Menebak tanpa mendengar",
+    "Menghafal semua kata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, informasi penting ditangkap dengan… Jawabannya: Mendengarkan kata kunci siapa-apa-di mana. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menyimak informasi dan instruksi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menyimak informasi dan instruksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menyimak informasi dan instruksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-012",
+  "grade": "SD 2",
+  "level": 12,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: kosakata dan makna kata",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kata \"meja\" termasuk golongan kata…",
+   "a": "Benda",
+   "o": [
+    "Kerja",
+    "Benda",
+    "Sifat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kata \"meja\" termasuk golongan kata… Jawabannya: Benda. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: kosakata dan makna kata\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kosakata dan makna kata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kosakata dan makna kata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-013",
+  "grade": "SD 2",
+  "level": 13,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: membaca teks narasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Unsur utama teks narasi antara lain…",
+   "a": "Tokoh, latar dan alur cerita",
+   "o": [
+    "Data dan grafik",
+    "Tokoh, latar dan alur cerita",
+    "Daftar harga"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Unsur utama teks narasi antara lain… Jawabannya: Tokoh, latar dan alur cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: membaca teks narasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: membaca teks narasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: membaca teks narasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-014",
+  "grade": "SD 2",
+  "level": 14,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: membaca teks informasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Teks informasi terutama berisi…",
+   "a": "Fakta dan data yang jelas",
+   "o": [
+    "Fakta dan data yang jelas",
+    "Pantun lucu",
+    "Khayalan tokoh"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"F\"."
+  ],
+  "explainOnFail": "Teks informasi terutama berisi… Jawabannya: Fakta dan data yang jelas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: membaca teks informasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: membaca teks informasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: membaca teks informasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-015",
+  "grade": "SD 2",
+  "level": 15,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menemukan gagasan utama",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gagasan utama paragraf terdapat pada…",
+   "a": "Kalimat utama",
+   "o": [
+    "Kata terakhir saja",
+    "Judul selalu",
+    "Kalimat utama"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Gagasan utama paragraf terdapat pada… Jawabannya: Kalimat utama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menemukan gagasan utama\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menemukan gagasan utama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menemukan gagasan utama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-016",
+  "grade": "SD 2",
+  "level": 16,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menyusun kalimat efektif",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat efektif harus…",
+   "a": "Jelas, hemat kata dan bersubjek-predikat lengkap",
+   "o": [
+    "Jelas, hemat kata dan bersubjek-predikat lengkap",
+    "Menggunakan kata asing semua",
+    "Panjang dan bertele-tele"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat efektif harus… Jawabannya: Jelas, hemat kata dan bersubjek-predikat lengkap. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menyusun kalimat efektif\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menyusun kalimat efektif\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menyusun kalimat efektif\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-017",
+  "grade": "SD 2",
+  "level": 17,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menulis paragraf/teks",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Paragraf yang baik tersusun dari…",
+   "a": "Beberapa kalimat dengan satu ide pokok",
+   "o": [
+    "Satu kata saja",
+    "Beberapa kalimat dengan satu ide pokok",
+    "Kata-kata acak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Paragraf yang baik tersusun dari… Jawabannya: Beberapa kalimat dengan satu ide pokok. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menulis paragraf/teks\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menulis paragraf/teks\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menulis paragraf/teks\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-018",
+  "grade": "SD 2",
+  "level": 18,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: berbicara dan presentasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat presentasi, penyaji sebaiknya…",
+   "a": "Berbicara jelas menghadap pendengar",
+   "o": [
+    "Membaca membelakangi pendengar",
+    "Berbicara jelas menghadap pendengar",
+    "Berbisik pelan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Saat presentasi, penyaji sebaiknya… Jawabannya: Berbicara jelas menghadap pendengar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: berbicara dan presentasi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: berbicara dan presentasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: berbicara dan presentasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-019",
+  "grade": "SD 2",
+  "level": 19,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: mengenali fakta dan opini",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat fakta adalah…",
+   "a": "Jakarta adalah ibu kota Indonesia",
+   "o": [
+    "Aku suka Jakarta",
+    "Jakarta kota paling indah",
+    "Jakarta adalah ibu kota Indonesia"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat fakta adalah… Jawabannya: Jakarta adalah ibu kota Indonesia. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: mengenali fakta dan opini\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengenali fakta dan opini\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengenali fakta dan opini\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-020",
+  "grade": "SD 2",
+  "level": 20,
+  "band": "SD_1_3",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Mengenal dan mempraktikkan: menanggapi teks secara kritis",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Tanggapan kritis terhadap teks sebaiknya disertai…",
+   "a": "Alasan dan bukti",
+   "o": [
+    "Alasan dan bukti",
+    "Emosi saja",
+    "Tuduhan tanpa dasar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Tanggapan kritis terhadap teks sebaiknya disertai… Jawabannya: Alasan dan bukti. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Indonesia difokuskan pada \"Mengenal dan mempraktikkan: menanggapi teks secara kritis\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menanggapi teks secara kritis\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menanggapi teks secara kritis\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-021",
+  "grade": "SD 2",
+  "level": 21,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: classroom language and everyday expressions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Good morning\" artinya…",
+   "a": "Selamat pagi",
+   "o": [
+    "Selamat pagi",
+    "Selamat malam",
+    "Sampai jumpa"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "\"Good morning\" artinya… Jawabannya: Selamat pagi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: classroom language and everyday expressions\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: classroom language and everyday expressions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: classroom language and everyday expressions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-022",
+  "grade": "SD 2",
+  "level": 22,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: vocabulary: people, places and things",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"siswa\" adalah…",
+   "a": "Student",
+   "o": [
+    "Friend",
+    "Student",
+    "Teacher"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"siswa\" adalah… Jawabannya: Student. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: vocabulary: people, places and things\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: vocabulary: people, places and things\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: vocabulary: people, places and things\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-023",
+  "grade": "SD 2",
+  "level": 23,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: listening for key information",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, kata kunci berguna untuk…",
+   "a": "Menangkap informasi penting",
+   "o": [
+    "Menebak isi tanpa mendengar",
+    "Mengingat semua kata",
+    "Menangkap informasi penting"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, kata kunci berguna untuk… Jawabannya: Menangkap informasi penting. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: listening for key information\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: listening for key information\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: listening for key information\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-024",
+  "grade": "SD 2",
+  "level": 24,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: reading short functional texts",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Tulisan \"No littering\" artinya…",
+   "a": "Dilarang buang sampah",
+   "o": [
+    "Dilarang buang sampah",
+    "Jangan berisik",
+    "Dilarang berlari"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Tulisan \"No littering\" artinya… Jawabannya: Dilarang buang sampah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: reading short functional texts\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: reading short functional texts\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: reading short functional texts\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-025",
+  "grade": "SD 2",
+  "level": 25,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: describing people and objects",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"tinggi\" (orang)…",
+   "a": "Tall",
+   "o": [
+    "Big",
+    "Short",
+    "Tall"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"tinggi\" (orang)… Jawabannya: Tall. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: describing people and objects\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: describing people and objects\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: describing people and objects\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-026",
+  "grade": "SD 2",
+  "level": 26,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: asking and answering questions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Kata tanya untuk menanyakan tempat…",
+   "a": "Where",
+   "o": [
+    "Where",
+    "Who",
+    "When"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"W\"."
+  ],
+  "explainOnFail": "Kata tanya untuk menanyakan tempat… Jawabannya: Where. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: asking and answering questions\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: asking and answering questions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: asking and answering questions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-027",
+  "grade": "SD 2",
+  "level": 27,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: simple sentence construction",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "We ___ playing football now.",
+   "a": "are",
+   "o": [
+    "is",
+    "are",
+    "am"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"a\"."
+  ],
+  "explainOnFail": "We ___ playing football now. Jawabannya: are. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: simple sentence construction\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: simple sentence construction\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: simple sentence construction\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-028",
+  "grade": "SD 2",
+  "level": 28,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: telling events and experiences",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Yesterday I ___ football with my friends.",
+   "a": "played",
+   "o": [
+    "played",
+    "plays",
+    "play"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"p\"."
+  ],
+  "explainOnFail": "Yesterday I ___ football with my friends. Jawabannya: played. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: telling events and experiences\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: telling events and experiences\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: telling events and experiences\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-029",
+  "grade": "SD 2",
+  "level": 29,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: writing a short text",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bagian surat yang berisi nama pengirim di…",
+   "a": "Kepala surat",
+   "o": [
+    "Kepala surat",
+    "Tanda tangan saja",
+    "Lampiran"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Bagian surat yang berisi nama pengirim di… Jawabannya: Kepala surat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: writing a short text\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: writing a short text\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: writing a short text\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-030",
+  "grade": "SD 2",
+  "level": 30,
+  "band": "SD_1_3",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Mengenal dan mempraktikkan: speaking interaction and pronunciation",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Thank you\" dibalas…",
+   "a": "You are welcome",
+   "o": [
+    "Sorry",
+    "Good luck",
+    "You are welcome"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"Y\"."
+  ],
+  "explainOnFail": "\"Thank you\" dibalas… Jawabannya: You are welcome. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Bahasa Inggris difokuskan pada \"Mengenal dan mempraktikkan: speaking interaction and pronunciation\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: speaking interaction and pronunciation\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: speaking interaction and pronunciation\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-031",
+  "grade": "SD 2",
+  "level": 31,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "daur hidup hewan",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Daur hidup kupu-kupu yang benar…",
+   "a": "Telur → ulat → kepompong → kupu-kupu",
+   "o": [
+    "Telur → kupu-kupu → ulat",
+    "Telur → ulat → kepompong → kupu-kupu",
+    "Ulat → telur → kepompong"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Daur hidup kupu-kupu yang benar… Jawabannya: Telur → ulat → kepompong → kupu-kupu. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"daur hidup hewan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"daur hidup hewan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"daur hidup hewan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-032",
+  "grade": "SD 2",
+  "level": 32,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "bagian tumbuhan dan fungsinya",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Daun tumbuhan berfungsi…",
+   "a": "Membuat makanan (fotosintesis)",
+   "o": [
+    "Menyerap air saja",
+    "Menyimpan biji",
+    "Membuat makanan (fotosintesis)"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Daun tumbuhan berfungsi… Jawabannya: Membuat makanan (fotosintesis). Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"bagian tumbuhan dan fungsinya\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"bagian tumbuhan dan fungsinya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bagian tumbuhan dan fungsinya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-033",
+  "grade": "SD 2",
+  "level": 33,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "habitat dan adaptasi sederhana",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Tempat hidup alami makhluk hidup disebut…",
+   "a": "Habitat",
+   "o": [
+    "Akuarium",
+    "Habitat",
+    "Kandang"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"H\"."
+  ],
+  "explainOnFail": "Tempat hidup alami makhluk hidup disebut… Jawabannya: Habitat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"habitat dan adaptasi sederhana\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"habitat dan adaptasi sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"habitat dan adaptasi sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-034",
+  "grade": "SD 2",
+  "level": 34,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "wujud benda",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Es mencair menjadi air adalah perubahan…",
+   "a": "Wujud padat ke cair",
+   "o": [
+    "Warna saja",
+    "Kimia menjadi unsur",
+    "Wujud padat ke cair"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"W\"."
+  ],
+  "explainOnFail": "Es mencair menjadi air adalah perubahan… Jawabannya: Wujud padat ke cair. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"wujud benda\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"wujud benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"wujud benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-035",
+  "grade": "SD 2",
+  "level": 35,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "perubahan bentuk benda",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Air dipanaskan hingga mendidih lalu menguap: wujudnya berubah…",
+   "a": "Cair menjadi gas",
+   "o": [
+    "Padat menjadi cair",
+    "Cair menjadi gas",
+    "Gas menjadi padat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"C\"."
+  ],
+  "explainOnFail": "Air dipanaskan hingga mendidih lalu menguap: wujudnya berubah… Jawabannya: Cair menjadi gas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"perubahan bentuk benda\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"perubahan bentuk benda\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"perubahan bentuk benda\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-036",
+  "grade": "SD 2",
+  "level": 36,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "sumber energi",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sumber energi terbarukan contohnya…",
+   "a": "Matahari dan angin",
+   "o": [
+    "Minyak bumi",
+    "Matahari dan angin",
+    "Batu bara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sumber energi terbarukan contohnya… Jawabannya: Matahari dan angin. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"sumber energi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"sumber energi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sumber energi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-037",
+  "grade": "SD 2",
+  "level": 37,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "gaya dalam kehidupan",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gaya membuat benda…",
+   "a": "Bergerak, berhenti, atau berubah arah",
+   "o": [
+    "Berwarna",
+    "Bergerak, berhenti, atau berubah arah",
+    "Berbunyi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Gaya membuat benda… Jawabannya: Bergerak, berhenti, atau berubah arah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"gaya dalam kehidupan\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"gaya dalam kehidupan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"gaya dalam kehidupan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-038",
+  "grade": "SD 2",
+  "level": 38,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "bumi dan langit",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Rotasi Bumi menyebabkan…",
+   "a": "Siang dan malam",
+   "o": [
+    "Siang dan malam",
+    "Pergantian tahun",
+    "Musim hujan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Rotasi Bumi menyebabkan… Jawabannya: Siang dan malam. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"bumi dan langit\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"bumi dan langit\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"bumi dan langit\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-039",
+  "grade": "SD 2",
+  "level": 39,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "air dan penggunaannya",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menghemat air di rumah dapat dilakukan dengan…",
+   "a": "Mematikan keran setelah dipakai",
+   "o": [
+    "Menyiram jalan berlebihan",
+    "Mematikan keran setelah dipakai",
+    "Membiarkan keran mengalir"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menghemat air di rumah dapat dilakukan dengan… Jawabannya: Mematikan keran setelah dipakai. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"air dan penggunaannya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"air dan penggunaannya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"air dan penggunaannya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-040",
+  "grade": "SD 2",
+  "level": 40,
+  "band": "SD_1_3",
+  "subject": "IPAS",
+  "conceptTag": "lingkungan dan pengelolaan sampah",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sampah organik sebaiknya…",
+   "a": "Dibuang/dikomposkan, bukan dibakar sembarangan",
+   "o": [
+    "Dibakar plastiknya",
+    "Dibuang ke sungai",
+    "Dibuang/dikomposkan, bukan dibakar sembarangan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Sampah organik sebaiknya… Jawabannya: Dibuang/dikomposkan, bukan dibakar sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPAS difokuskan pada \"lingkungan dan pengelolaan sampah\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"lingkungan dan pengelolaan sampah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"lingkungan dan pengelolaan sampah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-041",
+  "grade": "SD 2",
+  "level": 41,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: identitas diri dan keberagaman",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Egois",
+    "Acuh tak acuh",
+    "Toleransi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: identitas diri dan keberagaman\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: identitas diri dan keberagaman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: identitas diri dan keberagaman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-042",
+  "grade": "SD 2",
+  "level": 42,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: aturan dan tanggung jawab",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyelesaikan tugas tepat waktu menunjukkan…",
+   "a": "Tanggung jawab",
+   "o": [
+    "Kemalasan",
+    "Tanggung jawab",
+    "Pemborosan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menyelesaikan tugas tepat waktu menunjukkan… Jawabannya: Tanggung jawab. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: aturan dan tanggung jawab\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: aturan dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: aturan dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-043",
+  "grade": "SD 2",
+  "level": 43,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: hak dan kewajiban",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Hak dan kewajiban harus…",
+   "a": "Dilakukan seimbang",
+   "o": [
+    "Dilakukan seimbang",
+    "Hanya mengambil hak",
+    "Mengabaikan kewajiban"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Hak dan kewajiban harus… Jawabannya: Dilakukan seimbang. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: hak dan kewajiban\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: hak dan kewajiban\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: hak dan kewajiban\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-044",
+  "grade": "SD 2",
+  "level": 44,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap yang paling tepat terkait \"nilai Pancasila dalam tindakan\" adalah…",
+   "a": "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+   "o": [
+    "Mementingkan diri sendiri",
+    "Mengabaikan orang lain",
+    "Bersikap baik, bertanggung jawab dan menghormati orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Sikap yang paling tepat terkait \"nilai Pancasila dalam tindakan\" adalah… Jawabannya: Bersikap baik, bertanggung jawab dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: nilai Pancasila dalam tindakan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-045",
+  "grade": "SD 2",
+  "level": 45,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: musyawarah dan keputusan bersama",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Paksa seenaknya",
+    "Undi tanpa diskusi",
+    "Musyawarah mufakat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: musyawarah dan keputusan bersama\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: musyawarah dan keputusan bersama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: musyawarah dan keputusan bersama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-046",
+  "grade": "SD 2",
+  "level": 46,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: simbol dan makna kebangsaan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Lambang negara Indonesia…",
+   "a": "Garuda Pancasila",
+   "o": [
+    "Garuda Pancasila",
+    "Pohon beringin",
+    "Bunga melati"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"G\"."
+  ],
+  "explainOnFail": "Lambang negara Indonesia… Jawabannya: Garuda Pancasila. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: simbol dan makna kebangsaan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: simbol dan makna kebangsaan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: simbol dan makna kebangsaan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-047",
+  "grade": "SD 2",
+  "level": 47,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: hidup rukun dan toleransi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Egois",
+    "Toleransi",
+    "Acuh tak acuh"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: hidup rukun dan toleransi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: hidup rukun dan toleransi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: hidup rukun dan toleransi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-048",
+  "grade": "SD 2",
+  "level": 48,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: gotong royong dan kepedulian",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap tepat saat teman kesulitan adalah…",
+   "a": "Membantu dengan tulus",
+   "o": [
+    "Membantu dengan tulus",
+    "Meninggalkan",
+    "Menertawakan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sikap tepat saat teman kesulitan adalah… Jawabannya: Membantu dengan tulus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: gotong royong dan kepedulian\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gotong royong dan kepedulian\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gotong royong dan kepedulian\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-049",
+  "grade": "SD 2",
+  "level": 49,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: konstitusi dan norma dasar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Norma berfungsi untuk…",
+   "a": "Mengatur perilaku agar tertib",
+   "o": [
+    "Mengatur perilaku agar tertib",
+    "Menghukum tanpa sebab",
+    "Membatasi kebebasan tanpa alasan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Norma berfungsi untuk… Jawabannya: Mengatur perilaku agar tertib. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: konstitusi dan norma dasar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: konstitusi dan norma dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: konstitusi dan norma dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-050",
+  "grade": "SD 2",
+  "level": 50,
+  "band": "SD_1_3",
+  "subject": "Pendidikan Pancasila",
+  "conceptTag": "Mengenal dan mempraktikkan: partisipasi warga dan refleksi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Musyawarah mufakat",
+    "Paksa seenaknya",
+    "Undi tanpa diskusi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Pendidikan Pancasila difokuskan pada \"Mengenal dan mempraktikkan: partisipasi warga dan refleksi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: partisipasi warga dan refleksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: partisipasi warga dan refleksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-051",
+  "grade": "SD 2",
+  "level": 51,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keluarga adalah lingkungan…",
+   "a": "Pertama tempat anak tumbuh dan belajar",
+   "o": [
+    "Pertama tempat anak tumbuh dan belajar",
+    "Pasar",
+    "Sekolah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Keluarga adalah lingkungan… Jawabannya: Pertama tempat anak tumbuh dan belajar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: keluarga dan lingkungan sekitar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-052",
+  "grade": "SD 2",
+  "level": 52,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: peta sederhana dan ruang",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Arah mata angin: matahari terbit di…",
+   "a": "Timur",
+   "o": [
+    "Timur",
+    "Barat",
+    "Utara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Arah mata angin: matahari terbit di… Jawabannya: Timur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: peta sederhana dan ruang\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: peta sederhana dan ruang\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: peta sederhana dan ruang\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-053",
+  "grade": "SD 2",
+  "level": 53,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kebutuhan manusia yang tidak terbatas menuntut…",
+   "a": "Pengelolaan yang bijak karena sumber terbatas",
+   "o": [
+    "Pengelolaan yang bijak karena sumber terbatas",
+    "Pemborosan",
+    "Mengambil semua yang ada"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Kebutuhan manusia yang tidak terbatas menuntut… Jawabannya: Pengelolaan yang bijak karena sumber terbatas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kebutuhan dan kegiatan ekonomi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-054",
+  "grade": "SD 2",
+  "level": 54,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: keragaman budaya Indonesia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keragaman budaya Indonesia terlihat pada…",
+   "a": "Bahasa, adat dan rumah adat tiap daerah",
+   "o": [
+    "Satu pakaian saja",
+    "Satu bahasa saja",
+    "Bahasa, adat dan rumah adat tiap daerah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Keragaman budaya Indonesia terlihat pada… Jawabannya: Bahasa, adat dan rumah adat tiap daerah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: keragaman budaya Indonesia\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: keragaman budaya Indonesia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: keragaman budaya Indonesia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-055",
+  "grade": "SD 2",
+  "level": 55,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: sejarah lokal dan tokoh",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kronologi membantu kita memahami…",
+   "a": "Urutan peristiwa secara runtut",
+   "o": [
+    "Urutan peristiwa secara runtut",
+    "Nama kota",
+    "Warna bendera"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"U\"."
+  ],
+  "explainOnFail": "Kronologi membantu kita memahami… Jawabannya: Urutan peristiwa secara runtut. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: sejarah lokal dan tokoh\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: sejarah lokal dan tokoh\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: sejarah lokal dan tokoh\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-056",
+  "grade": "SD 2",
+  "level": 56,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: interaksi sosial",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mobilitas sosial adalah…",
+   "a": "Perpindahan kedudukan sosial",
+   "o": [
+    "Perpindahan rumah saja",
+    "Perjalanan wisata",
+    "Perpindahan kedudukan sosial"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Mobilitas sosial adalah… Jawabannya: Perpindahan kedudukan sosial. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: interaksi sosial\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: interaksi sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: interaksi sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-057",
+  "grade": "SD 2",
+  "level": 57,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pemanfaatan sumber daya harus…",
+   "a": "Bijak agar berkelanjutan",
+   "o": [
+    "Dihabiskan sekaligus",
+    "Bijak agar berkelanjutan",
+    "Boros"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Pemanfaatan sumber daya harus… Jawabannya: Bijak agar berkelanjutan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: sumber daya dan pemanfaatannya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-058",
+  "grade": "SD 2",
+  "level": 58,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: perubahan sosial dan teknologi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Globalisasi membawa…",
+   "a": "Kemudahan berkomunikasi antarnegara",
+   "o": [
+    "Kemudahan berkomunikasi antarnegara",
+    "Segala hal buruk saja",
+    "Kehidupan tanpa teknologi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Globalisasi membawa… Jawabannya: Kemudahan berkomunikasi antarnegara. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: perubahan sosial dan teknologi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: perubahan sosial dan teknologi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: perubahan sosial dan teknologi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-059",
+  "grade": "SD 2",
+  "level": 59,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: wilayah Indonesia dan dunia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Indonesia terdiri dari…",
+   "a": "Ribuan pulau dari Sabang sampai Merauke",
+   "o": [
+    "Dua kota saja",
+    "Satu pulau besar",
+    "Ribuan pulau dari Sabang sampai Merauke"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"R\"."
+  ],
+  "explainOnFail": "Indonesia terdiri dari… Jawabannya: Ribuan pulau dari Sabang sampai Merauke. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: wilayah Indonesia dan dunia\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: wilayah Indonesia dan dunia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: wilayah Indonesia dan dunia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-060",
+  "grade": "SD 2",
+  "level": 60,
+  "band": "SD_1_3",
+  "subject": "IPS & budaya",
+  "conceptTag": "Mengenal dan mempraktikkan: masalah sosial dan solusi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Masalah sosial diselesaikan dengan…",
+   "a": "Kerja sama dan kebijakan yang tepat",
+   "o": [
+    "Menyalahkan satu pihak",
+    "Kerja sama dan kebijakan yang tepat",
+    "Mengabaikan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Masalah sosial diselesaikan dengan… Jawabannya: Kerja sama dan kebijakan yang tepat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi IPS & budaya difokuskan pada \"Mengenal dan mempraktikkan: masalah sosial dan solusi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: masalah sosial dan solusi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: masalah sosial dan solusi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Primary Stage 2",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SD2-061",
+  "grade": "SD 2",
+  "level": 61,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: mengenal perangkat dan fungsi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perangkat keras adalah bagian komputer yang…",
+   "a": "Dapat disentuh/dilihat bentuknya",
+   "o": [
+    "Tidak terlihat",
+    "Dapat disentuh/dilihat bentuknya",
+    "Hanya suara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Perangkat keras adalah bagian komputer yang… Jawabannya: Dapat disentuh/dilihat bentuknya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: mengenal perangkat dan fungsi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengenal perangkat dan fungsi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengenal perangkat dan fungsi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-062",
+  "grade": "SD 2",
+  "level": 62,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: menggunakan perangkat dengan aman",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perangkat keras adalah bagian komputer yang…",
+   "a": "Dapat disentuh/dilihat bentuknya",
+   "o": [
+    "Tidak terlihat",
+    "Dapat disentuh/dilihat bentuknya",
+    "Hanya suara"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Perangkat keras adalah bagian komputer yang… Jawabannya: Dapat disentuh/dilihat bentuknya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: menggunakan perangkat dengan aman\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menggunakan perangkat dengan aman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menggunakan perangkat dengan aman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-063",
+  "grade": "SD 2",
+  "level": 63,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: pola dan instruksi berurutan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Algoritma adalah…",
+   "a": "Langkah-langkah sistematis menyelesaikan masalah",
+   "o": [
+    "Urutan acak",
+    "Langkah-langkah sistematis menyelesaikan masalah",
+    "Hasil akhir saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Algoritma adalah… Jawabannya: Langkah-langkah sistematis menyelesaikan masalah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: pola dan instruksi berurutan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pola dan instruksi berurutan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pola dan instruksi berurutan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-064",
+  "grade": "SD 2",
+  "level": 64,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: data dan representasi sederhana",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bilangan biner 1010 dalam desimal adalah…",
+   "a": "10",
+   "o": [
+    "10",
+    "11",
+    "9"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Bilangan biner 1010 dalam desimal adalah… Jawabannya: 10. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: data dan representasi sederhana\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: data dan representasi sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: data dan representasi sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-065",
+  "grade": "SD 2",
+  "level": 65,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: berpikir komputasional",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berpikir komputasional dimulai dengan…",
+   "a": "Memecah masalah menjadi bagian kecil",
+   "o": [
+    "Memecah masalah menjadi bagian kecil",
+    "Menebak jawaban",
+    "Menghafal kode rumit"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Berpikir komputasional dimulai dengan… Jawabannya: Memecah masalah menjadi bagian kecil. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: berpikir komputasional\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: berpikir komputasional\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: berpikir komputasional\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-066",
+  "grade": "SD 2",
+  "level": 66,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: algoritma dan flowchart",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Algoritma adalah…",
+   "a": "Langkah-langkah sistematis menyelesaikan masalah",
+   "o": [
+    "Hasil akhir saja",
+    "Langkah-langkah sistematis menyelesaikan masalah",
+    "Urutan acak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Algoritma adalah… Jawabannya: Langkah-langkah sistematis menyelesaikan masalah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: algoritma dan flowchart\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: algoritma dan flowchart\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: algoritma dan flowchart\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-067",
+  "grade": "SD 2",
+  "level": 67,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: internet dan pencarian informasi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Internet adalah…",
+   "a": "Jaringan komputer global yang terhubung",
+   "o": [
+    "Satu komputer besar",
+    "Jaringan komputer global yang terhubung",
+    "Radio saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Internet adalah… Jawabannya: Jaringan komputer global yang terhubung. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: internet dan pencarian informasi\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: internet dan pencarian informasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: internet dan pencarian informasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-068",
+  "grade": "SD 2",
+  "level": 68,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Membagikan kata sandi",
+    "Tidak membagikan data pribadi sembarangan",
+    "Mengunggah semua foto"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: privasi, jejak digital dan keamanan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-069",
+  "grade": "SD 2",
+  "level": 69,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: pemrograman blok/teks dasar",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Mengunggah semua foto",
+    "Membagikan kata sandi",
+    "Tidak membagikan data pribadi sembarangan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: pemrograman blok/teks dasar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pemrograman blok/teks dasar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pemrograman blok/teks dasar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-070",
+  "grade": "SD 2",
+  "level": 70,
+  "band": "SD_1_3",
+  "subject": "Informatika & literasi digital",
+  "conceptTag": "Mengenal dan mempraktikkan: membuat produk digital sederhana",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Produk digital contohnya…",
+   "a": "Aplikasi dan dokumen digital",
+   "o": [
+    "Meja kayu",
+    "Aplikasi dan dokumen digital",
+    "Buku cetak saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Produk digital contohnya… Jawabannya: Aplikasi dan dokumen digital. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Informatika & literasi digital difokuskan pada \"Mengenal dan mempraktikkan: membuat produk digital sederhana\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: membuat produk digital sederhana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: membuat produk digital sederhana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-071",
+  "grade": "SD 2",
+  "level": 71,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: garis, bentuk dan warna",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Garis lengkung memberi kesan…",
+   "a": "Lembut dan mengalir",
+   "o": [
+    "Lembut dan mengalir",
+    "Kaku dan tegas",
+    "Marah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Garis lengkung memberi kesan… Jawabannya: Lembut dan mengalir. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: garis, bentuk dan warna\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: garis, bentuk dan warna\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: garis, bentuk dan warna\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-072",
+  "grade": "SD 2",
+  "level": 72,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: pola, tekstur dan komposisi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Prinsip desain keseimbangan membuat karya…",
+   "a": "Terlihat seimbang dan nyaman",
+   "o": [
+    "Tidak beraturan",
+    "Terlihat seimbang dan nyaman",
+    "Selalu simetris"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Prinsip desain keseimbangan membuat karya… Jawabannya: Terlihat seimbang dan nyaman. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: pola, tekstur dan komposisi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pola, tekstur dan komposisi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pola, tekstur dan komposisi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-073",
+  "grade": "SD 2",
+  "level": 73,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: menggambar dari pengamatan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menggambar dari pengamatan dimulai dengan…",
+   "a": "Mengamati bentuk objek dengan saksama",
+   "o": [
+    "Menebak bentuk",
+    "Mengamati bentuk objek dengan saksama",
+    "Mewarnai dulu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menggambar dari pengamatan dimulai dengan… Jawabannya: Mengamati bentuk objek dengan saksama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: menggambar dari pengamatan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menggambar dari pengamatan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menggambar dari pengamatan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-074",
+  "grade": "SD 2",
+  "level": 74,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: karya tiga dimensi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menggambar dari pengamatan dimulai dengan…",
+   "a": "Mengamati bentuk objek dengan saksama",
+   "o": [
+    "Mewarnai dulu",
+    "Menebak bentuk",
+    "Mengamati bentuk objek dengan saksama"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menggambar dari pengamatan dimulai dengan… Jawabannya: Mengamati bentuk objek dengan saksama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: karya tiga dimensi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: karya tiga dimensi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: karya tiga dimensi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-075",
+  "grade": "SD 2",
+  "level": 75,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: musik, ritme dan melodi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Ritme adalah…",
+   "a": "Pola keteraturan bunyi/ketukan",
+   "o": [
+    "Alat musik saja",
+    "Warna lagu",
+    "Pola keteraturan bunyi/ketukan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Ritme adalah… Jawabannya: Pola keteraturan bunyi/ketukan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: musik, ritme dan melodi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: musik, ritme dan melodi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: musik, ritme dan melodi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-076",
+  "grade": "SD 2",
+  "level": 76,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: gerak dan ekspresi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gerak tari mengekspresikan…",
+   "a": "Perasaan dan cerita",
+   "o": [
+    "Tulisan saja",
+    "Perasaan dan cerita",
+    "Hitungan matematika"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Gerak tari mengekspresikan… Jawabannya: Perasaan dan cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: gerak dan ekspresi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gerak dan ekspresi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gerak dan ekspresi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-077",
+  "grade": "SD 2",
+  "level": 77,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: kerajinan bahan lokal",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kerajinan dari bahan lokal contohnya anyaman bambu…",
+   "a": "Benar dan ramah lingkungan",
+   "o": [
+    "Membuang limbah",
+    "Menggunakan plastik sekali pakai",
+    "Benar dan ramah lingkungan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kerajinan dari bahan lokal contohnya anyaman bambu… Jawabannya: Benar dan ramah lingkungan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: kerajinan bahan lokal\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kerajinan bahan lokal\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kerajinan bahan lokal\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-078",
+  "grade": "SD 2",
+  "level": 78,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: apresiasi karya seni",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Apresiasi karya berarti…",
+   "a": "Menghargai dan memahami karya",
+   "o": [
+    "Meniru persis",
+    "Mencela tanpa alasan",
+    "Menghargai dan memahami karya"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Apresiasi karya berarti… Jawabannya: Menghargai dan memahami karya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: apresiasi karya seni\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: apresiasi karya seni\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: apresiasi karya seni\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-079",
+  "grade": "SD 2",
+  "level": 79,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: merancang dan membuat produk",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berkarya seni melatih…",
+   "a": "Kreativitas dan kepekaan rasa",
+   "o": [
+    "Kecepatan lari",
+    "Kreativitas dan kepekaan rasa",
+    "Hafalan rumus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Berkarya seni melatih… Jawabannya: Kreativitas dan kepekaan rasa. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: merancang dan membuat produk\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: merancang dan membuat produk\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: merancang dan membuat produk\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-080",
+  "grade": "SD 2",
+  "level": 80,
+  "band": "SD_1_3",
+  "subject": "Seni & prakarya",
+  "conceptTag": "Mengenal dan mempraktikkan: pameran dan refleksi karya",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Portofolio karya berisi…",
+   "a": "Kumpulan karya dan proses pembuatannya",
+   "o": [
+    "Kumpulan karya dan proses pembuatannya",
+    "Satu foto saja",
+    "Nilai ulangan saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Portofolio karya berisi… Jawabannya: Kumpulan karya dan proses pembuatannya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Seni & prakarya difokuskan pada \"Mengenal dan mempraktikkan: pameran dan refleksi karya\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pameran dan refleksi karya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pameran dan refleksi karya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-081",
+  "grade": "SD 2",
+  "level": 81,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gerak lokomotor adalah gerak yang…",
+   "a": "Berpindah tempat",
+   "o": [
+    "Di tempat saja",
+    "Berputar saja",
+    "Berpindah tempat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Gerak lokomotor adalah gerak yang… Jawabannya: Berpindah tempat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gerak lokomotor dan nonlokomotor\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-082",
+  "grade": "SD 2",
+  "level": 82,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: permainan dan kerja sama",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dalam permainan beregu, kerja sama membuat…",
+   "a": "Tim bermain lebih baik",
+   "o": [
+    "Satu orang mendominasi",
+    "Aturan diabaikan",
+    "Tim bermain lebih baik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Dalam permainan beregu, kerja sama membuat… Jawabannya: Tim bermain lebih baik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: permainan dan kerja sama\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: permainan dan kerja sama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: permainan dan kerja sama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-083",
+  "grade": "SD 2",
+  "level": 83,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: kebugaran jasmani",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Latihan kebugaran membuat tubuh…",
+   "a": "Lebih kuat dan bugar",
+   "o": [
+    "Cepat sakit",
+    "Lebih lemas",
+    "Lebih kuat dan bugar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Latihan kebugaran membuat tubuh… Jawabannya: Lebih kuat dan bugar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: kebugaran jasmani\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kebugaran jasmani\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kebugaran jasmani\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-084",
+  "grade": "SD 2",
+  "level": 84,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: koordinasi dan keseimbangan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keseimbangan dilatih dengan…",
+   "a": "Berdiri satu kaki",
+   "o": [
+    "Duduk diam",
+    "Berbaring",
+    "Berdiri satu kaki"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Keseimbangan dilatih dengan… Jawabannya: Berdiri satu kaki. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: koordinasi dan keseimbangan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: koordinasi dan keseimbangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: koordinasi dan keseimbangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-085",
+  "grade": "SD 2",
+  "level": 85,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: pola hidup bersih dan sehat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makanan bergizi seimbang mengandung…",
+   "a": "Karbohidrat, protein, vitamin dan mineral",
+   "o": [
+    "Lemak saja",
+    "Karbohidrat, protein, vitamin dan mineral",
+    "Gula saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Makanan bergizi seimbang mengandung… Jawabannya: Karbohidrat, protein, vitamin dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: pola hidup bersih dan sehat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: pola hidup bersih dan sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: pola hidup bersih dan sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-086",
+  "grade": "SD 2",
+  "level": 86,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: gizi dan hidrasi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makanan bergizi seimbang mengandung…",
+   "a": "Karbohidrat, protein, vitamin dan mineral",
+   "o": [
+    "Lemak saja",
+    "Karbohidrat, protein, vitamin dan mineral",
+    "Gula saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Makanan bergizi seimbang mengandung… Jawabannya: Karbohidrat, protein, vitamin dan mineral. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: gizi dan hidrasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: gizi dan hidrasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: gizi dan hidrasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-087",
+  "grade": "SD 2",
+  "level": 87,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: keselamatan diri",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keselamatan saat olahraga berarti…",
+   "a": "Pemanasan dan memakai pelindung seperlunya",
+   "o": [
+    "Pemanasan dan memakai pelindung seperlunya",
+    "Bermain tanpa aturan",
+    "Memaksakan diri saat cedera"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Keselamatan saat olahraga berarti… Jawabannya: Pemanasan dan memakai pelindung seperlunya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: keselamatan diri\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: keselamatan diri\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: keselamatan diri\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-088",
+  "grade": "SD 2",
+  "level": 88,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: olahraga dan aturan permainan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dalam permainan beregu, kerja sama membuat…",
+   "a": "Tim bermain lebih baik",
+   "o": [
+    "Aturan diabaikan",
+    "Tim bermain lebih baik",
+    "Satu orang mendominasi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Dalam permainan beregu, kerja sama membuat… Jawabannya: Tim bermain lebih baik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: olahraga dan aturan permainan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: olahraga dan aturan permainan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: olahraga dan aturan permainan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-089",
+  "grade": "SD 2",
+  "level": 89,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: kesehatan mental dan emosi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga kesehatan mental dapat dengan…",
+   "a": "Istirahat cukup dan bercerita pada orang tepercaya",
+   "o": [
+    "Memendam masalah",
+    "Marah-marah",
+    "Istirahat cukup dan bercerita pada orang tepercaya"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"I\"."
+  ],
+  "explainOnFail": "Menjaga kesehatan mental dapat dengan… Jawabannya: Istirahat cukup dan bercerita pada orang tepercaya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: kesehatan mental dan emosi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kesehatan mental dan emosi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kesehatan mental dan emosi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-090",
+  "grade": "SD 2",
+  "level": 90,
+  "band": "SD_1_3",
+  "subject": "PJOK & kesehatan",
+  "conceptTag": "Mengenal dan mempraktikkan: evaluasi kebiasaan sehat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengevaluasi kebiasaan sehat…",
+   "a": "Melihat mana yang sudah baik dan diperbaiki",
+   "o": [
+    "Mengabaikan kebiasaan",
+    "Menyalahkan orang lain",
+    "Melihat mana yang sudah baik dan diperbaiki"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Mengevaluasi kebiasaan sehat… Jawabannya: Melihat mana yang sudah baik dan diperbaiki. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi PJOK & kesehatan difokuskan pada \"Mengenal dan mempraktikkan: evaluasi kebiasaan sehat\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: evaluasi kebiasaan sehat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: evaluasi kebiasaan sehat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-091",
+  "grade": "SD 2",
+  "level": 91,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mengabaikan adik",
+    "Mendengarkan dan membantu orang tua",
+    "Melawan orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengenal nilai kebaikan dan kasih\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-092",
+  "grade": "SD 2",
+  "level": 92,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: rasa syukur dan refleksi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Ungkapan syukur yang tepat…",
+   "a": "Berterima kasih dan menjaga nikmat",
+   "o": [
+    "Boros merayakan nikmat",
+    "Mengeluh terus",
+    "Berterima kasih dan menjaga nikmat"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Ungkapan syukur yang tepat… Jawabannya: Berterima kasih dan menjaga nikmat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: rasa syukur dan refleksi\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: rasa syukur dan refleksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: rasa syukur dan refleksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-093",
+  "grade": "SD 2",
+  "level": 93,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: kejujuran dan tanggung jawab",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Berkata benar walau mengaku salah itu…",
+   "a": "Jujur",
+   "o": [
+    "Menyembunyikan kesalahan",
+    "Jujur",
+    "Berbohong"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Berkata benar walau mengaku salah itu… Jawabannya: Jujur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: kejujuran dan tanggung jawab\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kejujuran dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kejujuran dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-094",
+  "grade": "SD 2",
+  "level": 94,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: menghormati keluarga dan sesama",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Melawan orang tua",
+    "Mengabaikan adik",
+    "Mendengarkan dan membantu orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: menghormati keluarga dan sesama\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menghormati keluarga dan sesama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menghormati keluarga dan sesama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-095",
+  "grade": "SD 2",
+  "level": 95,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Berdoa sebelum belajar menunjukkan…",
+   "a": "Bersyukur dan memohon petunjuk",
+   "o": [
+    "Bersyukur dan memohon petunjuk",
+    "Malas belajar",
+    "Sombong"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Berdoa sebelum belajar menunjukkan… Jawabannya: Bersyukur dan memohon petunjuk. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: ibadah dan praktik sesuai keyakinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-096",
+  "grade": "SD 2",
+  "level": 96,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: kepedulian dan berbagi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Sikap tepat saat teman kesulitan adalah…",
+   "a": "Membantu dengan tulus",
+   "o": [
+    "Meninggalkan",
+    "Menertawakan",
+    "Membantu dengan tulus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Sikap tepat saat teman kesulitan adalah… Jawabannya: Membantu dengan tulus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: kepedulian dan berbagi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: kepedulian dan berbagi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: kepedulian dan berbagi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-097",
+  "grade": "SD 2",
+  "level": 97,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: mengelola diri dan perilaku",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Etika dalam pergaulan menuntut kita…",
+   "a": "Sopan dan menghormati orang lain",
+   "o": [
+    "Sopan dan menghormati orang lain",
+    "Memotong pembicaraan",
+    "Berbicara kasar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Etika dalam pergaulan menuntut kita… Jawabannya: Sopan dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: mengelola diri dan perilaku\".",
+   "rumus": "Hitung buahnya satu-satu.",
+   "insight": "Cari buah yang jenisnya sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: mengelola diri dan perilaku\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: mengelola diri dan perilaku\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-098",
+  "grade": "SD 2",
+  "level": 98,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: menghargai perbedaan keyakinan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Egois",
+    "Toleransi",
+    "Acuh tak acuh"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: menghargai perbedaan keyakinan\".",
+   "rumus": "Lihat gambar di tiap keranjang.",
+   "insight": "Warna dan bentuk buah harus sama.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: menghargai perbedaan keyakinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: menghargai perbedaan keyakinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-099",
+  "grade": "SD 2",
+  "level": 99,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Etika dalam pergaulan menuntut kita…",
+   "a": "Sopan dan menghormati orang lain",
+   "o": [
+    "Memotong pembicaraan",
+    "Berbicara kasar",
+    "Sopan dan menghormati orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Etika dalam pergaulan menuntut kita… Jawabannya: Sopan dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: etika dalam kehidupan sehari-hari\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SD2-100",
+  "grade": "SD 2",
+  "level": 100,
+  "band": "SD_1_3",
+  "subject": "Agama & karakter",
+  "conceptTag": "Mengenal dan mempraktikkan: proyek kebaikan di lingkungan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Pilih sikap yang paling tepat!"
+   }
+  },
+  "config": {
+   "q": "Menyayangi keluarga ditunjukkan dengan…",
+   "a": "Mendengarkan dan membantu orang tua",
+   "o": [
+    "Mengabaikan adik",
+    "Mendengarkan dan membantu orang tua",
+    "Melawan orang tua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menyayangi keluarga ditunjukkan dengan… Jawabannya: Mendengarkan dan membantu orang tua. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SD 2, materi Agama & karakter difokuskan pada \"Mengenal dan mempraktikkan: proyek kebaikan di lingkungan\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Mengenal dan mempraktikkan: proyek kebaikan di lingkungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Mengenal dan mempraktikkan: proyek kebaikan di lingkungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SD 2. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ }
+]

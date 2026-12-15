@@ -1,0 +1,13 @@
+EDUCATCHGAMES v35 — validasi final
+
+- node --check build.cjs: OK
+- node --check src/v27.js: OK
+- node --check src/v29.js: OK
+- node --check src/v35.js: OK
+- node build.cjs: OK
+- HTTP lokal: 200
+- Uji Chromium landscape 1280x720: level “18 − 10” terbuka; pemain menyeret digit 8 ke slot, menekan PERIKSA, status done=true dan jawaban benar.
+- Kartu sukses: “Bagus!” dengan sans-serif dan teks Indonesia.
+- MP4 final: H.264, 1280x720, 15,13 detik.
+- Latar kartun biru asli tetap digunakan di menu dan gameplay; orientasi gameplay landscape.
+- Pemeriksaan resource browser: tidak ada 404 atau error JavaScript.

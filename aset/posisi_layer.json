@@ -1,0 +1,3719 @@
+{
+ "kanvas": [
+  1200,
+  1200
+ ],
+ "catatan": "urutan 1 = paling bawah",
+ "layer": [
+  {
+   "urutan": 1,
+   "grup": "01 Bayangan Lantai",
+   "nama": "bayangan lebar",
+   "file": "PNG_Per_Layer/01 Bayangan Lantai/001 bayangan lebar.png",
+   "x": 164,
+   "y": 866,
+   "w": 872,
+   "h": 112
+  },
+  {
+   "urutan": 2,
+   "grup": "01 Bayangan Lantai",
+   "nama": "bayangan dekat",
+   "file": "PNG_Per_Layer/01 Bayangan Lantai/002 bayangan dekat.png",
+   "x": 302,
+   "y": 864,
+   "w": 596,
+   "h": 58
+  },
+  {
+   "urutan": 3,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "lingkar",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/003 lingkar.png",
+   "x": 163,
+   "y": 642,
+   "w": 102,
+   "h": 152
+  },
+  {
+   "urutan": 4,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "bayangan lingkar",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/004 bayangan lingkar.png",
+   "x": 178,
+   "y": 658,
+   "w": 80,
+   "h": 128
+  },
+  {
+   "urutan": 5,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "cahaya lingkar",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/005 cahaya lingkar.png",
+   "x": 178,
+   "y": 658,
+   "w": 29,
+   "h": 45
+  },
+  {
+   "urutan": 6,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "lilitan 1",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/006 lilitan 1.png",
+   "x": 224,
+   "y": 658,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 7,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "lilitan 2",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/007 lilitan 2.png",
+   "x": 238,
+   "y": 680,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 8,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "lilitan 3",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/008 lilitan 3.png",
+   "x": 243,
+   "y": 711,
+   "w": 14,
+   "h": 14
+  },
+  {
+   "urutan": 9,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "lilitan 4",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/009 lilitan 4.png",
+   "x": 238,
+   "y": 743,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 10,
+   "grup": "02 Keranjang Belakang/Pegangan kiri",
+   "nama": "lilitan 5",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kiri/010 lilitan 5.png",
+   "x": 224,
+   "y": 765,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 11,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "lingkar",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/011 lingkar.png",
+   "x": 935,
+   "y": 642,
+   "w": 102,
+   "h": 152
+  },
+  {
+   "urutan": 12,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "bayangan lingkar",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/012 bayangan lingkar.png",
+   "x": 942,
+   "y": 658,
+   "w": 80,
+   "h": 128
+  },
+  {
+   "urutan": 13,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "cahaya lingkar",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/013 cahaya lingkar.png",
+   "x": 950,
+   "y": 658,
+   "w": 29,
+   "h": 45
+  },
+  {
+   "urutan": 14,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "lilitan 1",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/014 lilitan 1.png",
+   "x": 963,
+   "y": 658,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 15,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "lilitan 2",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/015 lilitan 2.png",
+   "x": 949,
+   "y": 680,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 16,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "lilitan 3",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/016 lilitan 3.png",
+   "x": 943,
+   "y": 711,
+   "w": 14,
+   "h": 14
+  },
+  {
+   "urutan": 17,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "lilitan 4",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/017 lilitan 4.png",
+   "x": 949,
+   "y": 743,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 18,
+   "grup": "02 Keranjang Belakang/Pegangan kanan",
+   "nama": "lilitan 5",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Pegangan kanan/018 lilitan 5.png",
+   "x": 963,
+   "y": 765,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "urutan": 19,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "cincin",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/019 cincin.png",
+   "x": 199,
+   "y": 552,
+   "w": 800,
+   "h": 176
+  },
+  {
+   "urutan": 20,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "bayangan cincin",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/020 bayangan cincin.png",
+   "x": 205,
+   "y": 565,
+   "w": 790,
+   "h": 157
+  },
+  {
+   "urutan": 21,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 01",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/021 lilitan 01.png",
+   "x": 226,
+   "y": 612,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "urutan": 22,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 02",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/022 lilitan 02.png",
+   "x": 245,
+   "y": 602,
+   "w": 17,
+   "h": 13
+  },
+  {
+   "urutan": 23,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 03",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/023 lilitan 03.png",
+   "x": 272,
+   "y": 593,
+   "w": 17,
+   "h": 13
+  },
+  {
+   "urutan": 24,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 04",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/024 lilitan 04.png",
+   "x": 307,
+   "y": 584,
+   "w": 17,
+   "h": 13
+  },
+  {
+   "urutan": 25,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 05",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/025 lilitan 05.png",
+   "x": 348,
+   "y": 576,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 26,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 06",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/026 lilitan 06.png",
+   "x": 396,
+   "y": 570,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 27,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 07",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/027 lilitan 07.png",
+   "x": 448,
+   "y": 565,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 28,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 08",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/028 lilitan 08.png",
+   "x": 504,
+   "y": 562,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 29,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 09",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/029 lilitan 09.png",
+   "x": 562,
+   "y": 560,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "urutan": 30,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 10",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/030 lilitan 10.png",
+   "x": 621,
+   "y": 560,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "urutan": 31,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 11",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/031 lilitan 11.png",
+   "x": 678,
+   "y": 562,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 32,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 12",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/032 lilitan 12.png",
+   "x": 734,
+   "y": 565,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 33,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 13",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/033 lilitan 13.png",
+   "x": 786,
+   "y": 570,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 34,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 14",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/034 lilitan 14.png",
+   "x": 834,
+   "y": 576,
+   "w": 18,
+   "h": 14
+  },
+  {
+   "urutan": 35,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 15",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/035 lilitan 15.png",
+   "x": 876,
+   "y": 584,
+   "w": 17,
+   "h": 13
+  },
+  {
+   "urutan": 36,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 16",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/036 lilitan 16.png",
+   "x": 911,
+   "y": 593,
+   "w": 17,
+   "h": 13
+  },
+  {
+   "urutan": 37,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 17",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/037 lilitan 17.png",
+   "x": 938,
+   "y": 602,
+   "w": 17,
+   "h": 13
+  },
+  {
+   "urutan": 38,
+   "grup": "02 Keranjang Belakang/Bibir Belakang",
+   "nama": "lilitan 18",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bibir Belakang/038 lilitan 18.png",
+   "x": 957,
+   "y": 612,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "urutan": 39,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "dasar gelap",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/039 dasar gelap.png",
+   "x": 243,
+   "y": 579,
+   "w": 714,
+   "h": 106
+  },
+  {
+   "urutan": 40,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "dinding belakang",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/040 dinding belakang.png",
+   "x": 243,
+   "y": 579,
+   "w": 714,
+   "h": 78
+  },
+  {
+   "urutan": 41,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 01",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/041 tiang anyam 01.png",
+   "x": 268,
+   "y": 626,
+   "w": 6,
+   "h": 28
+  },
+  {
+   "urutan": 42,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 02",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/042 tiang anyam 02.png",
+   "x": 287,
+   "y": 617,
+   "w": 5,
+   "h": 36
+  },
+  {
+   "urutan": 43,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 03",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/043 tiang anyam 03.png",
+   "x": 317,
+   "y": 608,
+   "w": 6,
+   "h": 40
+  },
+  {
+   "urutan": 44,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 04",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/044 tiang anyam 04.png",
+   "x": 359,
+   "y": 601,
+   "w": 6,
+   "h": 42
+  },
+  {
+   "urutan": 45,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 05",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/045 tiang anyam 05.png",
+   "x": 410,
+   "y": 595,
+   "w": 5,
+   "h": 44
+  },
+  {
+   "urutan": 46,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 06",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/046 tiang anyam 06.png",
+   "x": 468,
+   "y": 590,
+   "w": 5,
+   "h": 47
+  },
+  {
+   "urutan": 47,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 07",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/047 tiang anyam 07.png",
+   "x": 531,
+   "y": 588,
+   "w": 5,
+   "h": 47
+  },
+  {
+   "urutan": 48,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 08",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/048 tiang anyam 08.png",
+   "x": 596,
+   "y": 587,
+   "w": 6,
+   "h": 47
+  },
+  {
+   "urutan": 49,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 09",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/049 tiang anyam 09.png",
+   "x": 662,
+   "y": 588,
+   "w": 5,
+   "h": 47
+  },
+  {
+   "urutan": 50,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 10",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/050 tiang anyam 10.png",
+   "x": 725,
+   "y": 590,
+   "w": 5,
+   "h": 47
+  },
+  {
+   "urutan": 51,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 11",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/051 tiang anyam 11.png",
+   "x": 783,
+   "y": 595,
+   "w": 5,
+   "h": 44
+  },
+  {
+   "urutan": 52,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 12",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/052 tiang anyam 12.png",
+   "x": 833,
+   "y": 601,
+   "w": 6,
+   "h": 42
+  },
+  {
+   "urutan": 53,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 13",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/053 tiang anyam 13.png",
+   "x": 875,
+   "y": 608,
+   "w": 6,
+   "h": 40
+  },
+  {
+   "urutan": 54,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 14",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/054 tiang anyam 14.png",
+   "x": 906,
+   "y": 617,
+   "w": 5,
+   "h": 36
+  },
+  {
+   "urutan": 55,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "tiang anyam 15",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/055 tiang anyam 15.png",
+   "x": 924,
+   "y": 626,
+   "w": 6,
+   "h": 28
+  },
+  {
+   "urutan": 56,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "bayangan atas dinding",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/056 bayangan atas dinding.png",
+   "x": 383,
+   "y": 579,
+   "w": 434,
+   "h": 13
+  },
+  {
+   "urutan": 57,
+   "grup": "02 Keranjang Belakang/Bagian Dalam",
+   "nama": "bayangan buah di dalam",
+   "file": "PNG_Per_Layer/02 Keranjang Belakang/Bagian Dalam/057 bayangan buah di dalam.png",
+   "x": 514,
+   "y": 650,
+   "w": 419,
+   "h": 35
+  },
+  {
+   "urutan": 58,
+   "grup": "03 Anggur",
+   "nama": "tangkai utama",
+   "file": "PNG_Per_Layer/03 Anggur/058 tangkai utama.png",
+   "x": 898,
+   "y": 464,
+   "w": 31,
+   "h": 58
+  },
+  {
+   "urutan": 59,
+   "grup": "03 Anggur",
+   "nama": "cabang kiri",
+   "file": "PNG_Per_Layer/03 Anggur/059 cabang kiri.png",
+   "x": 835,
+   "y": 509,
+   "w": 78,
+   "h": 74
+  },
+  {
+   "urutan": 60,
+   "grup": "03 Anggur",
+   "nama": "cabang kanan",
+   "file": "PNG_Per_Layer/03 Anggur/060 cabang kanan.png",
+   "x": 899,
+   "y": 509,
+   "w": 72,
+   "h": 74
+  },
+  {
+   "urutan": 61,
+   "grup": "03 Anggur",
+   "nama": "cabang tengah",
+   "file": "PNG_Per_Layer/03 Anggur/061 cabang tengah.png",
+   "x": 895,
+   "y": 509,
+   "w": 18,
+   "h": 78
+  },
+  {
+   "urutan": 62,
+   "grup": "03 Anggur/Butir 01",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 01/062 badan.png",
+   "x": 811,
+   "y": 551,
+   "w": 55,
+   "h": 57
+  },
+  {
+   "urutan": 63,
+   "grup": "03 Anggur/Butir 01",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 01/063 bayangan sisi.png",
+   "x": 818,
+   "y": 557,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "urutan": 64,
+   "grup": "03 Anggur/Butir 01",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 01/064 cahaya pantul.png",
+   "x": 839,
+   "y": 583,
+   "w": 16,
+   "h": 14
+  },
+  {
+   "urutan": 65,
+   "grup": "03 Anggur/Butir 01",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 01/065 kilau.png",
+   "x": 822,
+   "y": 563,
+   "w": 12,
+   "h": 15
+  },
+  {
+   "urutan": 66,
+   "grup": "03 Anggur/Butir 01",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 01/066 pusat bawah.png",
+   "x": 835,
+   "y": 599,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "urutan": 67,
+   "grup": "03 Anggur/Butir 02",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 02/067 badan.png",
+   "x": 851,
+   "y": 553,
+   "w": 58,
+   "h": 57
+  },
+  {
+   "urutan": 68,
+   "grup": "03 Anggur/Butir 02",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 02/068 bayangan sisi.png",
+   "x": 859,
+   "y": 558,
+   "w": 45,
+   "h": 48
+  },
+  {
+   "urutan": 69,
+   "grup": "03 Anggur/Butir 02",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 02/069 cahaya pantul.png",
+   "x": 880,
+   "y": 584,
+   "w": 17,
+   "h": 15
+  },
+  {
+   "urutan": 70,
+   "grup": "03 Anggur/Butir 02",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 02/070 kilau.png",
+   "x": 864,
+   "y": 564,
+   "w": 11,
+   "h": 16
+  },
+  {
+   "urutan": 71,
+   "grup": "03 Anggur/Butir 02",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 02/071 pusat bawah.png",
+   "x": 877,
+   "y": 601,
+   "w": 9,
+   "h": 4
+  },
+  {
+   "urutan": 72,
+   "grup": "03 Anggur/Butir 03",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 03/072 badan.png",
+   "x": 895,
+   "y": 553,
+   "w": 55,
+   "h": 55
+  },
+  {
+   "urutan": 73,
+   "grup": "03 Anggur/Butir 03",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 03/073 bayangan sisi.png",
+   "x": 902,
+   "y": 557,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "urutan": 74,
+   "grup": "03 Anggur/Butir 03",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 03/074 cahaya pantul.png",
+   "x": 923,
+   "y": 583,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "urutan": 75,
+   "grup": "03 Anggur/Butir 03",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 03/075 kilau.png",
+   "x": 906,
+   "y": 563,
+   "w": 12,
+   "h": 16
+  },
+  {
+   "urutan": 76,
+   "grup": "03 Anggur/Butir 03",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 03/076 pusat bawah.png",
+   "x": 919,
+   "y": 599,
+   "w": 9,
+   "h": 5
+  },
+  {
+   "urutan": 77,
+   "grup": "03 Anggur/Butir 04",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 04/077 badan.png",
+   "x": 941,
+   "y": 552,
+   "w": 54,
+   "h": 54
+  },
+  {
+   "urutan": 78,
+   "grup": "03 Anggur/Butir 04",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 04/078 bayangan sisi.png",
+   "x": 947,
+   "y": 557,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "urutan": 79,
+   "grup": "03 Anggur/Butir 04",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 04/079 cahaya pantul.png",
+   "x": 967,
+   "y": 582,
+   "w": 17,
+   "h": 15
+  },
+  {
+   "urutan": 80,
+   "grup": "03 Anggur/Butir 04",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 04/080 kilau.png",
+   "x": 951,
+   "y": 563,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "urutan": 81,
+   "grup": "03 Anggur/Butir 04",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 04/081 pusat bawah.png",
+   "x": 964,
+   "y": 599,
+   "w": 9,
+   "h": 5
+  },
+  {
+   "urutan": 82,
+   "grup": "03 Anggur/Butir 05",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 05/082 badan.png",
+   "x": 834,
+   "y": 591,
+   "w": 56,
+   "h": 56
+  },
+  {
+   "urutan": 83,
+   "grup": "03 Anggur/Butir 05",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 05/083 bayangan sisi.png",
+   "x": 842,
+   "y": 594,
+   "w": 44,
+   "h": 49
+  },
+  {
+   "urutan": 84,
+   "grup": "03 Anggur/Butir 05",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 05/084 cahaya pantul.png",
+   "x": 863,
+   "y": 620,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "urutan": 85,
+   "grup": "03 Anggur/Butir 05",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 05/085 kilau.png",
+   "x": 846,
+   "y": 601,
+   "w": 12,
+   "h": 15
+  },
+  {
+   "urutan": 86,
+   "grup": "03 Anggur/Butir 05",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 05/086 pusat bawah.png",
+   "x": 859,
+   "y": 637,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "urutan": 87,
+   "grup": "03 Anggur/Butir 06",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 06/087 badan.png",
+   "x": 875,
+   "y": 590,
+   "w": 55,
+   "h": 56
+  },
+  {
+   "urutan": 88,
+   "grup": "03 Anggur/Butir 06",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 06/088 bayangan sisi.png",
+   "x": 882,
+   "y": 594,
+   "w": 45,
+   "h": 49
+  },
+  {
+   "urutan": 89,
+   "grup": "03 Anggur/Butir 06",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 06/089 cahaya pantul.png",
+   "x": 903,
+   "y": 620,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "urutan": 90,
+   "grup": "03 Anggur/Butir 06",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 06/090 kilau.png",
+   "x": 887,
+   "y": 601,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "urutan": 91,
+   "grup": "03 Anggur/Butir 06",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 06/091 pusat bawah.png",
+   "x": 900,
+   "y": 637,
+   "w": 9,
+   "h": 4
+  },
+  {
+   "urutan": 92,
+   "grup": "03 Anggur/Butir 07",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 07/092 badan.png",
+   "x": 916,
+   "y": 586,
+   "w": 58,
+   "h": 58
+  },
+  {
+   "urutan": 93,
+   "grup": "03 Anggur/Butir 07",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 07/093 bayangan sisi.png",
+   "x": 925,
+   "y": 593,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "urutan": 94,
+   "grup": "03 Anggur/Butir 07",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 07/094 cahaya pantul.png",
+   "x": 945,
+   "y": 619,
+   "w": 17,
+   "h": 15
+  },
+  {
+   "urutan": 95,
+   "grup": "03 Anggur/Butir 07",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 07/095 kilau.png",
+   "x": 929,
+   "y": 600,
+   "w": 11,
+   "h": 15
+  },
+  {
+   "urutan": 96,
+   "grup": "03 Anggur/Butir 07",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 07/096 pusat bawah.png",
+   "x": 942,
+   "y": 636,
+   "w": 9,
+   "h": 4
+  },
+  {
+   "urutan": 97,
+   "grup": "03 Anggur/Butir 08",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 08/097 badan.png",
+   "x": 856,
+   "y": 626,
+   "w": 55,
+   "h": 56
+  },
+  {
+   "urutan": 98,
+   "grup": "03 Anggur/Butir 08",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 08/098 bayangan sisi.png",
+   "x": 862,
+   "y": 631,
+   "w": 45,
+   "h": 48
+  },
+  {
+   "urutan": 99,
+   "grup": "03 Anggur/Butir 08",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 08/099 cahaya pantul.png",
+   "x": 884,
+   "y": 656,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "urutan": 100,
+   "grup": "03 Anggur/Butir 08",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 08/100 kilau.png",
+   "x": 867,
+   "y": 637,
+   "w": 12,
+   "h": 15
+  },
+  {
+   "urutan": 101,
+   "grup": "03 Anggur/Butir 08",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 08/101 pusat bawah.png",
+   "x": 880,
+   "y": 673,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "urutan": 102,
+   "grup": "03 Anggur/Butir 09",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 09/102 badan.png",
+   "x": 897,
+   "y": 627,
+   "w": 56,
+   "h": 57
+  },
+  {
+   "urutan": 103,
+   "grup": "03 Anggur/Butir 09",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 09/103 bayangan sisi.png",
+   "x": 905,
+   "y": 632,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "urutan": 104,
+   "grup": "03 Anggur/Butir 09",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 09/104 cahaya pantul.png",
+   "x": 926,
+   "y": 658,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "urutan": 105,
+   "grup": "03 Anggur/Butir 09",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 09/105 kilau.png",
+   "x": 909,
+   "y": 639,
+   "w": 12,
+   "h": 15
+  },
+  {
+   "urutan": 106,
+   "grup": "03 Anggur/Butir 09",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 09/106 pusat bawah.png",
+   "x": 922,
+   "y": 675,
+   "w": 9,
+   "h": 4
+  },
+  {
+   "urutan": 107,
+   "grup": "03 Anggur/Butir 10",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 10/107 badan.png",
+   "x": 871,
+   "y": 661,
+   "w": 58,
+   "h": 59
+  },
+  {
+   "urutan": 108,
+   "grup": "03 Anggur/Butir 10",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 10/108 bayangan sisi.png",
+   "x": 881,
+   "y": 667,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "urutan": 109,
+   "grup": "03 Anggur/Butir 10",
+   "nama": "cahaya pantul",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 10/109 cahaya pantul.png",
+   "x": 901,
+   "y": 693,
+   "w": 16,
+   "h": 14
+  },
+  {
+   "urutan": 110,
+   "grup": "03 Anggur/Butir 10",
+   "nama": "kilau",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 10/110 kilau.png",
+   "x": 884,
+   "y": 673,
+   "w": 12,
+   "h": 15
+  },
+  {
+   "urutan": 111,
+   "grup": "03 Anggur/Butir 10",
+   "nama": "pusat bawah",
+   "file": "PNG_Per_Layer/03 Anggur/Butir 10/111 pusat bawah.png",
+   "x": 897,
+   "y": 709,
+   "w": 10,
+   "h": 5
+  },
+  {
+   "urutan": 112,
+   "grup": "03 Anggur/Daun",
+   "nama": "daun - daun",
+   "file": "PNG_Per_Layer/03 Anggur/Daun/112 daun - daun.png",
+   "x": 914,
+   "y": 416,
+   "w": 47,
+   "h": 65
+  },
+  {
+   "urutan": 113,
+   "grup": "03 Anggur/Daun",
+   "nama": "daun - sisi gelap",
+   "file": "PNG_Per_Layer/03 Anggur/Daun/113 daun - sisi gelap.png",
+   "x": 918,
+   "y": 419,
+   "w": 38,
+   "h": 59
+  },
+  {
+   "urutan": 114,
+   "grup": "03 Anggur/Daun",
+   "nama": "daun - urat daun",
+   "file": "PNG_Per_Layer/03 Anggur/Daun/114 daun - urat daun.png",
+   "x": 920,
+   "y": 427,
+   "w": 31,
+   "h": 47
+  },
+  {
+   "urutan": 115,
+   "grup": "03 Anggur/Daun",
+   "nama": "daun - kilau daun",
+   "file": "PNG_Per_Layer/03 Anggur/Daun/115 daun - kilau daun.png",
+   "x": 931,
+   "y": 450,
+   "w": 16,
+   "h": 21
+  },
+  {
+   "urutan": 116,
+   "grup": "04 Pir",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/04 Pir/116 badan.png",
+   "x": 495,
+   "y": 446,
+   "w": 208,
+   "h": 267
+  },
+  {
+   "urutan": 117,
+   "grup": "04 Pir",
+   "nama": "warna dasar hijau",
+   "file": "PNG_Per_Layer/04 Pir/117 warna dasar hijau.png",
+   "x": 528,
+   "y": 465,
+   "w": 92,
+   "h": 120
+  },
+  {
+   "urutan": 118,
+   "grup": "04 Pir",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/04 Pir/118 bayangan sisi.png",
+   "x": 510,
+   "y": 451,
+   "w": 187,
+   "h": 257
+  },
+  {
+   "urutan": 119,
+   "grup": "04 Pir",
+   "nama": "bayangan leher",
+   "file": "PNG_Per_Layer/04 Pir/119 bayangan leher.png",
+   "x": 567,
+   "y": 461,
+   "w": 62,
+   "h": 20
+  },
+  {
+   "urutan": 120,
+   "grup": "04 Pir",
+   "nama": "cahaya utama",
+   "file": "PNG_Per_Layer/04 Pir/120 cahaya utama.png",
+   "x": 530,
+   "y": 550,
+   "w": 44,
+   "h": 86
+  },
+  {
+   "urutan": 121,
+   "grup": "04 Pir",
+   "nama": "kilau kecil",
+   "file": "PNG_Per_Layer/04 Pir/121 kilau kecil.png",
+   "x": 529,
+   "y": 562,
+   "w": 18,
+   "h": 57
+  },
+  {
+   "urutan": 122,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 01",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/122 bintik 01.png",
+   "x": 624,
+   "y": 536,
+   "w": 8,
+   "h": 7
+  },
+  {
+   "urutan": 123,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 02",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/123 bintik 02.png",
+   "x": 614,
+   "y": 687,
+   "w": 8,
+   "h": 7
+  },
+  {
+   "urutan": 124,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 03",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/124 bintik 03.png",
+   "x": 671,
+   "y": 600,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 125,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 04",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/125 bintik 04.png",
+   "x": 663,
+   "y": 597,
+   "w": 8,
+   "h": 7
+  },
+  {
+   "urutan": 126,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 05",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/126 bintik 05.png",
+   "x": 634,
+   "y": 606,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 127,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 06",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/127 bintik 06.png",
+   "x": 557,
+   "y": 648,
+   "w": 8,
+   "h": 7
+  },
+  {
+   "urutan": 128,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 07",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/128 bintik 07.png",
+   "x": 524,
+   "y": 660,
+   "w": 7,
+   "h": 6
+  },
+  {
+   "urutan": 129,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 08",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/129 bintik 08.png",
+   "x": 596,
+   "y": 581,
+   "w": 6,
+   "h": 6
+  },
+  {
+   "urutan": 130,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 09",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/130 bintik 09.png",
+   "x": 570,
+   "y": 598,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 131,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 10",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/131 bintik 10.png",
+   "x": 603,
+   "y": 560,
+   "w": 7,
+   "h": 5
+  },
+  {
+   "urutan": 132,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 11",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/132 bintik 11.png",
+   "x": 566,
+   "y": 559,
+   "w": 6,
+   "h": 6
+  },
+  {
+   "urutan": 133,
+   "grup": "04 Pir/Bintik",
+   "nama": "bintik 12",
+   "file": "PNG_Per_Layer/04 Pir/Bintik/133 bintik 12.png",
+   "x": 604,
+   "y": 538,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 134,
+   "grup": "04 Pir",
+   "nama": "tangkai",
+   "file": "PNG_Per_Layer/04 Pir/134 tangkai.png",
+   "x": 591,
+   "y": 396,
+   "w": 25,
+   "h": 70
+  },
+  {
+   "urutan": 135,
+   "grup": "04 Pir/Daun",
+   "nama": "daun - daun",
+   "file": "PNG_Per_Layer/04 Pir/Daun/135 daun - daun.png",
+   "x": 601,
+   "y": 401,
+   "w": 74,
+   "h": 37
+  },
+  {
+   "urutan": 136,
+   "grup": "04 Pir/Daun",
+   "nama": "daun - sisi gelap",
+   "file": "PNG_Per_Layer/04 Pir/Daun/136 daun - sisi gelap.png",
+   "x": 606,
+   "y": 407,
+   "w": 65,
+   "h": 24
+  },
+  {
+   "urutan": 137,
+   "grup": "04 Pir/Daun",
+   "nama": "daun - urat daun",
+   "file": "PNG_Per_Layer/04 Pir/Daun/137 daun - urat daun.png",
+   "x": 611,
+   "y": 409,
+   "w": 51,
+   "h": 17
+  },
+  {
+   "urutan": 138,
+   "grup": "04 Pir/Daun",
+   "nama": "daun - kilau daun",
+   "file": "PNG_Per_Layer/04 Pir/Daun/138 daun - kilau daun.png",
+   "x": 620,
+   "y": 423,
+   "w": 25,
+   "h": 7
+  },
+  {
+   "urutan": 139,
+   "grup": "05 Apel",
+   "nama": "bayangan di pir",
+   "file": "PNG_Per_Layer/05 Apel/139 bayangan di pir.png",
+   "x": 499,
+   "y": 611,
+   "w": 13,
+   "h": 60
+  },
+  {
+   "urutan": 140,
+   "grup": "05 Apel",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/05 Apel/140 badan.png",
+   "x": 313,
+   "y": 557,
+   "w": 195,
+   "h": 170
+  },
+  {
+   "urutan": 141,
+   "grup": "05 Apel",
+   "nama": "warna dasar belang",
+   "file": "PNG_Per_Layer/05 Apel/141 warna dasar belang.png",
+   "x": 369,
+   "y": 583,
+   "w": 115,
+   "h": 139
+  },
+  {
+   "urutan": 142,
+   "grup": "05 Apel",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/05 Apel/142 bayangan sisi.png",
+   "x": 341,
+   "y": 565,
+   "w": 162,
+   "h": 157
+  },
+  {
+   "urutan": 143,
+   "grup": "05 Apel",
+   "nama": "bayangan lekuk atas",
+   "file": "PNG_Per_Layer/05 Apel/143 bayangan lekuk atas.png",
+   "x": 389,
+   "y": 568,
+   "w": 42,
+   "h": 13
+  },
+  {
+   "urutan": 144,
+   "grup": "05 Apel",
+   "nama": "cahaya pantul tepi",
+   "file": "PNG_Per_Layer/05 Apel/144 cahaya pantul tepi.png",
+   "x": 429,
+   "y": 658,
+   "w": 63,
+   "h": 56
+  },
+  {
+   "urutan": 145,
+   "grup": "05 Apel",
+   "nama": "cahaya utama",
+   "file": "PNG_Per_Layer/05 Apel/145 cahaya utama.png",
+   "x": 356,
+   "y": 594,
+   "w": 38,
+   "h": 34
+  },
+  {
+   "urutan": 146,
+   "grup": "05 Apel",
+   "nama": "kilau kecil",
+   "file": "PNG_Per_Layer/05 Apel/146 kilau kecil.png",
+   "x": 358,
+   "y": 593,
+   "w": 20,
+   "h": 36
+  },
+  {
+   "urutan": 147,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 01",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/147 bintik 01.png",
+   "x": 401,
+   "y": 664,
+   "w": 8,
+   "h": 7
+  },
+  {
+   "urutan": 148,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 02",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/148 bintik 02.png",
+   "x": 364,
+   "y": 688,
+   "w": 8,
+   "h": 7
+  },
+  {
+   "urutan": 149,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 03",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/149 bintik 03.png",
+   "x": 418,
+   "y": 666,
+   "w": 6,
+   "h": 4
+  },
+  {
+   "urutan": 150,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 04",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/150 bintik 04.png",
+   "x": 376,
+   "y": 623,
+   "w": 8,
+   "h": 8
+  },
+  {
+   "urutan": 151,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 05",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/151 bintik 05.png",
+   "x": 336,
+   "y": 628,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 152,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 06",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/152 bintik 06.png",
+   "x": 429,
+   "y": 585,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "urutan": 153,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 07",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/153 bintik 07.png",
+   "x": 388,
+   "y": 626,
+   "w": 7,
+   "h": 6
+  },
+  {
+   "urutan": 154,
+   "grup": "05 Apel/Bintik",
+   "nama": "bintik 08",
+   "file": "PNG_Per_Layer/05 Apel/Bintik/154 bintik 08.png",
+   "x": 380,
+   "y": 617,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "urutan": 155,
+   "grup": "05 Apel",
+   "nama": "tangkai",
+   "file": "PNG_Per_Layer/05 Apel/155 tangkai.png",
+   "x": 401,
+   "y": 511,
+   "w": 25,
+   "h": 71
+  },
+  {
+   "urutan": 156,
+   "grup": "05 Apel",
+   "nama": "tangkai cahaya",
+   "file": "PNG_Per_Layer/05 Apel/156 tangkai cahaya.png",
+   "x": 407,
+   "y": 537,
+   "w": 4,
+   "h": 19
+  },
+  {
+   "urutan": 157,
+   "grup": "05 Apel/Daun",
+   "nama": "daun - daun",
+   "file": "PNG_Per_Layer/05 Apel/Daun/157 daun - daun.png",
+   "x": 411,
+   "y": 510,
+   "w": 76,
+   "h": 38
+  },
+  {
+   "urutan": 158,
+   "grup": "05 Apel/Daun",
+   "nama": "daun - sisi gelap",
+   "file": "PNG_Per_Layer/05 Apel/Daun/158 daun - sisi gelap.png",
+   "x": 414,
+   "y": 515,
+   "w": 70,
+   "h": 26
+  },
+  {
+   "urutan": 159,
+   "grup": "05 Apel/Daun",
+   "nama": "daun - urat daun",
+   "file": "PNG_Per_Layer/05 Apel/Daun/159 daun - urat daun.png",
+   "x": 420,
+   "y": 517,
+   "w": 55,
+   "h": 16
+  },
+  {
+   "urutan": 160,
+   "grup": "05 Apel/Daun",
+   "nama": "daun - kilau daun",
+   "file": "PNG_Per_Layer/05 Apel/Daun/160 daun - kilau daun.png",
+   "x": 430,
+   "y": 532,
+   "w": 26,
+   "h": 6
+  },
+  {
+   "urutan": 161,
+   "grup": "06 Jeruk",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/06 Jeruk/161 badan.png",
+   "x": 689,
+   "y": 560,
+   "w": 180,
+   "h": 175
+  },
+  {
+   "urutan": 162,
+   "grup": "06 Jeruk",
+   "nama": "warna dasar kuning",
+   "file": "PNG_Per_Layer/06 Jeruk/162 warna dasar kuning.png",
+   "x": 728,
+   "y": 590,
+   "w": 120,
+   "h": 133
+  },
+  {
+   "urutan": 163,
+   "grup": "06 Jeruk",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/06 Jeruk/163 bayangan sisi.png",
+   "x": 711,
+   "y": 574,
+   "w": 154,
+   "h": 157
+  },
+  {
+   "urutan": 164,
+   "grup": "06 Jeruk",
+   "nama": "cahaya pantul tepi",
+   "file": "PNG_Per_Layer/06 Jeruk/164 cahaya pantul tepi.png",
+   "x": 793,
+   "y": 664,
+   "w": 59,
+   "h": 54
+  },
+  {
+   "urutan": 165,
+   "grup": "06 Jeruk",
+   "nama": "cahaya utama",
+   "file": "PNG_Per_Layer/06 Jeruk/165 cahaya utama.png",
+   "x": 728,
+   "y": 603,
+   "w": 38,
+   "h": 35
+  },
+  {
+   "urutan": 166,
+   "grup": "06 Jeruk",
+   "nama": "kilau kecil",
+   "file": "PNG_Per_Layer/06 Jeruk/166 kilau kecil.png",
+   "x": 729,
+   "y": 604,
+   "w": 19,
+   "h": 36
+  },
+  {
+   "urutan": 167,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 01",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/167 pori 01.png",
+   "x": 776,
+   "y": 683,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "urutan": 168,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 02",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/168 pori 02.png",
+   "x": 835,
+   "y": 649,
+   "w": 6,
+   "h": 6
+  },
+  {
+   "urutan": 169,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 03",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/169 pori 03.png",
+   "x": 751,
+   "y": 590,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 170,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 04",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/170 pori 04.png",
+   "x": 817,
+   "y": 657,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 171,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 05",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/171 pori 05.png",
+   "x": 791,
+   "y": 601,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 172,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 06",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/172 pori 06.png",
+   "x": 772,
+   "y": 697,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 173,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 07",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/173 pori 07.png",
+   "x": 743,
+   "y": 627,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "urutan": 174,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 08",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/174 pori 08.png",
+   "x": 838,
+   "y": 665,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 175,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 09",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/175 pori 09.png",
+   "x": 729,
+   "y": 625,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 176,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 10",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/176 pori 10.png",
+   "x": 836,
+   "y": 647,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 177,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 11",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/177 pori 11.png",
+   "x": 802,
+   "y": 586,
+   "w": 4,
+   "h": 5
+  },
+  {
+   "urutan": 178,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 12",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/178 pori 12.png",
+   "x": 824,
+   "y": 614,
+   "w": 6,
+   "h": 7
+  },
+  {
+   "urutan": 179,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 13",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/179 pori 13.png",
+   "x": 745,
+   "y": 591,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "urutan": 180,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 14",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/180 pori 14.png",
+   "x": 726,
+   "y": 692,
+   "w": 6,
+   "h": 4
+  },
+  {
+   "urutan": 181,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 15",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/181 pori 15.png",
+   "x": 814,
+   "y": 674,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 182,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 16",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/182 pori 16.png",
+   "x": 730,
+   "y": 636,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 183,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 17",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/183 pori 17.png",
+   "x": 734,
+   "y": 654,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "urutan": 184,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 18",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/184 pori 18.png",
+   "x": 841,
+   "y": 645,
+   "w": 7,
+   "h": 7
+  },
+  {
+   "urutan": 185,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 19",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/185 pori 19.png",
+   "x": 745,
+   "y": 681,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 186,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 20",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/186 pori 20.png",
+   "x": 778,
+   "y": 687,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 187,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 21",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/187 pori 21.png",
+   "x": 755,
+   "y": 641,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 188,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 22",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/188 pori 22.png",
+   "x": 726,
+   "y": 596,
+   "w": 4,
+   "h": 4
+  },
+  {
+   "urutan": 189,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 23",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/189 pori 23.png",
+   "x": 830,
+   "y": 608,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "urutan": 190,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 24",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/190 pori 24.png",
+   "x": 772,
+   "y": 652,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "urutan": 191,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 25",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/191 pori 25.png",
+   "x": 821,
+   "y": 637,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "urutan": 192,
+   "grup": "06 Jeruk/Pori kulit",
+   "nama": "pori 26",
+   "file": "PNG_Per_Layer/06 Jeruk/Pori kulit/192 pori 26.png",
+   "x": 767,
+   "y": 588,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 193,
+   "grup": "06 Jeruk",
+   "nama": "dudukan tangkai",
+   "file": "PNG_Per_Layer/06 Jeruk/193 dudukan tangkai.png",
+   "x": 767,
+   "y": 562,
+   "w": 30,
+   "h": 12
+  },
+  {
+   "urutan": 194,
+   "grup": "06 Jeruk",
+   "nama": "dudukan tangkai garis",
+   "file": "PNG_Per_Layer/06 Jeruk/194 dudukan tangkai garis.png",
+   "x": 766,
+   "y": 560,
+   "w": 33,
+   "h": 16
+  },
+  {
+   "urutan": 195,
+   "grup": "06 Jeruk",
+   "nama": "tangkai pendek",
+   "file": "PNG_Per_Layer/06 Jeruk/195 tangkai pendek.png",
+   "x": 775,
+   "y": 550,
+   "w": 16,
+   "h": 24
+  },
+  {
+   "urutan": 196,
+   "grup": "06 Jeruk/Daun",
+   "nama": "daun - daun",
+   "file": "PNG_Per_Layer/06 Jeruk/Daun/196 daun - daun.png",
+   "x": 781,
+   "y": 517,
+   "w": 68,
+   "h": 47
+  },
+  {
+   "urutan": 197,
+   "grup": "06 Jeruk/Daun",
+   "nama": "daun - sisi gelap",
+   "file": "PNG_Per_Layer/06 Jeruk/Daun/197 daun - sisi gelap.png",
+   "x": 784,
+   "y": 520,
+   "w": 63,
+   "h": 40
+  },
+  {
+   "urutan": 198,
+   "grup": "06 Jeruk/Daun",
+   "nama": "daun - urat daun",
+   "file": "PNG_Per_Layer/06 Jeruk/Daun/198 daun - urat daun.png",
+   "x": 788,
+   "y": 525,
+   "w": 50,
+   "h": 31
+  },
+  {
+   "urutan": 199,
+   "grup": "06 Jeruk/Daun",
+   "nama": "daun - kilau daun",
+   "file": "PNG_Per_Layer/06 Jeruk/Daun/199 daun - kilau daun.png",
+   "x": 800,
+   "y": 545,
+   "w": 24,
+   "h": 13
+  },
+  {
+   "urutan": 200,
+   "grup": "07 Lemon",
+   "nama": "bayangan di pir",
+   "file": "PNG_Per_Layer/07 Lemon/200 bayangan di pir.png",
+   "x": 512,
+   "y": 623,
+   "w": 185,
+   "h": 85
+  },
+  {
+   "urutan": 201,
+   "grup": "07 Lemon",
+   "nama": "badan",
+   "file": "PNG_Per_Layer/07 Lemon/201 badan.png",
+   "x": 486,
+   "y": 611,
+   "w": 230,
+   "h": 146
+  },
+  {
+   "urutan": 202,
+   "grup": "07 Lemon",
+   "nama": "bayangan sisi",
+   "file": "PNG_Per_Layer/07 Lemon/202 bayangan sisi.png",
+   "x": 508,
+   "y": 630,
+   "w": 203,
+   "h": 122
+  },
+  {
+   "urutan": 203,
+   "grup": "07 Lemon",
+   "nama": "cahaya utama",
+   "file": "PNG_Per_Layer/07 Lemon/203 cahaya utama.png",
+   "x": 532,
+   "y": 639,
+   "w": 68,
+   "h": 30
+  },
+  {
+   "urutan": 204,
+   "grup": "07 Lemon",
+   "nama": "kilau kecil",
+   "file": "PNG_Per_Layer/07 Lemon/204 kilau kecil.png",
+   "x": 529,
+   "y": 639,
+   "w": 42,
+   "h": 28
+  },
+  {
+   "urutan": 205,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 01",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/205 pori 01.png",
+   "x": 548,
+   "y": 644,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 206,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 02",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/206 pori 02.png",
+   "x": 536,
+   "y": 683,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "urutan": 207,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 03",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/207 pori 03.png",
+   "x": 631,
+   "y": 688,
+   "w": 5,
+   "h": 4
+  },
+  {
+   "urutan": 208,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 04",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/208 pori 04.png",
+   "x": 666,
+   "y": 708,
+   "w": 4,
+   "h": 5
+  },
+  {
+   "urutan": 209,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 05",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/209 pori 05.png",
+   "x": 674,
+   "y": 695,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 210,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 06",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/210 pori 06.png",
+   "x": 570,
+   "y": 688,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 211,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 07",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/211 pori 07.png",
+   "x": 677,
+   "y": 692,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 212,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 08",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/212 pori 08.png",
+   "x": 538,
+   "y": 654,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "urutan": 213,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 09",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/213 pori 09.png",
+   "x": 628,
+   "y": 663,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 214,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 10",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/214 pori 10.png",
+   "x": 631,
+   "y": 697,
+   "w": 4,
+   "h": 3
+  },
+  {
+   "urutan": 215,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 11",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/215 pori 11.png",
+   "x": 523,
+   "y": 665,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 216,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 12",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/216 pori 12.png",
+   "x": 610,
+   "y": 706,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 217,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 13",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/217 pori 13.png",
+   "x": 557,
+   "y": 650,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 218,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 14",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/218 pori 14.png",
+   "x": 681,
+   "y": 656,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 219,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 15",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/219 pori 15.png",
+   "x": 546,
+   "y": 647,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "urutan": 220,
+   "grup": "07 Lemon/Pori kulit",
+   "nama": "pori 16",
+   "file": "PNG_Per_Layer/07 Lemon/Pori kulit/220 pori 16.png",
+   "x": 575,
+   "y": 643,
+   "w": 6,
+   "h": 5
+  },
+  {
+   "urutan": 221,
+   "grup": "07 Lemon",
+   "nama": "ujung kiri",
+   "file": "PNG_Per_Layer/07 Lemon/221 ujung kiri.png",
+   "x": 489,
+   "y": 686,
+   "w": 21,
+   "h": 19
+  },
+  {
+   "urutan": 222,
+   "grup": "07 Lemon",
+   "nama": "ujung kanan",
+   "file": "PNG_Per_Layer/07 Lemon/222 ujung kanan.png",
+   "x": 686,
+   "y": 644,
+   "w": 25,
+   "h": 16
+  },
+  {
+   "urutan": 223,
+   "grup": "07 Lemon/Daun",
+   "nama": "daun - daun",
+   "file": "PNG_Per_Layer/07 Lemon/Daun/223 daun - daun.png",
+   "x": 632,
+   "y": 554,
+   "w": 37,
+   "h": 77
+  },
+  {
+   "urutan": 224,
+   "grup": "07 Lemon/Daun",
+   "nama": "daun - sisi gelap",
+   "file": "PNG_Per_Layer/07 Lemon/Daun/224 daun - sisi gelap.png",
+   "x": 647,
+   "y": 558,
+   "w": 19,
+   "h": 69
+  },
+  {
+   "urutan": 225,
+   "grup": "07 Lemon/Daun",
+   "nama": "daun - urat daun",
+   "file": "PNG_Per_Layer/07 Lemon/Daun/225 daun - urat daun.png",
+   "x": 648,
+   "y": 567,
+   "w": 14,
+   "h": 54
+  },
+  {
+   "urutan": 226,
+   "grup": "07 Lemon/Daun",
+   "nama": "daun - kilau daun",
+   "file": "PNG_Per_Layer/07 Lemon/Daun/226 daun - kilau daun.png",
+   "x": 656,
+   "y": 590,
+   "w": 9,
+   "h": 25
+  },
+  {
+   "urutan": 227,
+   "grup": "08 Keranjang Depan/Badan",
+   "nama": "badan dasar",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/227 badan dasar.png",
+   "x": 220,
+   "y": 640,
+   "w": 760,
+   "h": 247
+  },
+  {
+   "urutan": 228,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/228 anyaman 1-01.png",
+   "x": 220,
+   "y": 643,
+   "w": 22,
+   "h": 36
+  },
+  {
+   "urutan": 229,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/229 anyaman 1-02.png",
+   "x": 230,
+   "y": 657,
+   "w": 30,
+   "h": 35
+  },
+  {
+   "urutan": 230,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/230 anyaman 1-03.png",
+   "x": 253,
+   "y": 671,
+   "w": 39,
+   "h": 33
+  },
+  {
+   "urutan": 231,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/231 anyaman 1-04.png",
+   "x": 289,
+   "y": 683,
+   "w": 48,
+   "h": 32
+  },
+  {
+   "urutan": 232,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/232 anyaman 1-05.png",
+   "x": 339,
+   "y": 693,
+   "w": 51,
+   "h": 31
+  },
+  {
+   "urutan": 233,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/233 anyaman 1-06.png",
+   "x": 396,
+   "y": 702,
+   "w": 57,
+   "h": 28
+  },
+  {
+   "urutan": 234,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/234 anyaman 1-07.png",
+   "x": 464,
+   "y": 708,
+   "w": 56,
+   "h": 26
+  },
+  {
+   "urutan": 235,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/235 anyaman 1-08.png",
+   "x": 534,
+   "y": 712,
+   "w": 58,
+   "h": 24
+  },
+  {
+   "urutan": 236,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/236 anyaman 1-09.png",
+   "x": 610,
+   "y": 712,
+   "w": 54,
+   "h": 24
+  },
+  {
+   "urutan": 237,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/237 anyaman 1-10.png",
+   "x": 679,
+   "y": 708,
+   "w": 58,
+   "h": 26
+  },
+  {
+   "urutan": 238,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/238 anyaman 1-11.png",
+   "x": 747,
+   "y": 702,
+   "w": 57,
+   "h": 28
+  },
+  {
+   "urutan": 239,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/239 anyaman 1-12.png",
+   "x": 809,
+   "y": 693,
+   "w": 53,
+   "h": 31
+  },
+  {
+   "urutan": 240,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/240 anyaman 1-13.png",
+   "x": 863,
+   "y": 683,
+   "w": 48,
+   "h": 32
+  },
+  {
+   "urutan": 241,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/241 anyaman 1-14.png",
+   "x": 908,
+   "y": 671,
+   "w": 39,
+   "h": 33
+  },
+  {
+   "urutan": 242,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/242 anyaman 1-15.png",
+   "x": 940,
+   "y": 657,
+   "w": 30,
+   "h": 35
+  },
+  {
+   "urutan": 243,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 1",
+   "nama": "anyaman 1-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 1/243 anyaman 1-16.png",
+   "x": 958,
+   "y": 643,
+   "w": 22,
+   "h": 37
+  },
+  {
+   "urutan": 244,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/244 anyaman 2-01.png",
+   "x": 236,
+   "y": 672,
+   "w": 22,
+   "h": 36
+  },
+  {
+   "urutan": 245,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/245 anyaman 2-02.png",
+   "x": 246,
+   "y": 686,
+   "w": 30,
+   "h": 34
+  },
+  {
+   "urutan": 246,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/246 anyaman 2-03.png",
+   "x": 268,
+   "y": 698,
+   "w": 39,
+   "h": 33
+  },
+  {
+   "urutan": 247,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/247 anyaman 2-04.png",
+   "x": 303,
+   "y": 709,
+   "w": 45,
+   "h": 32
+  },
+  {
+   "urutan": 248,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/248 anyaman 2-05.png",
+   "x": 349,
+   "y": 719,
+   "w": 52,
+   "h": 30
+  },
+  {
+   "urutan": 249,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/249 anyaman 2-06.png",
+   "x": 406,
+   "y": 728,
+   "w": 53,
+   "h": 28
+  },
+  {
+   "urutan": 250,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/250 anyaman 2-07.png",
+   "x": 469,
+   "y": 733,
+   "w": 55,
+   "h": 27
+  },
+  {
+   "urutan": 251,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/251 anyaman 2-08.png",
+   "x": 538,
+   "y": 737,
+   "w": 53,
+   "h": 24
+  },
+  {
+   "urutan": 252,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/252 anyaman 2-09.png",
+   "x": 607,
+   "y": 737,
+   "w": 56,
+   "h": 24
+  },
+  {
+   "urutan": 253,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/253 anyaman 2-10.png",
+   "x": 677,
+   "y": 733,
+   "w": 53,
+   "h": 27
+  },
+  {
+   "urutan": 254,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/254 anyaman 2-11.png",
+   "x": 741,
+   "y": 728,
+   "w": 53,
+   "h": 28
+  },
+  {
+   "urutan": 255,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/255 anyaman 2-12.png",
+   "x": 799,
+   "y": 719,
+   "w": 52,
+   "h": 30
+  },
+  {
+   "urutan": 256,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/256 anyaman 2-13.png",
+   "x": 852,
+   "y": 710,
+   "w": 44,
+   "h": 31
+  },
+  {
+   "urutan": 257,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/257 anyaman 2-14.png",
+   "x": 894,
+   "y": 698,
+   "w": 38,
+   "h": 33
+  },
+  {
+   "urutan": 258,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/258 anyaman 2-15.png",
+   "x": 924,
+   "y": 685,
+   "w": 31,
+   "h": 35
+  },
+  {
+   "urutan": 259,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 2",
+   "nama": "anyaman 2-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 2/259 anyaman 2-16.png",
+   "x": 942,
+   "y": 673,
+   "w": 22,
+   "h": 35
+  },
+  {
+   "urutan": 260,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/260 anyaman 3-01.png",
+   "x": 253,
+   "y": 702,
+   "w": 21,
+   "h": 35
+  },
+  {
+   "urutan": 261,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/261 anyaman 3-02.png",
+   "x": 261,
+   "y": 714,
+   "w": 31,
+   "h": 34
+  },
+  {
+   "urutan": 262,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/262 anyaman 3-03.png",
+   "x": 283,
+   "y": 725,
+   "w": 38,
+   "h": 33
+  },
+  {
+   "urutan": 263,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/263 anyaman 3-04.png",
+   "x": 317,
+   "y": 736,
+   "w": 43,
+   "h": 31
+  },
+  {
+   "urutan": 264,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/264 anyaman 3-05.png",
+   "x": 361,
+   "y": 746,
+   "w": 48,
+   "h": 29
+  },
+  {
+   "urutan": 265,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/265 anyaman 3-06.png",
+   "x": 414,
+   "y": 753,
+   "w": 52,
+   "h": 28
+  },
+  {
+   "urutan": 266,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/266 anyaman 3-07.png",
+   "x": 476,
+   "y": 759,
+   "w": 51,
+   "h": 26
+  },
+  {
+   "urutan": 267,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/267 anyaman 3-08.png",
+   "x": 540,
+   "y": 762,
+   "w": 53,
+   "h": 24
+  },
+  {
+   "urutan": 268,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/268 anyaman 3-09.png",
+   "x": 608,
+   "y": 762,
+   "w": 51,
+   "h": 24
+  },
+  {
+   "urutan": 269,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/269 anyaman 3-10.png",
+   "x": 673,
+   "y": 759,
+   "w": 52,
+   "h": 26
+  },
+  {
+   "urutan": 270,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/270 anyaman 3-11.png",
+   "x": 734,
+   "y": 753,
+   "w": 51,
+   "h": 28
+  },
+  {
+   "urutan": 271,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/271 anyaman 3-12.png",
+   "x": 791,
+   "y": 746,
+   "w": 47,
+   "h": 29
+  },
+  {
+   "urutan": 272,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/272 anyaman 3-13.png",
+   "x": 840,
+   "y": 736,
+   "w": 43,
+   "h": 31
+  },
+  {
+   "urutan": 273,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/273 anyaman 3-14.png",
+   "x": 880,
+   "y": 726,
+   "w": 37,
+   "h": 32
+  },
+  {
+   "urutan": 274,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/274 anyaman 3-15.png",
+   "x": 909,
+   "y": 714,
+   "w": 29,
+   "h": 34
+  },
+  {
+   "urutan": 275,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 3",
+   "nama": "anyaman 3-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 3/275 anyaman 3-16.png",
+   "x": 926,
+   "y": 702,
+   "w": 21,
+   "h": 35
+  },
+  {
+   "urutan": 276,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/276 anyaman 4-01.png",
+   "x": 269,
+   "y": 731,
+   "w": 21,
+   "h": 34
+  },
+  {
+   "urutan": 277,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/277 anyaman 4-02.png",
+   "x": 278,
+   "y": 742,
+   "w": 28,
+   "h": 33
+  },
+  {
+   "urutan": 278,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/278 anyaman 4-03.png",
+   "x": 298,
+   "y": 753,
+   "w": 36,
+   "h": 32
+  },
+  {
+   "urutan": 279,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/279 anyaman 4-04.png",
+   "x": 330,
+   "y": 763,
+   "w": 42,
+   "h": 31
+  },
+  {
+   "urutan": 280,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/280 anyaman 4-05.png",
+   "x": 372,
+   "y": 772,
+   "w": 47,
+   "h": 29
+  },
+  {
+   "urutan": 281,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/281 anyaman 4-06.png",
+   "x": 424,
+   "y": 779,
+   "w": 48,
+   "h": 27
+  },
+  {
+   "urutan": 282,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/282 anyaman 4-07.png",
+   "x": 481,
+   "y": 784,
+   "w": 50,
+   "h": 26
+  },
+  {
+   "urutan": 283,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/283 anyaman 4-08.png",
+   "x": 543,
+   "y": 787,
+   "w": 50,
+   "h": 24
+  },
+  {
+   "urutan": 284,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/284 anyaman 4-09.png",
+   "x": 608,
+   "y": 787,
+   "w": 48,
+   "h": 24
+  },
+  {
+   "urutan": 285,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/285 anyaman 4-10.png",
+   "x": 669,
+   "y": 784,
+   "w": 49,
+   "h": 26
+  },
+  {
+   "urutan": 286,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/286 anyaman 4-11.png",
+   "x": 728,
+   "y": 779,
+   "w": 48,
+   "h": 27
+  },
+  {
+   "urutan": 287,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/287 anyaman 4-12.png",
+   "x": 781,
+   "y": 772,
+   "w": 47,
+   "h": 29
+  },
+  {
+   "urutan": 288,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/288 anyaman 4-13.png",
+   "x": 828,
+   "y": 763,
+   "w": 42,
+   "h": 31
+  },
+  {
+   "urutan": 289,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/289 anyaman 4-14.png",
+   "x": 866,
+   "y": 753,
+   "w": 36,
+   "h": 32
+  },
+  {
+   "urutan": 290,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/290 anyaman 4-15.png",
+   "x": 894,
+   "y": 742,
+   "w": 28,
+   "h": 34
+  },
+  {
+   "urutan": 291,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 4",
+   "nama": "anyaman 4-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 4/291 anyaman 4-16.png",
+   "x": 909,
+   "y": 731,
+   "w": 22,
+   "h": 34
+  },
+  {
+   "urutan": 292,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/292 anyaman 5-01.png",
+   "x": 286,
+   "y": 760,
+   "w": 21,
+   "h": 34
+  },
+  {
+   "urutan": 293,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/293 anyaman 5-02.png",
+   "x": 293,
+   "y": 771,
+   "w": 29,
+   "h": 32
+  },
+  {
+   "urutan": 294,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/294 anyaman 5-03.png",
+   "x": 313,
+   "y": 781,
+   "w": 35,
+   "h": 31
+  },
+  {
+   "urutan": 295,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/295 anyaman 5-04.png",
+   "x": 343,
+   "y": 790,
+   "w": 41,
+   "h": 30
+  },
+  {
+   "urutan": 296,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/296 anyaman 5-05.png",
+   "x": 384,
+   "y": 798,
+   "w": 44,
+   "h": 29
+  },
+  {
+   "urutan": 297,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/297 anyaman 5-06.png",
+   "x": 432,
+   "y": 804,
+   "w": 47,
+   "h": 28
+  },
+  {
+   "urutan": 298,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/298 anyaman 5-07.png",
+   "x": 488,
+   "y": 809,
+   "w": 46,
+   "h": 26
+  },
+  {
+   "urutan": 299,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/299 anyaman 5-08.png",
+   "x": 547,
+   "y": 812,
+   "w": 45,
+   "h": 24
+  },
+  {
+   "urutan": 300,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/300 anyaman 5-09.png",
+   "x": 607,
+   "y": 812,
+   "w": 47,
+   "h": 24
+  },
+  {
+   "urutan": 301,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/301 anyaman 5-10.png",
+   "x": 664,
+   "y": 809,
+   "w": 50,
+   "h": 26
+  },
+  {
+   "urutan": 302,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/302 anyaman 5-11.png",
+   "x": 721,
+   "y": 805,
+   "w": 46,
+   "h": 27
+  },
+  {
+   "urutan": 303,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/303 anyaman 5-12.png",
+   "x": 772,
+   "y": 798,
+   "w": 44,
+   "h": 29
+  },
+  {
+   "urutan": 304,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/304 anyaman 5-13.png",
+   "x": 816,
+   "y": 790,
+   "w": 41,
+   "h": 30
+  },
+  {
+   "urutan": 305,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/305 anyaman 5-14.png",
+   "x": 852,
+   "y": 781,
+   "w": 35,
+   "h": 31
+  },
+  {
+   "urutan": 306,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/306 anyaman 5-15.png",
+   "x": 878,
+   "y": 770,
+   "w": 28,
+   "h": 33
+  },
+  {
+   "urutan": 307,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 5",
+   "nama": "anyaman 5-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 5/307 anyaman 5-16.png",
+   "x": 894,
+   "y": 760,
+   "w": 20,
+   "h": 34
+  },
+  {
+   "urutan": 308,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/308 anyaman 6-01.png",
+   "x": 302,
+   "y": 789,
+   "w": 21,
+   "h": 33
+  },
+  {
+   "urutan": 309,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/309 anyaman 6-02.png",
+   "x": 309,
+   "y": 799,
+   "w": 28,
+   "h": 32
+  },
+  {
+   "urutan": 310,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/310 anyaman 6-03.png",
+   "x": 328,
+   "y": 808,
+   "w": 34,
+   "h": 31
+  },
+  {
+   "urutan": 311,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/311 anyaman 6-04.png",
+   "x": 357,
+   "y": 817,
+   "w": 39,
+   "h": 29
+  },
+  {
+   "urutan": 312,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/312 anyaman 6-05.png",
+   "x": 394,
+   "y": 824,
+   "w": 44,
+   "h": 29
+  },
+  {
+   "urutan": 313,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/313 anyaman 6-06.png",
+   "x": 440,
+   "y": 830,
+   "w": 46,
+   "h": 27
+  },
+  {
+   "urutan": 314,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/314 anyaman 6-07.png",
+   "x": 492,
+   "y": 835,
+   "w": 47,
+   "h": 25
+  },
+  {
+   "urutan": 315,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/315 anyaman 6-08.png",
+   "x": 549,
+   "y": 837,
+   "w": 45,
+   "h": 24
+  },
+  {
+   "urutan": 316,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/316 anyaman 6-09.png",
+   "x": 606,
+   "y": 837,
+   "w": 46,
+   "h": 24
+  },
+  {
+   "urutan": 317,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/317 anyaman 6-10.png",
+   "x": 661,
+   "y": 835,
+   "w": 47,
+   "h": 25
+  },
+  {
+   "urutan": 318,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/318 anyaman 6-11.png",
+   "x": 714,
+   "y": 830,
+   "w": 45,
+   "h": 27
+  },
+  {
+   "urutan": 319,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/319 anyaman 6-12.png",
+   "x": 762,
+   "y": 824,
+   "w": 43,
+   "h": 29
+  },
+  {
+   "urutan": 320,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/320 anyaman 6-13.png",
+   "x": 804,
+   "y": 817,
+   "w": 40,
+   "h": 30
+  },
+  {
+   "urutan": 321,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/321 anyaman 6-14.png",
+   "x": 838,
+   "y": 808,
+   "w": 34,
+   "h": 31
+  },
+  {
+   "urutan": 322,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/322 anyaman 6-15.png",
+   "x": 863,
+   "y": 799,
+   "w": 27,
+   "h": 32
+  },
+  {
+   "urutan": 323,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 6",
+   "nama": "anyaman 6-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 6/323 anyaman 6-16.png",
+   "x": 877,
+   "y": 789,
+   "w": 21,
+   "h": 33
+  },
+  {
+   "urutan": 324,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/324 anyaman 7-01.png",
+   "x": 319,
+   "y": 818,
+   "w": 20,
+   "h": 33
+  },
+  {
+   "urutan": 325,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/325 anyaman 7-02.png",
+   "x": 326,
+   "y": 827,
+   "w": 27,
+   "h": 32
+  },
+  {
+   "urutan": 326,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/326 anyaman 7-03.png",
+   "x": 343,
+   "y": 836,
+   "w": 33,
+   "h": 30
+  },
+  {
+   "urutan": 327,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/327 anyaman 7-04.png",
+   "x": 370,
+   "y": 844,
+   "w": 38,
+   "h": 29
+  },
+  {
+   "urutan": 328,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/328 anyaman 7-05.png",
+   "x": 406,
+   "y": 850,
+   "w": 42,
+   "h": 28
+  },
+  {
+   "urutan": 329,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/329 anyaman 7-06.png",
+   "x": 450,
+   "y": 856,
+   "w": 42,
+   "h": 26
+  },
+  {
+   "urutan": 330,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/330 anyaman 7-07.png",
+   "x": 499,
+   "y": 860,
+   "w": 43,
+   "h": 25
+  },
+  {
+   "urutan": 331,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/331 anyaman 7-08.png",
+   "x": 551,
+   "y": 862,
+   "w": 44,
+   "h": 24
+  },
+  {
+   "urutan": 332,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/332 anyaman 7-09.png",
+   "x": 606,
+   "y": 862,
+   "w": 43,
+   "h": 24
+  },
+  {
+   "urutan": 333,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/333 anyaman 7-10.png",
+   "x": 658,
+   "y": 860,
+   "w": 43,
+   "h": 25
+  },
+  {
+   "urutan": 334,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/334 anyaman 7-11.png",
+   "x": 707,
+   "y": 856,
+   "w": 44,
+   "h": 26
+  },
+  {
+   "urutan": 335,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/335 anyaman 7-12.png",
+   "x": 753,
+   "y": 850,
+   "w": 41,
+   "h": 28
+  },
+  {
+   "urutan": 336,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/336 anyaman 7-13.png",
+   "x": 793,
+   "y": 844,
+   "w": 36,
+   "h": 29
+  },
+  {
+   "urutan": 337,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/337 anyaman 7-14.png",
+   "x": 824,
+   "y": 836,
+   "w": 33,
+   "h": 30
+  },
+  {
+   "urutan": 338,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/338 anyaman 7-15.png",
+   "x": 847,
+   "y": 827,
+   "w": 28,
+   "h": 32
+  },
+  {
+   "urutan": 339,
+   "grup": "08 Keranjang Depan/Badan/Anyaman baris 7",
+   "nama": "anyaman 7-16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/Anyaman baris 7/339 anyaman 7-16.png",
+   "x": 861,
+   "y": 818,
+   "w": 20,
+   "h": 33
+  },
+  {
+   "urutan": 340,
+   "grup": "08 Keranjang Depan/Bayangan dan Cahaya Badan",
+   "nama": "bayangan sisi kanan",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bayangan dan Cahaya Badan/340 bayangan sisi kanan.png",
+   "x": 562,
+   "y": 640,
+   "w": 418,
+   "h": 247
+  },
+  {
+   "urutan": 341,
+   "grup": "08 Keranjang Depan/Bayangan dan Cahaya Badan",
+   "nama": "cahaya sisi kiri",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bayangan dan Cahaya Badan/341 cahaya sisi kiri.png",
+   "x": 220,
+   "y": 640,
+   "w": 218,
+   "h": 238
+  },
+  {
+   "urutan": 342,
+   "grup": "08 Keranjang Depan/Bayangan dan Cahaya Badan",
+   "nama": "bayangan dasar",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bayangan dan Cahaya Badan/342 bayangan dasar.png",
+   "x": 310,
+   "y": 800,
+   "w": 580,
+   "h": 87
+  },
+  {
+   "urutan": 343,
+   "grup": "08 Keranjang Depan/Bayangan dan Cahaya Badan",
+   "nama": "bayangan bawah bibir",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bayangan dan Cahaya Badan/343 bayangan bawah bibir.png",
+   "x": 220,
+   "y": 640,
+   "w": 760,
+   "h": 100
+  },
+  {
+   "urutan": 344,
+   "grup": "08 Keranjang Depan/Badan",
+   "nama": "garis luar badan",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Badan/344 garis luar badan.png",
+   "x": 214,
+   "y": 634,
+   "w": 772,
+   "h": 259
+  },
+  {
+   "urutan": 345,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "pita bibir",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/345 pita bibir.png",
+   "x": 199,
+   "y": 629,
+   "w": 799,
+   "h": 98
+  },
+  {
+   "urutan": 346,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "cahaya bibir",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/346 cahaya bibir.png",
+   "x": 241,
+   "y": 664,
+   "w": 579,
+   "h": 55
+  },
+  {
+   "urutan": 347,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "bayangan bibir",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/347 bayangan bibir.png",
+   "x": 205,
+   "y": 640,
+   "w": 790,
+   "h": 82
+  },
+  {
+   "urutan": 348,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 01",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/348 lilitan 01.png",
+   "x": 216,
+   "y": 633,
+   "w": 17,
+   "h": 20
+  },
+  {
+   "urutan": 349,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 02",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/349 lilitan 02.png",
+   "x": 224,
+   "y": 642,
+   "w": 17,
+   "h": 19
+  },
+  {
+   "urutan": 350,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 03",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/350 lilitan 03.png",
+   "x": 238,
+   "y": 650,
+   "w": 17,
+   "h": 20
+  },
+  {
+   "urutan": 351,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 04",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/351 lilitan 04.png",
+   "x": 257,
+   "y": 658,
+   "w": 18,
+   "h": 20
+  },
+  {
+   "urutan": 352,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 05",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/352 lilitan 05.png",
+   "x": 282,
+   "y": 666,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 353,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 06",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/353 lilitan 06.png",
+   "x": 313,
+   "y": 673,
+   "w": 17,
+   "h": 19
+  },
+  {
+   "urutan": 354,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 07",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/354 lilitan 07.png",
+   "x": 347,
+   "y": 679,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 355,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 08",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/355 lilitan 08.png",
+   "x": 386,
+   "y": 684,
+   "w": 18,
+   "h": 20
+  },
+  {
+   "urutan": 356,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 09",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/356 lilitan 09.png",
+   "x": 428,
+   "y": 689,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 357,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 10",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/357 lilitan 10.png",
+   "x": 473,
+   "y": 692,
+   "w": 17,
+   "h": 19
+  },
+  {
+   "urutan": 358,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 11",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/358 lilitan 11.png",
+   "x": 519,
+   "y": 694,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 359,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 12",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/359 lilitan 12.png",
+   "x": 567,
+   "y": 695,
+   "w": 18,
+   "h": 20
+  },
+  {
+   "urutan": 360,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 13",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/360 lilitan 13.png",
+   "x": 615,
+   "y": 695,
+   "w": 18,
+   "h": 20
+  },
+  {
+   "urutan": 361,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 14",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/361 lilitan 14.png",
+   "x": 663,
+   "y": 694,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 362,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 15",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/362 lilitan 15.png",
+   "x": 710,
+   "y": 692,
+   "w": 17,
+   "h": 19
+  },
+  {
+   "urutan": 363,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 16",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/363 lilitan 16.png",
+   "x": 754,
+   "y": 689,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 364,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 17",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/364 lilitan 17.png",
+   "x": 796,
+   "y": 684,
+   "w": 18,
+   "h": 20
+  },
+  {
+   "urutan": 365,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 18",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/365 lilitan 18.png",
+   "x": 835,
+   "y": 679,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 366,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 19",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/366 lilitan 19.png",
+   "x": 870,
+   "y": 673,
+   "w": 17,
+   "h": 19
+  },
+  {
+   "urutan": 367,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 20",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/367 lilitan 20.png",
+   "x": 900,
+   "y": 666,
+   "w": 18,
+   "h": 19
+  },
+  {
+   "urutan": 368,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 21",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/368 lilitan 21.png",
+   "x": 925,
+   "y": 658,
+   "w": 18,
+   "h": 20
+  },
+  {
+   "urutan": 369,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 22",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/369 lilitan 22.png",
+   "x": 945,
+   "y": 650,
+   "w": 17,
+   "h": 20
+  },
+  {
+   "urutan": 370,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 23",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/370 lilitan 23.png",
+   "x": 959,
+   "y": 642,
+   "w": 17,
+   "h": 19
+  },
+  {
+   "urutan": 371,
+   "grup": "08 Keranjang Depan/Bibir Depan",
+   "nama": "lilitan 24",
+   "file": "PNG_Per_Layer/08 Keranjang Depan/Bibir Depan/371 lilitan 24.png",
+   "x": 967,
+   "y": 633,
+   "w": 17,
+   "h": 20
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+EDUCATCHGAMES v34 cat pose fix
+
+Perubahan:
+- Menambahkan asset pengguna: assets/cat2/cat_user.png.
+- Pose kucing baru dipakai sebagai pose idle dan animasi masuk level.
+- Pemanggilan pose idle/start level tidak lagi memilih pose ubi secara random.
+- Pose hold/eat/cheer/shy tetap tersedia dan hanya dipakai oleh fungsi gameplay yang memerlukannya.
+- Background, ikon, layout, ukuran canvas, dan navigasi utama tidak diubah.
+
+Validasi:
+- node --check build.cjs: OK
+- node --check src/v34.js: OK
+- node build.cjs: OK
+- index.html memuat CAT_USER34 dan path asset baru.
+- ZIP lolos unzip -t.

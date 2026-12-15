@@ -1,0 +1,17 @@
+# tidak ikut push: cache/artefak build & sumber mentah (game tetap bisa dimainkan dari index.html + aset runtime)
+node_modules/
+tools/release/
+tools/.btncache/
+__pycache__/
+.freebuff/
+audit_output/
+release_output/
+_arsip/
+_backup_phase0_*/
+sumber_psd/
+preview/
+*.log
+.DS_Store
+Thumbs.db
+src/_arsip_tidak_dipakai/
+RELEASE_GATE.txt

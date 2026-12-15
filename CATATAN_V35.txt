@@ -1,0 +1,18 @@
+EDUCATCHGAMES v35 — gameplay mobile landscape
+
+Perubahan:
+- Orientasi landscape tetap dipertahankan untuk gameplay.
+- Latar kartun biru yang sudah ada dipertahankan di menu dan semua game; tidak diganti.
+- HUD gameplay dirapikan menjadi bilah game sentuh dengan indikator progres dan tombol kembali yang jelas.
+- Semua level hitung yang sebelumnya memakai mekanik colok kabel pilihan ganda dialihkan menjadi “Bengkel Angka”: pemain menyeret keping digit ke slot, dapat mengatur ulang, lalu memeriksa hasil.
+- Efek sukses memakai teks natural “Bagus!”, font sans-serif sistem, kartu datar, label “Level selesai”, serta tombol “LANJUT”; variasi Inggris seperti PERFECT/GG/SUPER dan gaya brush dihapus dari popup sukses.
+- Toast petunjuk menggunakan tipografi sans-serif yang lebih bersih dan label “CARA MAIN”.
+- Referensi asset latar lama yang hilang diarahkan ke aset laut kartun lokal dalam ZIP.
+- Menu, materi pelajaran, aset, dan navigasi lama dipertahankan.
+
+Membangun dan menjalankan:
+  node build.cjs
+  node serve.cjs
+  buka http://127.0.0.1:8123
+
+MP4 demo terpisah disertakan sebagai EDUCATCHGAMES_v35_full-gameplay.mp4.

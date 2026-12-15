@@ -1,0 +1,17 @@
+EDUCATCHGAMES v33 interactive cleanup
+
+Perubahan:
+- Background, ikon, layout canvas, menu, dan navigasi dipertahankan.
+- Modul civic yang sebelumnya berbasis ketuk pilihan diubah menjadi drag-and-drop ke zona aksi.
+- Drag yang salah dikembalikan dengan feedback; drag yang benar memicu progress, suara, getar, dan efek menang.
+- Build pipeline memasukkan src/v33.js.
+
+Build:
+  node build.cjs
+  node serve.cjs
+  buka http://127.0.0.1:8123
+
+Smoke test:
+- index.html berhasil dirender di Chromium headless.
+- build.cjs, serve.cjs lolos pemeriksaan sintaks Node.
+- MP4 gameplay dibuat pada 1280x720, H.264.

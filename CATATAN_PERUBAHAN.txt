@@ -1,0 +1,79 @@
+SatisEdu - varian game (src/ = sumber, sudah digabung ke index.html)
+- count  -> rain: buah jatuh dari atas; twist: kontrol KEBALIK, angin, keranjang kecil, ketuk buah gantung (keranjang bergerak)
+- sort   -> sling: ketapel, buah melambung ke keranjang sejenis
+- calc   -> ard (HANYA SMP/SMA): Arduino + lengan robot. Opsional Web Serial (Chrome/Edge): upload arduino/SatisEdu_Robot.ino
+- wipe   -> reveal: lap kaca berembun / gosok kartu
+- pour   -> pump: pompa air + tombol kuras
+- cut    -> tcut: pisau ayun, ketuk pas di garis pecahan
+- Level Sains & eksplorasi -> lab: mikroskop, bedah katak, uji pH, magnet, apung/tenggelam, gunung berapi (src/lab.js, lab2.js)
+- Tangan = telunjuk asli, teks & banner MISI gaya game mobile (src/gamefx.js)
+Level lama tetap ada (selang-seling), data/levels belum diubah.
+v3:
+- Semua teks instruksi dihapus (banner MISI, "Tahan untuk menuang", dll). Hanya petunjuk setelah 3x salah.
+- liq (tuang/pompa): 12 varian = botol miring | keran putar | pipet tetes x 4 bentuk gelas, cairan berpartikel (src/v3.js)
+- slice (potong): 18 varian = 6 benda (kue, roti, pita, coklat, sosis, agar) x 3 cara (seret pisau | guillotine | pisau berayun)
+v4 (src/v4.js): claw (capit crane, ganti tangkap buah), belt (ban berjalan, ganti sortir), crank (engkol tirai, ganti gosok), rot (saklar putar, ganti hitungan). Colok kabel asli tidak diubah.
+v5 (src/v5.js): body = rakit anatomi (organ torso, sistem pencernaan, rangka) menggantikan bedah katak & level bertema tubuh. Arduino (ard) dicabut dari matematika.
+v6 (src/v6.js, khusus SMP & SMA): simulasi per mapel ala PhET, menggantikan colok kabel/tuang/potong yang tidak nyambung dengan mapelnya.
+- balance  : Matematika -> neraca aljabar, seret bobot sampai seimbang, temukan x
+- proj     : Fisika/IPA -> meriam gerak parabola (sudut, kecepatan, Bumi/Mars/Bulan, tembok)
+- reactor  : Kimia/IPA -> setarakan persamaan reaksi (atom kiri vs kanan real-time)
+- order    : Inggris (susun kalimat), Indonesia, Sejarah/IPS, Biologi (proses), Informatika (algoritma) -> seret kartu berurutan
+- bucket   : Pancasila, PJOK, Agama, Seni, Ekonomi, Geografi, Kimia, Fisika, kosakata, fakta/opini -> pilah ke kategori
+- maze     : Informatika -> program robot dengan blok perintah
+SD & TK belum diubah.
+v7 (src/v7.js, SMP & SMA): circuit (hukum Ohm, 2 hambatan seri di SMA), punnett (persilangan Mendel), graph (garis SMP / parabola SMA), market (harga keseimbangan, 2 ronde dgn guncangan di SMA).
+IPA terpadu SMP dipecah label: "IPA · Fisika/Kimia/Biologi". Topik tiap level kini sesuai simulasinya.
+v8 (src/v8.js, TK & SD): frame (kotak hitung/penjumlahan), place (nilai tempat), frac (pecahan pizza), abc (eja kata gambar), pattern (pola gambar & bilangan), mixer (campur warna), simon (irama/ingatan), match (jodohkan pasangan) + banyak bank emoji untuk bucket/order.
+Semua mapel TK (10) & SD (10) kini punya simulasi sendiri. Fix v7: target arus rangkaian tidak lagi melebihi batas lampu.
+v9 (src/v9.js): layout landscape 800x450 (menu, mapel, grid, eksperimen). Menu baru: Kelas -> Mata pelajaran -> Level (dikelompokkan per mapel). Grade baru "Eksperimen": 12 bedah/anatomi (katak, ikan, burung, bunga, jantung, mata, daun, sel, lapisan bumi, gigi, paru) + 44 simulasi slider (Fisika, Kimia, Biologi, Bumi & Antariksa, Teknologi).
+Catatan: 1400 level lama masih bergambar portrait (400x700) dan tampil di tengah layar landscape.
+v10 (src/v10.js): semua level 'calc' (colok kabel) kini landscape; 44 eksperimen = colok kabel; bedah = seret organ ke label.
+v11 (src/v11.js): count/sort/pour/cut landscape; level pilihan-jawaban (c.q+c.o) dialihkan ke colok kabel landscape. 697 dari 1457 level (48%) sudah landscape.
+v12 (src/v12.js): organ bedah digambar bentuk asli hand-drawn 2D (jantung, hati, paru, lambung, usus, ginjal, insang, mata, daun, bunga, gigi, organel).
+v13 (src/v13.js): siluet badan hand-drawn asli: katak (kaki+mata), ikan (sirip+ekor), burung (sayap+kaki), torso, daun, sel, lapisan bumi.
+v14 (src/v14.js): level colok kabel non-matematika memakai bank soal sesuai mapel (Kimia, Biologi, Fisika, B.Indo, B.Inggris, Pancasila, Sejarah, Ekonomi, Informatika, Seni, PJOK, IPAS, TK) + skin ikon per mapel (tabung reaksi, tunas, buku, dll) menggantikan colokan listrik.
+v15 (src/v15.js): lab interaktif landscape - keran+butir garam (larut/jenuh/takar), pembakar+termometer, tumbuhan (siram+sinar), urutkan kartu sejarah/geografi; dipasang di mapel Kimia/Fisika/Biologi/IPAS/Sejarah/IPS/Geografi/Ekonomi kelas SD-SMA + grade Eksperimen.
+v16 (src/v16.js): maskot Kucing Ubi dari Cat_Sweet_Potato_Pack_v6 (menu: melambai/tunjuk/pegang ubi; main: menunjuk saat mulai, sorak saat menang, malu saat salah). PNG asli ada di assets/cat_pack/.
+v17 (src/v17.js): kucing Ubi di DALAM game (canvas): nongol setengah badan dari 4 sisi layar (bawah/atas pose hang/kiri/kanan), 17 pose, muncul saat level mulai, salah (malu), menang (lompat/tada), dan acak tiap 9-16 detik. Game portrait mendapat panel samping (mapel, judul, petunjuk) di layar landscape.
+v18 (src/v18.js): 4 alat baru (neraca/scl, langit siang-malam & fase bulan/sky, apung-tenggelam & telur garam/flt, campur warna/mix). Semua modul lama (bucket, order, match, simon, sobek kertas, dll) dialihkan: level bertopik sains/matematika/seni -> eksperimen landscape; mapel bahasa/PKN/agama/dll -> colok kabel bank soal landscape. Hasil: 1461/1461 level landscape (731 eksperimen interaktif, 730 colok kabel tematik). Kode modul lama tetap ada di index.html tapi tidak terpakai.
+v19 (src/v19.js + assets/ocean_bg.webp): BG laut (Ocean_BG) dipakai di semua scene (menu & semua eksperimen; meja coklat dihapus, objek berdiri di pasir); fase bulan tetap latar luar angkasa. Eksperimen NaCl baru: kristal garam jatuh & mengendap, sendok pengaduk mempercepat larut, ion Na+/Cl- terlihat bergerak, lampu hantaran listrik makin terang saat ion bertambah; skenario baru 'nyalakan lampu' dan 'larutan jenuh (aduk)'.
+v20 (src/v20.js): mekanik "susun huruf" bebas tanpa kotak untuk Bahasa Indonesia/Inggris, PKN, Agama, PJOK, Informatika, TK (730 level); menggantikan colok kabel soal.
+v21 (src/v21.js): rasa "satisfying" ala colok: kabel Verlet menempel di tiap huruf, tarikan elastis (spring lag + miring + stretch), magnet snap + glow, squash, percikan, getar & suara; lag/tilt juga pada kartu urut, anak timbangan, benda apung, organ bedah.
+Struktur: index.html (build final, semua kode sudah tergabung) + src/*.js (sumber per versi) + assets/ (latar laut & PNG kucing) + data/ + arduino/.
+v22 (src/v22.js): 3 mekanik bahasa baru bergantian dgn susun-kabel: tangkap huruf jatuh (keranjang berayun), ketapel (bidik+lintasan titik-titik), capit/crane (geser, lepas, capit, antar ke tabung). Emoji petunjuk diperbaiki (tidak pudar).
+v24 (src/v24.js, script terakhir di index.html): eksperimen per mapel menggantikan mekanik huruf/kabel berulang.
+- story: Bahasa -> susun kalimat kontekstual + balasan dialog (tidak lagi tangkap/ketapel/capit huruf terus-menerus).
+- civic: Pancasila/Agama -> pilih sikap, lihat dampaknya.
+- healthlab: PJOK -> atur usaha, amati denyut & zona latihan.
+- binary: Informatika -> nyalkan bit 8-bit, baca nilai desimal.
+- timeline: Sejarah -> telusuri rantai sebab-akibat; atlas: Geografi -> ketinggian vs iklim.
+- compose: Seni -> susun pola nada; molecule: Kimia -> rakit molekul sesuai valensi; ramp: Fisika -> bidang miring.
+- 602 level dipetakan ulang; modul lama (word/catch/sling/crane/calc/v15/v23) tetap ada untuk level lain.
+v27 (src/v27.js) — EDUCATCHGAMES:
+- Nama diganti: SatisEdu -> EDUCATCHGAMES (judul tab, menu, favicon).
+- Build dirapikan: base/index_base.html + src/v24..v27 lewat `node build.cjs` (duplikat blok v24/v26 yang bikin error "already declared" sudah dibuang).
+- Latar laut hand-drawn (garis tinta bergoyang 4fps, tekstur krayon, pasir, karang, rumput laut, ikan, gelembung) untuk SEMUA layar; mengisi penuh layar lebar (stage 800x450 tetap di tengah).
+- Kucing di menu duduk di gundukan pasir dan mengeluarkan gelembung; ikon level/mapel yang filenya tidak ada diganti ikon laut hand-drawn.
+- Juice: gelembung tiap tap/geser, nada pentatonik naik saat tap beruntun, hujan gelembung + arpeggio saat menang.
+- Ringan: shadowBlur dimatikan, DPR maks 2, resolusi turun otomatis kalau FPS jatuh; layar penuh + kunci landscape di HP; petunjuk putar layar di portrait.
+Jalankan: node serve.cjs lalu buka http://127.0.0.1:8123  | Build ulang: node build.cjs
+v28 (src/v28.js):
+- Menu baru ala game mobile: tile persegi besar border putih, ilustrasi memenuhi tile, pita label, HUD atas (bintang/medali), tab Belajar/Pencapaian, tombol home/kembali, scroll horizontal geser + inersia + roda mouse, animasi muncul elastis.
+- 14 ikon stiker hand-drawn (bintang, ikan, kerang, bintang laut, kepiting, gurita, penyu, paus, ubur-ubur, peti, jangkar, mutiara, piala, gulungan) + kucing untuk TK B.
+- Semua rr()/ci() di game lain otomatis bergaya stiker (outline tinta, highlight, bayangan); lantai/meja polos dibuang supaya pasir laut tampil.
+- Neraca digambar ulang: koin bobot 1/2/5, peti kayu 3 kg, balok kayu, penyangga, piring kuning (patch di build.cjs).
+v29 (src/v29.js): tone "natural" ala game kasual (234 Player Games / satisfying games) - latar laut hand-drawn diganti warna flat per mapel + lantai tipis (tanpa ikan, gelembung, rumput laut, sinar); kucing tidak lagi muncul acak di tengah game; teks pakai font bulat (Fredoka, fallback font sistem) putih + outline tipis, warna neon dibuang; tangan telunjuk hanya tampil saat pointer dipakai. Build: node build.cjs
+v29b (src/v28.js + v29.js): menu & shape mengikuti gaya 234 Player Games - latar pucat, tile warna solid dengan border putih tebal, ilustrasi memenuhi tile, pita label warna lebih gelap dari tile dengan teks warna terang senada, HUD/tab putih; semua rr()/ci() di game jadi flat (tanpa outline tinta/stiker, hanya sisi bawah lebih gelap).
+v29c: tile kelas pakai ikon asli dari Icons_* (bukan hewan bermata); tile level = angka besar; bintang/piala HUD flat; urutan aturan ikon mapel diperbaiki (Inggris, Informatika, Agama, PJOK dicek duluan).
+v29d: kata di mekanik susun kalimat (Bahasa) dipegang kucing lalu dilempar ke kotak jawaban.
+v29e: mekanik susun kalimat: kucing (9 pose dari upload) naik memegang kata, melempar ke kotak jawaban, lalu lompat & sorak. Aset: assets/cat2/*.webp
+v30: lapisan kucing-lempar global: kucing naik dari bawah/samping gantian memegang chip & melempar (saat menang, salah, dan tiap 6-10 detik saat main).
+v30: lapisan kucing-lempar global: kucing naik dari bawah/samping gantian memegang chip & melempar (saat menang, salah, dan tiap 6-10 detik saat main).
+v31: susun huruf (v21 up): huruf benar dilempar kucing ke slotnya; salah -> lemparan 'Coba lagi!'.
+v32: kucing diam saat melempar (tidak melompat); hanya benda yang terbang.
+
+v36 (src/v36.js): gameplay cat-first dan bebas teks/pilihan ganda. Kucing menjadi avatar yang mengikuti aksi pemain; sembilan pola interaksi fisik dirotasi pada seluruh level: usap kaca, tarik mainan, susun bentuk ke siluet, gulung cat, ketuk paku dengan palu, luruskan bingkai, tarik tirai, siram tanaman, dan dorong perahu. Layar permainan landscape 800x450, background kartun biru, UI ikon minimal, serta hitbox mengharuskan pemain menyentuh alat/benda sasaran. Sembilan pola lulus uji gesture; audit runtime 1.463 level tanpa error. Rekaman: recording/EDUCATCHGAMES_cat-first_gameplay.mp4.
+
+v37 (src/v37.js): v36 dicabut, modul materi asli kembali; kucing pendamping 20 pose reaktif di pojok pasir; v30 & v34 keluar dari build.
+v38: latar pola lab biru di semua layar; percakapan: kucing menangkap & melempar kartu satu per satu.

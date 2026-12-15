@@ -1,0 +1,4352 @@
+[
+ {
+  "id": "SMA11-001",
+  "grade": "SMA 11",
+  "level": 1,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "fungsi komposisi dan invers",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "f(x)=4x+(6). Nilai f(4) adalah…",
+   "a": "22",
+   "o": [
+    "10",
+    "22",
+    "24"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"2\"."
+  ],
+  "explainOnFail": "f(x)=4x+(6). Nilai f(4) adalah… Jawabannya: 22. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"fungsi komposisi dan invers\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"fungsi komposisi dan invers\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"fungsi komposisi dan invers\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-002",
+  "grade": "SMA 11",
+  "level": 2,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "trigonometri lanjutan",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "sin 30° = …",
+   "a": "1/2",
+   "o": [
+    "√3/2",
+    "1",
+    "1/2"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "sin 30° = … Jawabannya: 1/2. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"trigonometri lanjutan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"trigonometri lanjutan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"trigonometri lanjutan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-003",
+  "grade": "SMA 11",
+  "level": 3,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "lingkaran dan radian",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keliling lingkaran berjari-jari 21 cm (π=22/7) adalah… cm",
+   "a": "132",
+   "o": [
+    "132",
+    "66",
+    "136"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Keliling lingkaran berjari-jari 21 cm (π=22/7) adalah… cm Jawabannya: 132. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"lingkaran dan radian\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"lingkaran dan radian\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"lingkaran dan radian\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-004",
+  "grade": "SMA 11",
+  "level": 4,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "limit fungsi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "f(x)=7x+(2). Nilai f(5) adalah…",
+   "a": "37",
+   "o": [
+    "37",
+    "33",
+    "39"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"3\"."
+  ],
+  "explainOnFail": "f(x)=7x+(2). Nilai f(5) adalah… Jawabannya: 37. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"limit fungsi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"limit fungsi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"limit fungsi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-005",
+  "grade": "SMA 11",
+  "level": 5,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "turunan fungsi aljabar",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "4x + 15 = 23. Nilai x adalah…",
+   "a": "2",
+   "o": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"2\"."
+  ],
+  "explainOnFail": "4x + 15 = 23. Nilai x adalah… Jawabannya: 2. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"turunan fungsi aljabar\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"turunan fungsi aljabar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"turunan fungsi aljabar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-006",
+  "grade": "SMA 11",
+  "level": 6,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "aplikasi turunan",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "f(x)=6x², f′(2) = …",
+   "a": "24",
+   "o": [
+    "12",
+    "24",
+    "26"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"2\"."
+  ],
+  "explainOnFail": "f(x)=6x², f′(2) = … Jawabannya: 24. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"aplikasi turunan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"aplikasi turunan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"aplikasi turunan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-007",
+  "grade": "SMA 11",
+  "level": 7,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "matriks",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Determinan matriks [[5,9],[9,7]] adalah…",
+   "a": "-46",
+   "o": [
+    "116",
+    "-44",
+    "-46"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"-\"."
+  ],
+  "explainOnFail": "Determinan matriks [[5,9],[9,7]] adalah… Jawabannya: -46. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"matriks\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"matriks\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"matriks\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-008",
+  "grade": "SMA 11",
+  "level": 8,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "program linear",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "4x + 9 = 13. Nilai x adalah…",
+   "a": "1",
+   "o": [
+    "2",
+    "1",
+    "0"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "4x + 9 = 13. Nilai x adalah… Jawabannya: 1. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"program linear\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"program linear\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"program linear\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-009",
+  "grade": "SMA 11",
+  "level": 9,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "statistika bivariat",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Rata-rata dari [8, 14, 6, 3, 2] adalah…",
+   "a": "6.6",
+   "o": [
+    "6.6",
+    "6",
+    "7.6"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"6\"."
+  ],
+  "explainOnFail": "Rata-rata dari [8, 14, 6, 3, 2] adalah… Jawabannya: 6.6. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"statistika bivariat\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"statistika bivariat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"statistika bivariat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-010",
+  "grade": "SMA 11",
+  "level": 10,
+  "band": "SMA",
+  "subject": "Matematika",
+  "conceptTag": "peluang bersyarat pengantar",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Dari 6 kelereng, 3 berwarna merah. Peluang mengambil merah adalah…",
+   "a": "3/6",
+   "o": [
+    "1/6",
+    "3/6",
+    "3/6 (lain)"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"3\"."
+  ],
+  "explainOnFail": "Dari 6 kelereng, 3 berwarna merah. Peluang mengambil merah adalah… Jawabannya: 3/6. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Matematika difokuskan pada \"peluang bersyarat pengantar\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"peluang bersyarat pengantar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"peluang bersyarat pengantar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Mathematics",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-011",
+  "grade": "SMA 11",
+  "level": 11,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: menyimak informasi dan instruksi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, informasi penting ditangkap dengan…",
+   "a": "Mendengarkan kata kunci siapa-apa-di mana",
+   "o": [
+    "Mendengarkan kata kunci siapa-apa-di mana",
+    "Menebak tanpa mendengar",
+    "Menghafal semua kata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, informasi penting ditangkap dengan… Jawabannya: Mendengarkan kata kunci siapa-apa-di mana. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: menyimak informasi dan instruksi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: menyimak informasi dan instruksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: menyimak informasi dan instruksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-012",
+  "grade": "SMA 11",
+  "level": 12,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: kosakata dan makna kata",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Makna konotatif \"buah tangan\" adalah…",
+   "a": "Oleh-oleh",
+   "o": [
+    "Buah di tangan",
+    "Oleh-oleh",
+    "Tangan yang kotor"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"O\"."
+  ],
+  "explainOnFail": "Makna konotatif \"buah tangan\" adalah… Jawabannya: Oleh-oleh. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: kosakata dan makna kata\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: kosakata dan makna kata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: kosakata dan makna kata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-013",
+  "grade": "SMA 11",
+  "level": 13,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: membaca teks narasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Unsur utama teks narasi antara lain…",
+   "a": "Tokoh, latar dan alur cerita",
+   "o": [
+    "Daftar harga",
+    "Tokoh, latar dan alur cerita",
+    "Data dan grafik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Unsur utama teks narasi antara lain… Jawabannya: Tokoh, latar dan alur cerita. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: membaca teks narasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: membaca teks narasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: membaca teks narasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-014",
+  "grade": "SMA 11",
+  "level": 14,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: membaca teks informasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Teks informasi terutama berisi…",
+   "a": "Fakta dan data yang jelas",
+   "o": [
+    "Pantun lucu",
+    "Khayalan tokoh",
+    "Fakta dan data yang jelas"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"F\"."
+  ],
+  "explainOnFail": "Teks informasi terutama berisi… Jawabannya: Fakta dan data yang jelas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: membaca teks informasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: membaca teks informasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: membaca teks informasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-015",
+  "grade": "SMA 11",
+  "level": 15,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: menemukan gagasan utama",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Gagasan utama paragraf terdapat pada…",
+   "a": "Kalimat utama",
+   "o": [
+    "Kalimat utama",
+    "Kata terakhir saja",
+    "Judul selalu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Gagasan utama paragraf terdapat pada… Jawabannya: Kalimat utama. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: menemukan gagasan utama\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: menemukan gagasan utama\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: menemukan gagasan utama\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-016",
+  "grade": "SMA 11",
+  "level": 16,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: menyusun kalimat efektif",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat efektif harus…",
+   "a": "Jelas, hemat kata dan bersubjek-predikat lengkap",
+   "o": [
+    "Menggunakan kata asing semua",
+    "Panjang dan bertele-tele",
+    "Jelas, hemat kata dan bersubjek-predikat lengkap"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat efektif harus… Jawabannya: Jelas, hemat kata dan bersubjek-predikat lengkap. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: menyusun kalimat efektif\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: menyusun kalimat efektif\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: menyusun kalimat efektif\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-017",
+  "grade": "SMA 11",
+  "level": 17,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: menulis paragraf/teks",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Paragraf yang baik tersusun dari…",
+   "a": "Beberapa kalimat dengan satu ide pokok",
+   "o": [
+    "Satu kata saja",
+    "Beberapa kalimat dengan satu ide pokok",
+    "Kata-kata acak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Paragraf yang baik tersusun dari… Jawabannya: Beberapa kalimat dengan satu ide pokok. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: menulis paragraf/teks\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: menulis paragraf/teks\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: menulis paragraf/teks\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-018",
+  "grade": "SMA 11",
+  "level": 18,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: berbicara dan presentasi",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Saat presentasi, penyaji sebaiknya…",
+   "a": "Berbicara jelas menghadap pendengar",
+   "o": [
+    "Membaca membelakangi pendengar",
+    "Berbicara jelas menghadap pendengar",
+    "Berbisik pelan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Saat presentasi, penyaji sebaiknya… Jawabannya: Berbicara jelas menghadap pendengar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: berbicara dan presentasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: berbicara dan presentasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: berbicara dan presentasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-019",
+  "grade": "SMA 11",
+  "level": 19,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: mengenali fakta dan opini",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalimat fakta adalah…",
+   "a": "Jakarta adalah ibu kota Indonesia",
+   "o": [
+    "Jakarta adalah ibu kota Indonesia",
+    "Jakarta kota paling indah",
+    "Aku suka Jakarta"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Kalimat fakta adalah… Jawabannya: Jakarta adalah ibu kota Indonesia. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: mengenali fakta dan opini\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: mengenali fakta dan opini\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: mengenali fakta dan opini\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-020",
+  "grade": "SMA 11",
+  "level": 20,
+  "band": "SMA",
+  "subject": "Bahasa Indonesia",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: menanggapi teks secara kritis",
+  "difficulty": 1,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Tanggapan kritis terhadap teks sebaiknya disertai…",
+   "a": "Alasan dan bukti",
+   "o": [
+    "Emosi saja",
+    "Tuduhan tanpa dasar",
+    "Alasan dan bukti"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Tanggapan kritis terhadap teks sebaiknya disertai… Jawabannya: Alasan dan bukti. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Indonesia difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: menanggapi teks secara kritis\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: menanggapi teks secara kritis\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: menanggapi teks secara kritis\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-021",
+  "grade": "SMA 11",
+  "level": 21,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: classroom language and everyday expressions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"Buka bukumu!\" adalah…",
+   "a": "Open your book!",
+   "o": [
+    "Write your name!",
+    "Close your book!",
+    "Open your book!"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"O\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"Buka bukumu!\" adalah… Jawabannya: Open your book!. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: classroom language and everyday expressions\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: classroom language and everyday expressions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: classroom language and everyday expressions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-022",
+  "grade": "SMA 11",
+  "level": 22,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: vocabulary: people, places and things",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"siswa\" adalah…",
+   "a": "Student",
+   "o": [
+    "Friend",
+    "Student",
+    "Teacher"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"siswa\" adalah… Jawabannya: Student. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: vocabulary: people, places and things\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: vocabulary: people, places and things\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: vocabulary: people, places and things\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-023",
+  "grade": "SMA 11",
+  "level": 23,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: listening for key information",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Saat menyimak, kata kunci berguna untuk…",
+   "a": "Menangkap informasi penting",
+   "o": [
+    "Mengingat semua kata",
+    "Menangkap informasi penting",
+    "Menebak isi tanpa mendengar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Saat menyimak, kata kunci berguna untuk… Jawabannya: Menangkap informasi penting. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: listening for key information\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: listening for key information\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: listening for key information\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-024",
+  "grade": "SMA 11",
+  "level": 24,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: reading short functional texts",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Tulisan \"No littering\" artinya…",
+   "a": "Dilarang buang sampah",
+   "o": [
+    "Dilarang berlari",
+    "Jangan berisik",
+    "Dilarang buang sampah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Tulisan \"No littering\" artinya… Jawabannya: Dilarang buang sampah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: reading short functional texts\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: reading short functional texts\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: reading short functional texts\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-025",
+  "grade": "SMA 11",
+  "level": 25,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: describing people and objects",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bahasa Inggris \"tinggi\" (orang)…",
+   "a": "Tall",
+   "o": [
+    "Tall",
+    "Big",
+    "Short"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Bahasa Inggris \"tinggi\" (orang)… Jawabannya: Tall. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: describing people and objects\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: describing people and objects\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: describing people and objects\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-026",
+  "grade": "SMA 11",
+  "level": 26,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: asking and answering questions",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Kata tanya untuk menanyakan orang…",
+   "a": "Who",
+   "o": [
+    "Who",
+    "Where",
+    "Why"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"W\"."
+  ],
+  "explainOnFail": "Kata tanya untuk menanyakan orang… Jawabannya: Who. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: asking and answering questions\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: asking and answering questions\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: asking and answering questions\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-027",
+  "grade": "SMA 11",
+  "level": 27,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: simple sentence construction",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "She ___ a student.",
+   "a": "is",
+   "o": [
+    "am",
+    "are",
+    "is"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"i\"."
+  ],
+  "explainOnFail": "She ___ a student. Jawabannya: is. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: simple sentence construction\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: simple sentence construction\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: simple sentence construction\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-028",
+  "grade": "SMA 11",
+  "level": 28,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: telling events and experiences",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Last night we ___ a movie.",
+   "a": "watched",
+   "o": [
+    "watch",
+    "watching",
+    "watched"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"w\"."
+  ],
+  "explainOnFail": "Last night we ___ a movie. Jawabannya: watched. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: telling events and experiences\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: telling events and experiences\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: telling events and experiences\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-029",
+  "grade": "SMA 11",
+  "level": 29,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: writing a short text",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "Bagian surat yang berisi nama pengirim di…",
+   "a": "Kepala surat",
+   "o": [
+    "Lampiran",
+    "Kepala surat",
+    "Tanda tangan saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Bagian surat yang berisi nama pengirim di… Jawabannya: Kepala surat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: writing a short text\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: writing a short text\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: writing a short text\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-030",
+  "grade": "SMA 11",
+  "level": 30,
+  "band": "SMA",
+  "subject": "Bahasa Inggris",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: speaking interaction and pronunciation",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Choose the correct answer!"
+   }
+  },
+  "config": {
+   "q": "\"Thank you\" dibalas…",
+   "a": "You are welcome",
+   "o": [
+    "Sorry",
+    "You are welcome",
+    "Good luck"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"Y\"."
+  ],
+  "explainOnFail": "\"Thank you\" dibalas… Jawabannya: You are welcome. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Bahasa Inggris difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: speaking interaction and pronunciation\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: speaking interaction and pronunciation\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: speaking interaction and pronunciation\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "English",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-031",
+  "grade": "SMA 11",
+  "level": 31,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "fluida dinamis",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Momentum adalah hasil kali…",
+   "a": "Massa × kecepatan",
+   "o": [
+    "Massa × percepatan",
+    "Gaya × waktu",
+    "Massa × kecepatan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Momentum adalah hasil kali… Jawabannya: Massa × kecepatan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"fluida dinamis\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"fluida dinamis\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"fluida dinamis\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-032",
+  "grade": "SMA 11",
+  "level": 32,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "gelombang mekanik dan bunyi",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bunyi dihasilkan oleh benda yang…",
+   "a": "Bergetar",
+   "o": [
+    "Berat",
+    "Berwarna cerah",
+    "Bergetar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Bunyi dihasilkan oleh benda yang… Jawabannya: Bergetar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"gelombang mekanik dan bunyi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"gelombang mekanik dan bunyi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"gelombang mekanik dan bunyi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-033",
+  "grade": "SMA 11",
+  "level": 33,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "cahaya dan alat optik",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Alat untuk melihat jauh adalah…",
+   "a": "Lensa teleskop/mikroskop",
+   "o": [
+    "Kaca pembesar saja",
+    "Lensa teleskop/mikroskop",
+    "Cermin datar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Alat untuk melihat jauh adalah… Jawabannya: Lensa teleskop/mikroskop. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"cahaya dan alat optik\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"cahaya dan alat optik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"cahaya dan alat optik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-034",
+  "grade": "SMA 11",
+  "level": 34,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "listrik arus searah",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Arus 6 A melalui hambatan 4 ohm. Tegangan V=I×R adalah… volt",
+   "a": "24",
+   "o": [
+    "20",
+    "24",
+    "30"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"2\"."
+  ],
+  "explainOnFail": "Arus 6 A melalui hambatan 4 ohm. Tegangan V=I×R adalah… volt Jawabannya: 24. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"listrik arus searah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"listrik arus searah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"listrik arus searah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-035",
+  "grade": "SMA 11",
+  "level": 35,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "rangkaian arus bolak-balik pengantar",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Satuan tegangan listrik…",
+   "a": "Volt",
+   "o": [
+    "Ohm",
+    "Volt",
+    "Ampere"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"V\"."
+  ],
+  "explainOnFail": "Satuan tegangan listrik… Jawabannya: Volt. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"rangkaian arus bolak-balik pengantar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"rangkaian arus bolak-balik pengantar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"rangkaian arus bolak-balik pengantar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-036",
+  "grade": "SMA 11",
+  "level": 36,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "kemagnetan dan induksi elektromagnetik",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Magnet menarik benda dari bahan…",
+   "a": "Besi/baja",
+   "o": [
+    "Kayu",
+    "Besi/baja",
+    "Plastik"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Magnet menarik benda dari bahan… Jawabannya: Besi/baja. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"kemagnetan dan induksi elektromagnetik\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"kemagnetan dan induksi elektromagnetik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"kemagnetan dan induksi elektromagnetik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-037",
+  "grade": "SMA 11",
+  "level": 37,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "termodinamika gas ideal",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Energi dalam gas bergantung pada…",
+   "a": "Suhu",
+   "o": [
+    "Warna tabung",
+    "Tekanan saja",
+    "Suhu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Energi dalam gas bergantung pada… Jawabannya: Suhu. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"termodinamika gas ideal\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"termodinamika gas ideal\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"termodinamika gas ideal\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-038",
+  "grade": "SMA 11",
+  "level": 38,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "karakteristik gelombang dan pemantulan",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bunyi dihasilkan oleh benda yang…",
+   "a": "Bergetar",
+   "o": [
+    "Berat",
+    "Berwarna cerah",
+    "Bergetar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Bunyi dihasilkan oleh benda yang… Jawabannya: Bergetar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"karakteristik gelombang dan pemantulan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"karakteristik gelombang dan pemantulan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"karakteristik gelombang dan pemantulan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-039",
+  "grade": "SMA 11",
+  "level": 39,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "kalor dan perubahan wujud",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalor untuk mengubah es menjadi air disebut kalor…",
+   "a": "Laten lebur",
+   "o": [
+    "Jenis",
+    "Spesifik",
+    "Laten lebur"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Kalor untuk mengubah es menjadi air disebut kalor… Jawabannya: Laten lebur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"kalor dan perubahan wujud\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"kalor dan perubahan wujud\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"kalor dan perubahan wujud\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-040",
+  "grade": "SMA 11",
+  "level": 40,
+  "band": "SMA",
+  "subject": "Fisika",
+  "conceptTag": "sumber energi listrik",
+  "difficulty": 2,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Satuan tegangan listrik…",
+   "a": "Volt",
+   "o": [
+    "Ohm",
+    "Ampere",
+    "Volt"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"V\"."
+  ],
+  "explainOnFail": "Satuan tegangan listrik… Jawabannya: Volt. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Fisika difokuskan pada \"sumber energi listrik\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sumber energi listrik\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sumber energi listrik\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-041",
+  "grade": "SMA 11",
+  "level": 41,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "termokimia dan entalpi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kalor untuk mengubah es menjadi air disebut kalor…",
+   "a": "Laten lebur",
+   "o": [
+    "Spesifik",
+    "Laten lebur",
+    "Jenis"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Kalor untuk mengubah es menjadi air disebut kalor… Jawabannya: Laten lebur. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"termokimia dan entalpi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"termokimia dan entalpi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"termokimia dan entalpi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-042",
+  "grade": "SMA 11",
+  "level": 42,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "laju reaksi dan faktor laju",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Katalis berfungsi…",
+   "a": "Mempercepat reaksi tanpa habis terpakai",
+   "o": [
+    "Memperlambat reaksi",
+    "Mempercepat reaksi tanpa habis terpakai",
+    "Mengubah produk"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Katalis berfungsi… Jawabannya: Mempercepat reaksi tanpa habis terpakai. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"laju reaksi dan faktor laju\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"laju reaksi dan faktor laju\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"laju reaksi dan faktor laju\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-043",
+  "grade": "SMA 11",
+  "level": 43,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "kesetimbangan kimia dan tetapan kesetimbangan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pergeseran kesetimbangan oleh tekanan mengikuti asas…",
+   "a": "Le Chatelier",
+   "o": [
+    "Ohm",
+    "Le Chatelier",
+    "Newton"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Pergeseran kesetimbangan oleh tekanan mengikuti asas… Jawabannya: Le Chatelier. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"kesetimbangan kimia dan tetapan kesetimbangan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"kesetimbangan kimia dan tetapan kesetimbangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"kesetimbangan kimia dan tetapan kesetimbangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-044",
+  "grade": "SMA 11",
+  "level": 44,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "asam dan basa: teori dan pH",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Indikator universal menunjukkan pH dengan…",
+   "a": "Perubahan warna",
+   "o": [
+    "Endapan",
+    "Bau",
+    "Perubahan warna"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Indikator universal menunjukkan pH dengan… Jawabannya: Perubahan warna. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"asam dan basa: teori dan pH\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"asam dan basa: teori dan pH\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"asam dan basa: teori dan pH\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-045",
+  "grade": "SMA 11",
+  "level": 45,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "hidrolisis garam",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Larutan asam terasa…",
+   "a": "Asam/kecut",
+   "o": [
+    "Asam/kecut",
+    "Manis",
+    "Asin selalu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Larutan asam terasa… Jawabannya: Asam/kecut. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"hidrolisis garam\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"hidrolisis garam\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"hidrolisis garam\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-046",
+  "grade": "SMA 11",
+  "level": 46,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "larutan penyangga",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "pH larutan netral adalah…",
+   "a": "7",
+   "o": [
+    "7",
+    "0",
+    "14"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"7\"."
+  ],
+  "explainOnFail": "pH larutan netral adalah… Jawabannya: 7. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"larutan penyangga\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"larutan penyangga\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"larutan penyangga\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-047",
+  "grade": "SMA 11",
+  "level": 47,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "kelarutan dan hasil kali kelarutan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Ksp adalah tetapan…",
+   "a": "Hasil kali kelarutan",
+   "o": [
+    "Hasil kali kelarutan",
+    "pH",
+    "Kecepatan reaksi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"H\"."
+  ],
+  "explainOnFail": "Ksp adalah tetapan… Jawabannya: Hasil kali kelarutan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"kelarutan dan hasil kali kelarutan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"kelarutan dan hasil kali kelarutan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"kelarutan dan hasil kali kelarutan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-048",
+  "grade": "SMA 11",
+  "level": 48,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "koloid dan sistem dispersi",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Koloid adalah campuran…",
+   "a": "Partikel tersebar halus tidak mengendap",
+   "o": [
+    "Dua benda padat",
+    "Gas dan angin",
+    "Partikel tersebar halus tidak mengendap"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Koloid adalah campuran… Jawabannya: Partikel tersebar halus tidak mengendap. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"koloid dan sistem dispersi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"koloid dan sistem dispersi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"koloid dan sistem dispersi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-049",
+  "grade": "SMA 11",
+  "level": 49,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "elektrokimia: sel volta pengantar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sel volta mengubah energi…",
+   "a": "Kimia menjadi listrik",
+   "o": [
+    "Kimia menjadi listrik",
+    "Cahaya menjadi panas",
+    "Listrik menjadi gerak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Sel volta mengubah energi… Jawabannya: Kimia menjadi listrik. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"elektrokimia: sel volta pengantar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"elektrokimia: sel volta pengantar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"elektrokimia: sel volta pengantar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-050",
+  "grade": "SMA 11",
+  "level": 50,
+  "band": "SMA",
+  "subject": "Kimia",
+  "conceptTag": "kimia unsur utama dan transisi pengantar",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Molekul oksigen terdiri dari…",
+   "a": "Dua atom oksigen",
+   "o": [
+    "Besi",
+    "Satu atom",
+    "Dua atom oksigen"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Molekul oksigen terdiri dari… Jawabannya: Dua atom oksigen. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Kimia difokuskan pada \"kimia unsur utama dan transisi pengantar\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"kimia unsur utama dan transisi pengantar\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"kimia unsur utama dan transisi pengantar\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-051",
+  "grade": "SMA 11",
+  "level": 51,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sel: struktur dan organelnya",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Organel fotosintesis pada sel tumbuhan…",
+   "a": "Kloroplas",
+   "o": [
+    "Mitokondria",
+    "Kloroplas",
+    "Vakuola"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Organel fotosintesis pada sel tumbuhan… Jawabannya: Kloroplas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sel: struktur dan organelnya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sel: struktur dan organelnya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sel: struktur dan organelnya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-052",
+  "grade": "SMA 11",
+  "level": 52,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "membran sel dan transpor zat",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Bagian sel pengendali aktivitas sel…",
+   "a": "Inti sel (nukleus)",
+   "o": [
+    "Inti sel (nukleus)",
+    "Membran sel",
+    "Sitoplasma"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"I\"."
+  ],
+  "explainOnFail": "Bagian sel pengendali aktivitas sel… Jawabannya: Inti sel (nukleus). Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"membran sel dan transpor zat\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"membran sel dan transpor zat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"membran sel dan transpor zat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-053",
+  "grade": "SMA 11",
+  "level": 53,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "jaringan tumbuhan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Jaringan otot rangka bergerak secara…",
+   "a": "Sadar",
+   "o": [
+    "Refleks saja",
+    "Sadar",
+    "Tidak sadar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Jaringan otot rangka bergerak secara… Jawabannya: Sadar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"jaringan tumbuhan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"jaringan tumbuhan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"jaringan tumbuhan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-054",
+  "grade": "SMA 11",
+  "level": 54,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "jaringan hewan dan otot",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Jaringan otot rangka bergerak secara…",
+   "a": "Sadar",
+   "o": [
+    "Refleks saja",
+    "Tidak sadar",
+    "Sadar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Jaringan otot rangka bergerak secara… Jawabannya: Sadar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"jaringan hewan dan otot\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"jaringan hewan dan otot\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"jaringan hewan dan otot\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-055",
+  "grade": "SMA 11",
+  "level": 55,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sistem gerak manusia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Alat gerak pasif manusia…",
+   "a": "Tulang",
+   "o": [
+    "Kulit",
+    "Tulang",
+    "Otot"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Alat gerak pasif manusia… Jawabannya: Tulang. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sistem gerak manusia\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sistem gerak manusia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sistem gerak manusia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-056",
+  "grade": "SMA 11",
+  "level": 56,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sistem pencernaan manusia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Enzim amilase bekerja mengubah…",
+   "a": "Zat tepung menjadi gula",
+   "o": [
+    "Protein menjadi asam amino",
+    "Lemak menjadi asam lemak",
+    "Zat tepung menjadi gula"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"Z\"."
+  ],
+  "explainOnFail": "Enzim amilase bekerja mengubah… Jawabannya: Zat tepung menjadi gula. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sistem pencernaan manusia\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sistem pencernaan manusia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sistem pencernaan manusia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-057",
+  "grade": "SMA 11",
+  "level": 57,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sistem peredaran darah",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Organ pemompa darah…",
+   "a": "Jantung",
+   "o": [
+    "Hati",
+    "Jantung",
+    "Paru-paru"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Organ pemompa darah… Jawabannya: Jantung. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sistem peredaran darah\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sistem peredaran darah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sistem peredaran darah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-058",
+  "grade": "SMA 11",
+  "level": 58,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sistem pernapasan",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pertukaran gas di paru terjadi di…",
+   "a": "Alveolus",
+   "o": [
+    "Alveolus",
+    "Trakea",
+    "Bronkus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Pertukaran gas di paru terjadi di… Jawabannya: Alveolus. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sistem pernapasan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sistem pernapasan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sistem pernapasan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-059",
+  "grade": "SMA 11",
+  "level": 59,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sistem saraf dan indra",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Alat indra untuk melihat adalah…",
+   "a": "Mata",
+   "o": [
+    "Telinga",
+    "Mata",
+    "Hidung"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Alat indra untuk melihat adalah… Jawabannya: Mata. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sistem saraf dan indra\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sistem saraf dan indra\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sistem saraf dan indra\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-060",
+  "grade": "SMA 11",
+  "level": 60,
+  "band": "SMA",
+  "subject": "Biologi",
+  "conceptTag": "sistem hormon dan reproduksi manusia",
+  "difficulty": 3,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Hormon insulin dihasilkan pankreas untuk mengatur…",
+   "a": "Gula darah",
+   "o": [
+    "Gula darah",
+    "Suhu tubuh",
+    "Tekanan darah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"G\"."
+  ],
+  "explainOnFail": "Hormon insulin dihasilkan pankreas untuk mengatur… Jawabannya: Gula darah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Biologi difokuskan pada \"sistem hormon dan reproduksi manusia\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Ingat-ingat materi pada judul level.",
+   "contoh": "Terapkan \"sistem hormon dan reproduksi manusia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"sistem hormon dan reproduksi manusia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Science",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-061",
+  "grade": "SMA 11",
+  "level": 61,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: konsep ruang, tempat dan peta",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Skala peta 1:100.000 artinya 1 cm di peta = … km asli",
+   "a": "1 km",
+   "o": [
+    "1 km",
+    "100 km",
+    "10 km"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Skala peta 1:100.000 artinya 1 cm di peta = … km asli Jawabannya: 1 km. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: konsep ruang, tempat dan peta\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: konsep ruang, tempat dan peta\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: konsep ruang, tempat dan peta\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-062",
+  "grade": "SMA 11",
+  "level": 62,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: lingkungan fisik dan manusia",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mitigasi banjir dapat dilakukan dengan…",
+   "a": "Menjaga daerah resapan dan sungai bersih",
+   "o": [
+    "Membuang sampah ke sungai",
+    "Menjaga daerah resapan dan sungai bersih",
+    "Menimbun sungai"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Mitigasi banjir dapat dilakukan dengan… Jawabannya: Menjaga daerah resapan dan sungai bersih. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: lingkungan fisik dan manusia\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: lingkungan fisik dan manusia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: lingkungan fisik dan manusia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-063",
+  "grade": "SMA 11",
+  "level": 63,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: kronologi dan sumber sejarah",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kronologi membantu kita memahami…",
+   "a": "Urutan peristiwa secara runtut",
+   "o": [
+    "Nama kota",
+    "Warna bendera",
+    "Urutan peristiwa secara runtut"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"U\"."
+  ],
+  "explainOnFail": "Kronologi membantu kita memahami… Jawabannya: Urutan peristiwa secara runtut. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: kronologi dan sumber sejarah\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: kronologi dan sumber sejarah\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: kronologi dan sumber sejarah\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-064",
+  "grade": "SMA 11",
+  "level": 64,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: peradaban awal",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kronologi membantu kita memahami…",
+   "a": "Urutan peristiwa secara runtut",
+   "o": [
+    "Urutan peristiwa secara runtut",
+    "Warna bendera",
+    "Nama kota"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"U\"."
+  ],
+  "explainOnFail": "Kronologi membantu kita memahami… Jawabannya: Urutan peristiwa secara runtut. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: peradaban awal\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: peradaban awal\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: peradaban awal\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-065",
+  "grade": "SMA 11",
+  "level": 65,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: sejarah Indonesia",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sumber sejarah primer adalah…",
+   "a": "Saksi mata/dokumen asli zaman itu",
+   "o": [
+    "Ramalan",
+    "Cerita turun-temurun saja",
+    "Saksi mata/dokumen asli zaman itu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"S\"."
+  ],
+  "explainOnFail": "Sumber sejarah primer adalah… Jawabannya: Saksi mata/dokumen asli zaman itu. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: sejarah Indonesia\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: sejarah Indonesia\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: sejarah Indonesia\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-066",
+  "grade": "SMA 11",
+  "level": 66,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: geografi penduduk dan migrasi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Migrasi adalah…",
+   "a": "Perpindahan penduduk antarwilayah",
+   "o": [
+    "Perpindahan penduduk antarwilayah",
+    "Perdagangan",
+    "Perjalanan wisata"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Migrasi adalah… Jawabannya: Perpindahan penduduk antarwilayah. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: geografi penduduk dan migrasi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: geografi penduduk dan migrasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: geografi penduduk dan migrasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-067",
+  "grade": "SMA 11",
+  "level": 67,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: sumber daya dan pembangunan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pemanfaatan sumber daya harus…",
+   "a": "Bijak agar berkelanjutan",
+   "o": [
+    "Bijak agar berkelanjutan",
+    "Dihabiskan sekaligus",
+    "Boros"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Pemanfaatan sumber daya harus… Jawabannya: Bijak agar berkelanjutan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: sumber daya dan pembangunan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: sumber daya dan pembangunan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: sumber daya dan pembangunan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-068",
+  "grade": "SMA 11",
+  "level": 68,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: perubahan iklim dan risiko bencana",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Wilayah pegunungan suhunya…",
+   "a": "Lebih dingin",
+   "o": [
+    "Lebih panas dari pantai",
+    "Sama selalu",
+    "Lebih dingin"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Wilayah pegunungan suhunya… Jawabannya: Lebih dingin. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: perubahan iklim dan risiko bencana\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: perubahan iklim dan risiko bencana\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: perubahan iklim dan risiko bencana\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-069",
+  "grade": "SMA 11",
+  "level": 69,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: sejarah dunia dan keterhubungan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Fungsi uang sebagai…",
+   "a": "Alat tukar dan penyimpan nilai",
+   "o": [
+    "Alat tukar dan penyimpan nilai",
+    "Mainan",
+    "Hiasan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Fungsi uang sebagai… Jawabannya: Alat tukar dan penyimpan nilai. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: sejarah dunia dan keterhubungan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: sejarah dunia dan keterhubungan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: sejarah dunia dan keterhubungan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-070",
+  "grade": "SMA 11",
+  "level": 70,
+  "band": "SMA",
+  "subject": "Sejarah & geografi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: analisis isu lokal-global",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Masalah sosial diselesaikan dengan…",
+   "a": "Kerja sama dan kebijakan yang tepat",
+   "o": [
+    "Menyalahkan satu pihak",
+    "Kerja sama dan kebijakan yang tepat",
+    "Mengabaikan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Masalah sosial diselesaikan dengan… Jawabannya: Kerja sama dan kebijakan yang tepat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Sejarah & geografi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: analisis isu lokal-global\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: analisis isu lokal-global\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: analisis isu lokal-global\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-071",
+  "grade": "SMA 11",
+  "level": 71,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: kebutuhan, kelangkaan dan pilihan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kebutuhan manusia yang tidak terbatas menuntut…",
+   "a": "Pengelolaan yang bijak karena sumber terbatas",
+   "o": [
+    "Pengelolaan yang bijak karena sumber terbatas",
+    "Pemborosan",
+    "Mengambil semua yang ada"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Kebutuhan manusia yang tidak terbatas menuntut… Jawabannya: Pengelolaan yang bijak karena sumber terbatas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: kebutuhan, kelangkaan dan pilihan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: kebutuhan, kelangkaan dan pilihan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: kebutuhan, kelangkaan dan pilihan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-072",
+  "grade": "SMA 11",
+  "level": 72,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: perilaku konsumen dan produsen",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Konsumen adalah pihak yang…",
+   "a": "Membeli/menggunakan barang dan jasa",
+   "o": [
+    "Membeli/menggunakan barang dan jasa",
+    "Memproduksi barang",
+    "Mengatur pasar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Konsumen adalah pihak yang… Jawabannya: Membeli/menggunakan barang dan jasa. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: perilaku konsumen dan produsen\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: perilaku konsumen dan produsen\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: perilaku konsumen dan produsen\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-073",
+  "grade": "SMA 11",
+  "level": 73,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: pasar dan pembentukan harga",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Pasar adalah tempat…",
+   "a": "Terjadinya transaksi jual beli",
+   "o": [
+    "Terjadinya transaksi jual beli",
+    "Rumah saja",
+    "Sekolah"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Pasar adalah tempat… Jawabannya: Terjadinya transaksi jual beli. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: pasar dan pembentukan harga\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: pasar dan pembentukan harga\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: pasar dan pembentukan harga\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-074",
+  "grade": "SMA 11",
+  "level": 74,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: uang, bank dan literasi keuangan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Fungsi uang sebagai…",
+   "a": "Alat tukar dan penyimpan nilai",
+   "o": [
+    "Mainan",
+    "Hiasan",
+    "Alat tukar dan penyimpan nilai"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Fungsi uang sebagai… Jawabannya: Alat tukar dan penyimpan nilai. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: uang, bank dan literasi keuangan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: uang, bank dan literasi keuangan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: uang, bank dan literasi keuangan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-075",
+  "grade": "SMA 11",
+  "level": 75,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: lembaga sosial dan interaksi",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Interaksi sosial terjadi ketika…",
+   "a": "Individu/kelompok saling berhubungan",
+   "o": [
+    "Individu/kelompok saling berhubungan",
+    "Tidak ada komunikasi",
+    "Seseorang menyendiri"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"I\"."
+  ],
+  "explainOnFail": "Interaksi sosial terjadi ketika… Jawabannya: Individu/kelompok saling berhubungan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: lembaga sosial dan interaksi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: lembaga sosial dan interaksi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: lembaga sosial dan interaksi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-076",
+  "grade": "SMA 11",
+  "level": 76,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: stratifikasi dan mobilitas sosial",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Interaksi sosial terjadi ketika…",
+   "a": "Individu/kelompok saling berhubungan",
+   "o": [
+    "Seseorang menyendiri",
+    "Tidak ada komunikasi",
+    "Individu/kelompok saling berhubungan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"I\"."
+  ],
+  "explainOnFail": "Interaksi sosial terjadi ketika… Jawabannya: Individu/kelompok saling berhubungan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: stratifikasi dan mobilitas sosial\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: stratifikasi dan mobilitas sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: stratifikasi dan mobilitas sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-077",
+  "grade": "SMA 11",
+  "level": 77,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: ketenagakerjaan dan pembangunan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengurangi kemiskinan dapat melalui…",
+   "a": "Pendidikan dan lapangan kerja",
+   "o": [
+    "Membatasi sekolah",
+    "Pendidikan dan lapangan kerja",
+    "Menutup bantuan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Mengurangi kemiskinan dapat melalui… Jawabannya: Pendidikan dan lapangan kerja. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: ketenagakerjaan dan pembangunan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: ketenagakerjaan dan pembangunan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: ketenagakerjaan dan pembangunan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-078",
+  "grade": "SMA 11",
+  "level": 78,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: ketimpangan dan kemiskinan",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Mengurangi kemiskinan dapat melalui…",
+   "a": "Pendidikan dan lapangan kerja",
+   "o": [
+    "Pendidikan dan lapangan kerja",
+    "Membatasi sekolah",
+    "Menutup bantuan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Mengurangi kemiskinan dapat melalui… Jawabannya: Pendidikan dan lapangan kerja. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: ketimpangan dan kemiskinan\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: ketimpangan dan kemiskinan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: ketimpangan dan kemiskinan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-079",
+  "grade": "SMA 11",
+  "level": 79,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: globalisasi dan perubahan sosial",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Perubahan sosial terjadi karena…",
+   "a": "Masyarakat beradaptasi dengan hal baru",
+   "o": [
+    "Alam saja",
+    "Tidak ada sebab",
+    "Masyarakat beradaptasi dengan hal baru"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Perubahan sosial terjadi karena… Jawabannya: Masyarakat beradaptasi dengan hal baru. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: globalisasi dan perubahan sosial\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: globalisasi dan perubahan sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: globalisasi dan perubahan sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-080",
+  "grade": "SMA 11",
+  "level": 80,
+  "band": "SMA",
+  "subject": "Ekonomi & sosiologi",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: analisis masalah ekonomi-sosial",
+  "difficulty": 4,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menganalisis masalah ekonomi-sosial dimulai dengan…",
+   "a": "Mengidentifikasi sebab dan dampaknya",
+   "o": [
+    "Mengidentifikasi sebab dan dampaknya",
+    "Mengabaikan data",
+    "Menyalahkan satu pihak"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Menganalisis masalah ekonomi-sosial dimulai dengan… Jawabannya: Mengidentifikasi sebab dan dampaknya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Ekonomi & sosiologi difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: analisis masalah ekonomi-sosial\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: analisis masalah ekonomi-sosial\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: analisis masalah ekonomi-sosial\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": {
+   "subject": "Humanities",
+   "stage": "Upper Secondary Stage 11",
+   "strand": null,
+   "note": "Pemetaan strand/subject saja, bukan kode tujuan Cambridge resmi."
+  }
+ },
+ {
+  "id": "SMA11-081",
+  "grade": "SMA 11",
+  "level": 81,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: literasi data dan sumber tepercaya",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sumber tepercaya dapat dicek dari…",
+   "a": "Penulis, tanggal dan bukti yang jelas",
+   "o": [
+    "Komentar netizen",
+    "Penulis, tanggal dan bukti yang jelas",
+    "Popularitas saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"P\"."
+  ],
+  "explainOnFail": "Sumber tepercaya dapat dicek dari… Jawabannya: Penulis, tanggal dan bukti yang jelas. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: literasi data dan sumber tepercaya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: literasi data dan sumber tepercaya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: literasi data dan sumber tepercaya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-082",
+  "grade": "SMA 11",
+  "level": 82,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: metode riset dan pertanyaan penelitian",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Hipotesis adalah…",
+   "a": "Dugaan sementara yang diuji",
+   "o": [
+    "Jawaban pasti",
+    "Judul laporan",
+    "Dugaan sementara yang diuji"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"D\"."
+  ],
+  "explainOnFail": "Hipotesis adalah… Jawabannya: Dugaan sementara yang diuji. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: metode riset dan pertanyaan penelitian\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: metode riset dan pertanyaan penelitian\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: metode riset dan pertanyaan penelitian\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-083",
+  "grade": "SMA 11",
+  "level": 83,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: statistika untuk data nyata",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Data [11, 7, 6, 10]. Nilai terbesarnya…",
+   "a": "11",
+   "o": [
+    "7",
+    "6",
+    "11"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"1\"."
+  ],
+  "explainOnFail": "Data [11, 7, 6, 10]. Nilai terbesarnya… Jawabannya: 11. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: statistika untuk data nyata\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: statistika untuk data nyata\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: statistika untuk data nyata\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-084",
+  "grade": "SMA 11",
+  "level": 84,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: algoritma dan pemrograman",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Mengunggah semua foto",
+    "Tidak membagikan data pribadi sembarangan",
+    "Membagikan kata sandi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: algoritma dan pemrograman\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: algoritma dan pemrograman\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: algoritma dan pemrograman\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-085",
+  "grade": "SMA 11",
+  "level": 85,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: basis data dan visualisasi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Data dapat disajikan dalam bentuk…",
+   "a": "Tabel, grafik dan gambar",
+   "o": [
+    "Tabel, grafik dan gambar",
+    "Hanya warna",
+    "Bunyi saja"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Data dapat disajikan dalam bentuk… Jawabannya: Tabel, grafik dan gambar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: basis data dan visualisasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: basis data dan visualisasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: basis data dan visualisasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-086",
+  "grade": "SMA 11",
+  "level": 86,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: jaringan dan keamanan siber",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Membagikan kata sandi",
+    "Mengunggah semua foto",
+    "Tidak membagikan data pribadi sembarangan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: jaringan dan keamanan siber\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: jaringan dan keamanan siber\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: jaringan dan keamanan siber\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-087",
+  "grade": "SMA 11",
+  "level": 87,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: etika AI dan teknologi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Membagikan kata sandi",
+    "Tidak membagikan data pribadi sembarangan",
+    "Mengunggah semua foto"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: etika AI dan teknologi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: etika AI dan teknologi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: etika AI dan teknologi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-088",
+  "grade": "SMA 11",
+  "level": 88,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: desain solusi digital",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Produk digital contohnya…",
+   "a": "Aplikasi dan dokumen digital",
+   "o": [
+    "Aplikasi dan dokumen digital",
+    "Buku cetak saja",
+    "Meja kayu"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"A\"."
+  ],
+  "explainOnFail": "Produk digital contohnya… Jawabannya: Aplikasi dan dokumen digital. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: desain solusi digital\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: desain solusi digital\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: desain solusi digital\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-089",
+  "grade": "SMA 11",
+  "level": 89,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: kolaborasi proyek",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Kolaborasi proyek digital berarti…",
+   "a": "Bekerja sama dalam tim secara daring",
+   "o": [
+    "Meniru proyek orang",
+    "Bekerja sama dalam tim secara daring",
+    "Mengerjakan sendiri semua"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Kolaborasi proyek digital berarti… Jawabannya: Bekerja sama dalam tim secara daring. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: kolaborasi proyek\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: kolaborasi proyek\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: kolaborasi proyek\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-090",
+  "grade": "SMA 11",
+  "level": 90,
+  "band": "SMA",
+  "subject": "Informatika & riset",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: presentasi temuan dan evaluasi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Presentasi temuan yang baik…",
+   "a": "Jelas, sistematis dan didukung data",
+   "o": [
+    "Jelas, sistematis dan didukung data",
+    "Hanya membaca catatan",
+    "Bertele-tele tanpa bukti"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"J\"."
+  ],
+  "explainOnFail": "Presentasi temuan yang baik… Jawabannya: Jelas, sistematis dan didukung data. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Informatika & riset difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: presentasi temuan dan evaluasi\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: presentasi temuan dan evaluasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: presentasi temuan dan evaluasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-091",
+  "grade": "SMA 11",
+  "level": 91,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: nilai Pancasila dan kewargaan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sikap yang paling tepat terkait \"nilai Pancasila dan kewargaan\" adalah…",
+   "a": "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+   "o": [
+    "Mementingkan diri sendiri",
+    "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+    "Mengabaikan orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Sikap yang paling tepat terkait \"nilai Pancasila dan kewargaan\" adalah… Jawabannya: Bersikap baik, bertanggung jawab dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: nilai Pancasila dan kewargaan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: nilai Pancasila dan kewargaan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: nilai Pancasila dan kewargaan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-092",
+  "grade": "SMA 11",
+  "level": 92,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: hak asasi dan tanggung jawab",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menyelesaikan tugas tepat waktu menunjukkan…",
+   "a": "Tanggung jawab",
+   "o": [
+    "Kemalasan",
+    "Tanggung jawab",
+    "Pemborosan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menyelesaikan tugas tepat waktu menunjukkan… Jawabannya: Tanggung jawab. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: hak asasi dan tanggung jawab\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: hak asasi dan tanggung jawab\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: hak asasi dan tanggung jawab\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-093",
+  "grade": "SMA 11",
+  "level": 93,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: demokrasi dan partisipasi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Keputusan bersama diambil dengan…",
+   "a": "Musyawarah mufakat",
+   "o": [
+    "Musyawarah mufakat",
+    "Paksa seenaknya",
+    "Undi tanpa diskusi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Keputusan bersama diambil dengan… Jawabannya: Musyawarah mufakat. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: demokrasi dan partisipasi\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: demokrasi dan partisipasi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: demokrasi dan partisipasi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-094",
+  "grade": "SMA 11",
+  "level": 94,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: identitas, budaya dan toleransi",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menghormati teman berbeda keyakinan adalah sikap…",
+   "a": "Toleransi",
+   "o": [
+    "Egois",
+    "Acuh tak acuh",
+    "Toleransi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menghormati teman berbeda keyakinan adalah sikap… Jawabannya: Toleransi. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: identitas, budaya dan toleransi\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: identitas, budaya dan toleransi\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: identitas, budaya dan toleransi\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-095",
+  "grade": "SMA 11",
+  "level": 95,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: apresiasi seni dan desain",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Apresiasi karya berarti…",
+   "a": "Menghargai dan memahami karya",
+   "o": [
+    "Meniru persis",
+    "Menghargai dan memahami karya",
+    "Mencela tanpa alasan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Apresiasi karya berarti… Jawabannya: Menghargai dan memahami karya. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: apresiasi seni dan desain\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: apresiasi seni dan desain\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: apresiasi seni dan desain\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-096",
+  "grade": "SMA 11",
+  "level": 96,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: kreasi dan produksi karya",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berkarya seni melatih…",
+   "a": "Kreativitas dan kepekaan rasa",
+   "o": [
+    "Kecepatan lari",
+    "Kreativitas dan kepekaan rasa",
+    "Hafalan rumus"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"K\"."
+  ],
+  "explainOnFail": "Berkarya seni melatih… Jawabannya: Kreativitas dan kepekaan rasa. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: kreasi dan produksi karya\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: kreasi dan produksi karya\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: kreasi dan produksi karya\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-097",
+  "grade": "SMA 11",
+  "level": 97,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: kebugaran dan kesehatan",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Latihan kebugaran membuat tubuh…",
+   "a": "Lebih kuat dan bugar",
+   "o": [
+    "Cepat sakit",
+    "Lebih lemas",
+    "Lebih kuat dan bugar"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"L\"."
+  ],
+  "explainOnFail": "Latihan kebugaran membuat tubuh… Jawabannya: Lebih kuat dan bugar. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: kebugaran dan kesehatan\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: kebugaran dan kesehatan\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: kebugaran dan kesehatan\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-098",
+  "grade": "SMA 11",
+  "level": 98,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: olahraga dan sportivitas",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Berolahraga teratur bermanfaat untuk…",
+   "a": "Menjaga kebugaran dan kesehatan tubuh",
+   "o": [
+    "Membuat tubuh lemas",
+    "Menjaga kebugaran dan kesehatan tubuh",
+    "Mengurangi energi"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"M\"."
+  ],
+  "explainOnFail": "Berolahraga teratur bermanfaat untuk… Jawabannya: Menjaga kebugaran dan kesehatan tubuh. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: olahraga dan sportivitas\".",
+   "rumus": "Lihat garis putus-putus.",
+   "insight": "Garis itu menunjukkan targetnya.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: olahraga dan sportivitas\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: olahraga dan sportivitas\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-099",
+  "grade": "SMA 11",
+  "level": 99,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: etika digital dan masyarakat",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Menjaga privasi digital berarti…",
+   "a": "Tidak membagikan data pribadi sembarangan",
+   "o": [
+    "Mengunggah semua foto",
+    "Membagikan kata sandi",
+    "Tidak membagikan data pribadi sembarangan"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"T\"."
+  ],
+  "explainOnFail": "Menjaga privasi digital berarti… Jawabannya: Tidak membagikan data pribadi sembarangan. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: etika digital dan masyarakat\".",
+   "rumus": "Baca soalnya pelan-pelan.",
+   "insight": "Kerjakan langkah demi langkah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: etika digital dan masyarakat\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: etika digital dan masyarakat\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ },
+ {
+  "id": "SMA11-100",
+  "grade": "SMA 11",
+  "level": 100,
+  "band": "SMA",
+  "subject": "Pancasila, seni & kebugaran",
+  "conceptTag": "Menganalisis, mengevaluasi, dan merancang: proyek sosial-kreatif",
+  "difficulty": 5,
+  "module": "calc",
+  "locale": {
+   "id": {
+    "prompt": "Jawab soalnya dengan benar!"
+   }
+  },
+  "config": {
+   "q": "Sikap yang paling tepat terkait \"proyek sosial-kreatif\" adalah…",
+   "a": "Bersikap baik, bertanggung jawab dan menghormati orang lain",
+   "o": [
+    "Mengabaikan orang lain",
+    "Mementingkan diri sendiri",
+    "Bersikap baik, bertanggung jawab dan menghormati orang lain"
+   ]
+  },
+  "hints": [
+   "Baca soalnya pelan-pelan.",
+   "Ingat-ingat materi pada judul level.",
+   "Jawabannya diawali \"B\"."
+  ],
+  "explainOnFail": "Sikap yang paling tepat terkait \"proyek sosial-kreatif\" adalah… Jawabannya: Bersikap baik, bertanggung jawab dan menghormati orang lain. Baca lagi pelan-pelan ya.",
+  "materi": {
+   "pembelajaran": "Pada kelas SMA 11, materi Pancasila, seni & kebugaran difokuskan pada \"Menganalisis, mengevaluasi, dan merancang: proyek sosial-kreatif\".",
+   "rumus": "Seret ke bawah melewati kertas.",
+   "insight": "Geser jari dari atas ke bawah.",
+   "contoh": "Terapkan \"Menganalisis, mengevaluasi, dan merancang: proyek sosial-kreatif\" pada situasi di sekitar siswa: amati, pilih langkah yang tepat, lalu jelaskan mengapa langkah itu benar.",
+   "aktivitas": "Misi permainan mengasah \"Menganalisis, mengevaluasi, dan merancang: proyek sosial-kreatif\" lewat keputusan cepat dan umpan balik langsung.",
+   "kriteria": "Selesaikan tantangan dengan minimal 80% ketepatan dan jelaskan alasan pilihanmu.",
+   "catatanGuru": "Topik dan rumus disesuaikan dengan jenjang SMA 11. Pastikan konteks lokal dan CP sekolah menjadi acuan akhir."
+  },
+  "cambridge": null
+ }
+]
