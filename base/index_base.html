@@ -155,16 +155,16 @@ requestAnimationFrame(frame);
 let R={};
 // v: 0 normal, 1 KONTROL KEBALIK, 2 angin, 3 keranjang kecil, 4 ketuk buah gantung + keranjang bergerak
 M.rain={init(){const c=L.c,v=L.v|0,o=[0,1,2,3,4].filter(k=>k!=c.f);let q=[];for(let i=0;i<c.n+1;i++)q.push(c.f);for(let i=0;i<c.x+1;i++)q.push(pick(o));shuffle(q);
-R={q,a:[],bx:200,tg:200,n:0,t:.6,v,bw:v==3?96:150,s:0,sv:0,ph:0};
+R={q,a:[],bx:200,tg:200,n:0,t:.6,v,bw:v==3?96:150,s:0,sv:0,ph:0,mv:0};
 if(v==4){R.a=q.map((f,i)=>{const hx=46+(i+.5)*308/q.length;return{f,hx,x:hx,y:245,vy:0,vx:0,r:0,vr:0,h:1}});R.q=[]}},
 draw(dt){const c=L.c,v=R.v,by=590,wd=v==2?Math.sin(T*.9)*150:0;tx(L.p,W/2,112,21,'#fff');
 for(let i=0;i<c.n;i++)ci(W/2+(i-(c.n-1)/2)*26,146,i<R.n?10:7,i<R.n?'#fff':'rgba(255,255,255,.35)');
 const tag=['','KONTROL KEBALIK!','Angin kencang!','Keranjang kecil!','Ketuk buah supaya jatuh!'][v];if(tag)tx(tag,W/2,176,15,'#ffe27a');
 if(v==2)for(let i=0;i<5;i++){g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=3;g.beginPath();const y=250+i*70,x=((T*wd*.8+i*90)%480+480)%480;g.moveTo(x-40,y);g.lineTo(x,y);g.stroke()}
 if(v==4){R.ph+=dt;R.tg=200+Math.sin(R.ph*1.5)*125;rr(30,222,340,8,4,'#7a5a3a')}
-else if(!done){R.t-=dt;if(R.t<=0&&R.q.length){R.t=.85;R.a.push({f:R.q.shift(),x:rnd(40,360),y:-30,vy:0,vx:0,r:0,vr:rnd(-3,3),h:0})}}
+else if(!done){R.t-=dt;if(R.t<=0&&R.q.length){R.t=.85;R.a.push({f:R.q.shift(),x:R.mv?rnd(40,360):(Math.random()<.5?rnd(40,Math.max(48,R.bx-R.bw/2-24)):rnd(Math.min(352,R.bx+R.bw/2+24),360)),y:-30,vy:0,vx:0,r:0,vr:rnd(-3,3),h:0})}}
 R.bx+=(R.tg-R.bx)*Math.min(1,dt*(v==4?10:14));R.sv+=(-R.s*220-R.sv*10)*dt;R.s+=R.sv*dt;
-R.a.forEach(f=>{if(f.h)f.y=245+Math.sin(T*2+f.hx)*3;else{f.vy+=(f.b?900:480)*dt;f.y+=f.vy*dt;f.x+=(f.vx+(f.fl?0:wd))*dt;f.r+=f.vr*dt;
+R.a.forEach(f=>{if(f.h)f.y=245+Math.sin(T*2+f.hx)*3;else{f.vy+=(f.b?900:480)*dt;f.y+=f.vy*dt;f.x+=(f.vx+(f.fl||!R.mv?0:wd))*dt;f.r+=f.vr*dt;
 if(!f.b&&!f.fl&&f.vy>0&&f.y>by+8&&f.y<by+45&&Math.abs(f.x-R.bx)<R.bw/2-12&&!done){
 if(f.f==c.f){f.g=1;R.n++;R.s=.3;R.sv=0;puff(f.x,by+10,PAL[f.f%5],10);tone(380+R.n*80,.3,'sine',.22);tone(760+R.n*160,.15,'sine',.1);buzz(15);if(R.n>=c.n)win()}
 else{f.b=1;f.vy=-420;f.vx=rnd(-170,170);f.vr=9;R.s=.2;R.sv=0;fail('Bukan buah itu! Tangkap yang diminta.')}}
@@ -177,7 +177,7 @@ R.a=R.a.filter(f=>!f.g);
 g.fillStyle='rgba(20,20,40,.18)';g.beginPath();g.ellipse(R.bx,by+R.bw*.42,R.bw*.45,7,0,0,7);g.fill();
 g.save();g.translate(R.bx,by+60);g.scale(1+R.s*.5,1-R.s*.5);g.translate(-R.bx,-by-60);basket(R.bx,by,R.bw);g.restore()},
 down(p){if(R.v==4){let b=null,d=50;R.a.forEach(f=>{const k=Math.hypot(p.x-f.x,p.y-f.y);if(f.h&&k<d){d=k;b=f}});if(b){b.h=0;b.vy=0;b.vr=rnd(-4,4);b.vx=0;tone(520,.08,'triangle',.15);noise(.04,.1,2500)}}else this.move(p)},
-move(p){if(R.v!=4)R.tg=Math.max(60,Math.min(340,R.v==1?W-p.x:p.x))},up(){}};
+move(p){R.mv=1;if(R.v!=4)R.tg=Math.max(60,Math.min(340,R.v==1?W-p.x:p.x))},up(){}};
 
 // ===== Ketapel v2: Kucing menarik ketapel — interaktif penuh =====
 // Kucing berdiri di belakang ketapel, tangannya memegang tali,

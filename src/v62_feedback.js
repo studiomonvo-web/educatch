@@ -13,7 +13,7 @@
  const s0=startLevel;
  startLevel=function(){
   s0.apply(this,arguments);
-  if(!L)return;
+  if(!L)return;try{MB=0}catch(e){} // kotak CARA MAIN putih lama dimatikan — instruksi kini teks misi besar ala slam
   try{
    const ans=L.c&&L.c.a!=null?String(L.c.a):'';
    if(typeof L.e==='string'&&/Jawabannya\s*:/i.test(L.e)){

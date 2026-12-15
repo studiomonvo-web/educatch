@@ -131,12 +131,16 @@
   g.save();g.translate(cx,cy);g.rotate(now/1900);g.globalAlpha=.30*a;const R=Math.hypot(cw,ch);
   for(let i=0;i<14;i++){g.rotate(Math.PI/7);g.beginPath();g.moveTo(0,0);g.lineTo(-R*.05,-R);g.lineTo(R*.05,-R);g.closePath();g.fillStyle=i%2?'#ffe08a':'#ffd0a0';g.fill()}g.restore();
   g.translate(cx,cy);const sc=Math.max(.001,inT*(1-out*.25))*k;g.scale(sc,sc);g.rotate(Math.sin(t*5)*.015*(1-out));
-  const maxw=Math.min(700,cw/k*.9);
-  const bw=190,bh=40;B3(-bw/2,-92,bw,bh,20,'#7b5cff',false,3);OTX('\u2605 MISI BARU! \u2605',0,-92+bh/2-2,21);
-  let ts=34;g.font='700 34px x';const tw0=g.measureText(P53.title).width;if(tw0>maxw-90)ts=Math.max(18,34*(maxw-90)/tw0);
-  g.font='700 '+ts+'px x';const tw=Math.min(maxw,g.measureText(P53.title).width+90),th=84;
-  B3(-tw/2,-36,tw,th,26,'#ff7a45',false,5);OTX(P53.title,0,-36+th/2-4,ts);
-  g.font='700 18px x';const ww=g.measureText(P53.world).width+56;B3(-ww/2,62,ww,34,17,'#36c46a',false,3);OTX(P53.world,0,62+17-2,18);
+   const maxw=Math.min(720,cw/k*.92);
+   // teks misi besar ala slam (TEMBAK!): TANPA pill/kotak apa pun — langsung huruf chunky di atas bg
+   const ls53=wrapT(P53.title,maxw).slice(0,2);
+   let ts=54;g.font='700 54px x';const lw0=Math.max.apply(null,ls53.map(l=>g.measureText(l).width));if(lw0>maxw)ts=Math.max(20,54*maxw/lw0);
+   g.font='700 '+ts+'px x';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+   const lh53=ts*1.12,y53=-(ls53.length-1)*lh53/2;
+   ls53.forEach((l,i)=>{const y=y53+i*lh53;
+    g.fillStyle='#2B2D42';g.fillText(l,ts*.07,y+ts*.1);
+    g.strokeStyle='#2B2D42';g.lineWidth=Math.max(3,ts*.16);g.strokeText(l,0,y);
+    g.fillStyle='#fff';g.fillText(l,0,y)});
   g.restore();
   g.save();g.setTransform(1,0,0,1,0,0);g.globalAlpha=a;
   if(t>.25)for(let i=0;i<22;i++){const ph=i*2.399,r=(60+((t*140+i*37)%260))*k,an=ph+t*.6,px=cx+Math.cos(an)*r*1.7,py=cy+Math.sin(an)*r*.85;
