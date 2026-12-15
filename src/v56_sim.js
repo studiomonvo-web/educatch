@@ -13,7 +13,7 @@
 
  // ---------- gambar dasar ----------
  function panel(x,y,w,h,title){g.save();g.fillStyle='rgba(43,45,66,.28)';rr(x+5,y+6,w,h,16);g.fill();g.fillStyle=C.cream;rr(x,y,w,h,16);g.fill();g.restore();g.strokeStyle=C.ink;g.lineWidth=3;rr(x,y,w,h,16);g.stroke();
-  if(title){g.font='700 11.5px x';const tw=g.measureText(title).width+22;g.fillStyle=C.ink;rr(x+14,y-10,tw,20,10);g.fill();wtx(title,x+14+tw/2,y,11)}}
+  /* tab judul panel dihapus — berebut tempat dengan HUD (speaker/pill bintang) di layar pendek */}
  function arrow(x1,y1,x2,y2,col,w){const a=Math.atan2(y2-y1,x2-x1),l=Math.hypot(x2-x1,y2-y1);if(l<3)return;g.save();g.strokeStyle=col;g.fillStyle=col;g.lineWidth=w||3;g.lineCap='round';g.beginPath();g.moveTo(x1,y1);g.lineTo(x2-Math.cos(a)*6,y2-Math.sin(a)*6);g.stroke();g.translate(x2,y2);g.rotate(a);g.beginPath();g.moveTo(0,0);g.lineTo(-11,-5.5);g.lineTo(-11,5.5);g.closePath();g.fill();g.restore()}
  function sphere(x,y,r,c1,c2){const gr=g.createRadialGradient(x-r*.35,y-r*.35,r*.1,x,y,r);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.strokeStyle=C.ink;g.lineWidth=2.5;g.beginPath();g.arc(x,y,r,0,7);g.fill();g.stroke()}
  function planetIcon(i,x,y,r){g.save();g.beginPath();g.arc(x,y,r,0,7);g.clip();
@@ -25,8 +25,8 @@
  function fish(x,y,s,col){g.save();g.translate(x,y);g.scale(s,s);g.fillStyle=col||'#3f8fd8';g.strokeStyle=C.ink;g.lineWidth=2.2;g.beginPath();g.ellipse(0,0,17,9,0,0,7);g.fill();g.stroke();g.beginPath();g.moveTo(14,0);g.lineTo(26,-9);g.lineTo(26,9);g.closePath();g.fill();g.stroke();g.fillStyle='#bfe0ff';g.beginPath();g.ellipse(-1,3,11,4,0,0,PI);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(-9,-2,3,0,7);g.fill();g.fillStyle=C.ink;g.beginPath();g.arc(-9.5,-2,1.4,0,7);g.fill();g.restore()}
  function flag(x,y,h,col){g.save();g.strokeStyle=C.ink;g.lineWidth=3;g.beginPath();g.moveTo(x,y);g.lineTo(x,y-h);g.stroke();g.fillStyle=col||C.red;g.beginPath();g.moveTo(x,y-h);g.lineTo(x+22,y-h+7);g.lineTo(x,y-h+14);g.closePath();g.fill();g.stroke();g.restore()}
  const gridPaper=(x,y,w,h,s)=>{g.save();g.strokeStyle='rgba(43,45,66,.16)';g.lineWidth=1.2;g.beginPath();for(let i=x;i<=x+w;i+=s){g.moveTo(i,y);g.lineTo(i,y+h)}for(let j=y;j<=y+h;j+=s){g.moveTo(x,j);g.lineTo(x+w,j)}g.stroke();g.restore()};
- const ribbon=(x,y0,w,items)=>{const y=60;g.save();g.fillStyle='rgba(255,251,242,.95)';rr(x,y,w,26,13);g.fill();g.strokeStyle=C.ink;g.lineWidth=2;rr(x,y,w,26,13);g.stroke();g.restore();let cx=x+14;items.forEach(([lab,val,col])=>{tx(lab,cx,y+13,11,C.soft,'left');g.font='700 11px x';const lw=g.measureText(lab).width;dtx(val,cx+lw+6,y+13,15.5,col||C.ink,'left');g.font='400 15.5px '+FDK;cx+=lw+g.measureText(val).width+26})};
- const goal=x=>{const t=String(x||L.p||'').replace(/!*$/,'!');let fs=26;g.font='400 26px '+FDK;const w0=g.measureText(t).width;if(w0>400)fs=Math.max(13,26*400/w0);g.font='400 '+fs+'px '+FDK;g.save();g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.fillStyle='rgba(43,45,66,.9)';g.fillText(t,W/2+fs*.14,31+fs*.18);g.fillStyle='#fff';g.fillText(t,W/2,31);g.restore()};
+ const ribbon=(x,y0,w,items)=>{const y=(typeof y0==='number'?y0:60);g.save();g.fillStyle='rgba(255,251,242,.95)';rr(x,y,w,26,13);g.fill();g.strokeStyle=C.ink;g.lineWidth=2;rr(x,y,w,26,13);g.stroke();g.restore();let cx=x+14;items.forEach(([lab,val,col])=>{tx(lab,cx,y+13,11,C.soft,'left');g.font='700 11px x';const lw=g.measureText(lab).width;dtx(val,cx+lw+6,y+13,15.5,col||C.ink,'left');g.font='400 15.5px '+FDK;cx+=lw+g.measureText(val).width+26})};
+ const goal=x=>{const t=String(x||L.p||'').replace(/!*$/,'!');let fs=26;g.font='400 26px '+FDK;const w0=g.measureText(t).width;const hb=window.__ecgHudBounds?window.__ecgHudBounds():{l:170,r:630};let cx=W/2,maxW=400;const av=hb.r-hb.l;if(av<400&&av>140){maxW=av;cx=(hb.l+hb.r)/2}if(w0>maxW)fs=Math.max(12,26*maxW/w0);g.font='400 '+fs+'px '+FDK;g.save();g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.fillStyle='rgba(43,45,66,.9)';g.fillText(t,cx+fs*.14,31+fs*.18);g.fillStyle='#fff';g.fillText(t,cx,31);g.restore()};
 
  // ---------- TOOLKIT UI ----------
  const K={hit:[],act:null,st:{},q:[],pause:0,slow:0,step:0};
@@ -108,7 +108,7 @@
      if(Math.abs(d)<=3.5){puff(X(s.tgt),GY-20,'#ffc928',18);tone(880,.3,'sine',.3);win()}else{tone(180,.2,'sawtooth',.18);say(d<0?'Kurang '+nf(-d,0)+' meter lagi!':'Kelewatan '+nf(d,0)+' meter!')}}}
    g.restore();
    const r=live||(s.last&&{x:s.last.range,y:s.last.apex,t:s.last.T});
-   ribbon(12,54,576,[['Jarak',r?nf(r.x,1)+' m':'\u2013'],['Tinggi',r?nf(r.y,1)+' m':'\u2013'],['Waktu',r?nf(r.t,2)+' s':'\u2013'],['Kecepatan',live?nf(Math.hypot(live.vx,live.vy),1)+' m/s':nf(vel,0)+' m/s',C.blue]])},
+   ribbon(104,94,484,[['Jarak',r?nf(r.x,1)+' m':'\u2013'],['Tinggi',r?nf(r.y,1)+' m':'\u2013'],['Waktu',r?nf(r.t,2)+' s':'\u2013'],['Kecepatan',live?nf(Math.hypot(live.vx,live.vy),1)+' m/s':nf(vel,0)+' m/s',C.blue]])},
   down(p){if(kd(p))return},move(p){km(p)},up(){ku()}};
  for(let k=0;k<3;k++)add('cannon56',k,['Meriam Parabola','Meriam di Bulan','Meriam & Udara'][k],['Tembak ikan di jarak 70 m!','Di Bulan, tembak ikan di jarak 125 m!','Udara menghambat! Kena ikan di 88 m!'][k],'Gerak ke depan tetap, gerak ke atas melambat karena gravitasi');
 
@@ -144,7 +144,7 @@
    g.save();g.fillStyle='#FFF8E6';g.strokeStyle=C.ink;g.lineWidth=2.5;rr(604,300,178,130,10);g.fill();g.stroke();g.restore();tx('Energi (J)',693,314,11.5,C.ink);
    [['KE',KE,C.blue],['PE',PE,C.orange],['Panas',TH,C.purple]].forEach(([n,v,c],i)=>{const x=622+i*54,hh=70*cl(v/Em,0,1);g.fillStyle='#eadfc8';rr(x,330,34,70,5);g.fill();g.fillStyle=c;rr(x,330+70-hh,34,Math.max(2,hh),5);g.fill();g.strokeStyle=C.ink;g.lineWidth=2;rr(x,330,34,70,5);g.stroke();tx(n,x+17,410,10.5,C.ink);tx(nf(v,1),x+17,422,10,C.soft)});
    const lastT=s.Ts.length?s.Ts[s.Ts.length-1]:null;
-   ribbon(12,54,576,[['Periode',lastT?nf(lastT,2)+' s':'\u2013',C.blue],['Target',nf(s.tgt,1)+' s \u00B1'+nf(s.tol,2),'#b9770e'],['Terukur',s.Ts.length+'\u00D7'],['Frekuensi',lastT?nf(1/lastT,2)+' Hz':'\u2013']])},
+   ribbon(104,94,484,[['Periode',lastT?nf(lastT,2)+' s':'\u2013',C.blue],['Target',nf(s.tgt,1)+' s \u00B1'+nf(s.tol,2),'#b9770e'],['Terukur',s.Ts.length+'\u00D7'],['Frekuensi',lastT?nf(1/lastT,2)+' Hz':'\u2013']])},
   down(p){const s=PD;if(kd(p))return;const bx=PX+Math.sin(s.th)*K.st.len*PS,by=PY+Math.cos(s.th)*K.st.len*PS;if(Math.hypot(p.x-bx,p.y-by)<56){s.held=1;s.run=0;s.lc=-1;s.Ts=[];s.w=0}},
   move(p){const s=PD;if(km(p))return;if(s.held)s.th=cl(Math.atan2(p.x-PX,p.y-PY),-1.25,1.25)},
   up(){const s=PD;ku();if(s.held){s.held=0;s.run=1;s.w=0;s.st=0;s.lc=-1;s.E0=K.st.mass*PLN[K.st.pg][1]*K.st.len*(1-Math.cos(s.th))}}};
@@ -235,7 +235,7 @@
    g.strokeStyle=C.red;g.lineWidth=3;g.lineCap='round';g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+Math.cos(an(sp))*(r-5),cy+Math.sin(an(sp))*(r-5));g.stroke();g.fillStyle=C.ink;g.beginPath();g.arc(cx,cy,3.5,0,7);g.fill();g.restore();dtx(nf(sp,1)+' m/s',cx,cy+r+18,15,C.ink);
    g.save();g.fillStyle='#FFF8E6';g.strokeStyle=C.ink;g.lineWidth=2.5;rr(604,286,178,146,10);g.fill();g.stroke();g.restore();tx('Energi (J)',693,300,11.5,C.ink);
    [['PE',PE,C.orange],['KE',KE,C.blue],['Panas',TH,C.purple],['Total',PE+KE+TH,C.green]].forEach(([n,v,c],i)=>{const x=614+i*42,hh=84*cl(v/Em,0,1);g.fillStyle='#eadfc8';rr(x,318,30,84,5);g.fill();g.fillStyle=c;rr(x,318+84-hh,30,Math.max(2,hh),5);g.fill();g.strokeStyle=C.ink;g.lineWidth=2;rr(x,318,30,84,5);g.stroke();tx(n,x+15,411,10,C.ink);tx(nf(v,0),x+15,423,9.5,C.soft)});
-   ribbon(100,54,488,[['Tinggi',nf(f(s.x),2)+' m',C.orange],['Target',s.k===2?'9,0 m/s di dasar':s.k===0?'capai bendera':'lewati bukit','#b9770e'],s.k===2&&s.msg?['Terukur',s.msg+' m/s',C.green]:['Gerak',s.run?'meluncur':'siap']])},
+   ribbon(104,94,484,[['Tinggi',nf(f(s.x),2)+' m',C.orange],['Target',s.k===2?'9,0 m/s di dasar':s.k===0?'capai bendera':'lewati bukit','#b9770e'],s.k===2&&s.msg?['Terukur',s.msg+' m/s',C.green]:['Gerak',s.run?'meluncur':'siap']])},
   down(p){const s=SK;if(kd(p))return;const f=TR[K.st.tr];if(Math.hypot(p.x-sX(s.x),p.y-(sY(f(s.x))-28))<62){s.held=1;s.run=0;s.xd=0;s.pass=0;s.trail=[]}},
   move(p){const s=SK;if(km(p))return;if(s.held){const [a,b]=TD[K.st.tr];s.x=cl((p.x-26)/SC,a+.1,b-.1)}},
   up(){const s=SK;ku();if(s.held){s.held=0;s.run=1;s.xd=0;const f=TR[K.st.tr];s.E0=K.st.mass*PLN[K.st.pg][1]*f(s.x)}}};
@@ -281,7 +281,7 @@
    if(s.k===0)ok=floating&&s.f>=.44&&s.f<=.56;else if(s.k===1)ok=K.st.bl===3&&floating;else ok=K.st.bl===2&&K.st.lq===1&&floating;
    if(!s.held&&inTank())tx(ok?'Pas! Tahan sebentar...':(s.k===0?'Targetkan tenggelam 44\u201356%':s.k===1?'Emas harus mengapung':'Aluminium harus mengapung di minyak'),(TX0+TX1)/2,126,12.5,ok?'#2e7d4f':'#b9770e');
    if(ok&&s.calm>1.2&&!done){puff(s.x,s.y,'#ffc928',18);tone(880,.3,'sine',.3);win()}
-   ribbon(12,54,576,[['Massa jenis balok',Math.round(rb)+' kg/m\u00B3',C.orange],['Massa jenis cairan',rl+' kg/m\u00B3',C.blue],[rb<rl?'MENGAPUNG':'TENGGELAM','',rb<rl?C.blue:C.red]])},
+   ribbon(104,94,484,[['Massa jenis balok',Math.round(rb)+' kg/m\u00B3',C.orange],['Massa jenis cairan',rl+' kg/m\u00B3',C.blue],[rb<rl?'MENGAPUNG':'TENGGELAM','',rb<rl?C.blue:C.red]])},
   down(p){const s=BY;if(kd(p))return;const h=K.st.sz/2;if(Math.abs(p.x-s.x)<h+12&&Math.abs(p.y-s.y)<h+12){s.held=1;s.vy=0}},
   move(p){const s=BY;if(km(p))return;if(s.held){s.x=cl(p.x,TX0+K.st.sz/2,580-K.st.sz/2);s.y=cl(p.y,96,TYB-K.st.sz/2)}},
   up(){ku();if(BY)BY.held=0}};

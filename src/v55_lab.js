@@ -9,8 +9,8 @@
   if(dark){g.fillStyle='rgba(255,255,255,.75)';for(let i=0;i<26;i++){const x=(i*173+((T*4+i*40)%30))%W,y=56+(i*61)%120;g.beginPath();g.arc(x,y,i%3?1.6:2.6,0,7);g.fill()}}
   else{g.fillStyle='rgba(255,255,255,.88)';for(let i=0;i<3;i++){const cx=((T*7+i*340)%980)-90,cy=64+(i%2)*26;g.save();g.globalAlpha=.55+.3*Math.sin(T*.7+i);cloudPath(cx,cy,.75);g.fill();g.restore()}}
   g.restore()};
- const goal=x=>{skyDecor();const t=String(x||L.p||'Ayo main!').replace(/!*$/,'!');const FD='"FredokaK","Trebuchet MS",sans-serif,monospace';let fs=27;g.font='400 27px '+FD;const w0=g.measureText(t).width;if(w0>400)fs=Math.max(13,27*400/w0);g.font='400 '+fs+'px '+FD;g.save();g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
-  g.fillStyle='rgba(43,45,66,.9)';g.fillText(t,W/2+fs*.14,32+fs*.18);g.fillStyle='#fff';g.fillText(t,W/2,32);g.restore()};
+ const goal=x=>{skyDecor();const t=String(x||L.p||'Ayo main!').replace(/!*$/,'!');const FD='"FredokaK","Trebuchet MS",sans-serif,monospace';let fs=27;g.font='400 27px '+FD;const w0=g.measureText(t).width;const hb=window.__ecgHudBounds?window.__ecgHudBounds():{l:170,r:630};let cx=W/2,maxW=400;const av=hb.r-hb.l;if(av<400&&av>140){maxW=av;cx=(hb.l+hb.r)/2}if(w0>maxW)fs=Math.max(12,27*maxW/w0);g.font='400 '+fs+'px '+FD;g.save();g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+  g.fillStyle='rgba(43,45,66,.9)';g.fillText(t,cx+fs*.14,32+fs*.18);g.fillStyle='#fff';g.fillText(t,cx,32);g.restore()};
  // bukit hijau jenuh ala referensi + bunga taburan di rumput (digambar LANGSUNG di atas bg, bukan di atas latar putih)
  const hills=(c1,c2)=>{g.save();g.fillStyle='#7ED957';g.beginPath();g.moveTo(0,H);g.lineTo(0,H-52);g.quadraticCurveTo(200,H-98,420,H-48);g.quadraticCurveTo(620,H-14,W,H-64);g.lineTo(W,H);g.fill();
   g.fillStyle='#4CAF50';g.beginPath();g.moveTo(0,H);g.lineTo(0,H-26);g.quadraticCurveTo(260,H-62,520,H-24);g.quadraticCurveTo(680,H-6,W,H-32);g.lineTo(W,H);g.fill();
