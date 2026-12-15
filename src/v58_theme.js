@@ -53,7 +53,7 @@
    if(window.__ecgSpeak) try{ window.__ecgSlam=slam; }catch(e){} } };
  function easeOutBack(x){ const c=1.70158,c3=c+1; return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2); }
  function drawSlam(){
-  const age=now()-slamT0; if(!slam||age>1.2) return;
+  const age=now()-slamT0-2.9; if(!slam||age<0||age>1.2) return; // jeda: splash MISI BARU! (2.6 dtk) selesai dulu, baru kata slam muncul — tidak nabrak
   const pop=age<.45?easeOutBack(age/.45):1;
   const alpha=age<.85?1:Math.max(0,1-(age-.85)/.35);
   g.save(); g.globalAlpha=alpha;
