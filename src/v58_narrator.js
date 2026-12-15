@@ -49,16 +49,19 @@
  }
 
  // ---------- tombol speaker (digambar setelah frame game) ----------
- const BX=618,BY=0,BS=46; // baris atas MID-RIGHT: di kiri pill bintang HUD, di ATAS panel kanan sim (mulai y=56) — tidak menutupi badge slider
+ const geoS58=()=>{const cw=cv.width,ch=cv.height,k=innerWidth?cw/innerWidth:1,sf=window.SAFE||{},u=Math.min(ch,cw*.6),d=Math.min(u*.22,Math.max(u*.115,58*k)),m=u*.025;return{cw,ch,u,d,k,by:(sf.t||0)*k+m+d/2+u*.005}};
+ const spkGeo=()=>{const G=geoS58(),pw=G.d*1.55,px=G.cw-pw-G.d*.35,ss=Math.max(38,G.d*.66),gap=G.d*.18;return{x:px-gap-ss,y:G.by-ss/2-G.d*.08,ss,k:G.k}}; // diangkat sedikit dari garis HUD supaya tidak menutupi teks tab panel sim di layar lebar // sebaris HUD: tepat di KIRI pill bintang, center vertikal = center tombol back
  let lastTap=0;
  function drawBtn(){
   if(typeof cur==='undefined'||cur!=='play'||!L) return;
   const on=voiceOn(typeof gi!=='undefined'?gi:9);
   try{
-   g.save();
-   rr(BX,BY,BS,BS,14,muted?'#b9ad96':'#fff',null);
-   g.strokeStyle='#4a3420'; g.lineWidth=2.5; g.stroke();
-   tx(muted?'\u{1F507}':(on?'\u{1F50A}':'\u{1F508}'),BX+BS/2,BY+BS/2+2,26,'#4a3420');
+   const P=spkGeo();
+   g.save(); g.setTransform(1,0,0,1,0,0); // ruang piksel layar, sama seperti HUD v46 — tidak bergeser ikut skala stage
+   g.fillStyle='rgba(0,0,0,.14)'; g.beginPath(); g.roundRect(P.x+2,P.y+4,P.ss,P.ss,P.ss*.3); g.fill();
+   rr(P.x,P.y,P.ss,P.ss,P.ss*.3,muted?'#b9ad96':'#fff',null);
+   g.strokeStyle='#4a3420'; g.lineWidth=Math.max(2,P.ss*.05); g.stroke();
+   tx(muted?'\u{1F507}':(on?'\u{1F50A}':'\u{1F508}'),P.x+P.ss/2,P.y+P.ss/2+2,Math.round(P.ss*.55),'#4a3420');
    g.restore();
   }catch(e){}
  }
@@ -67,17 +70,10 @@
   if(typeof cur!=='undefined'&&cur!=='play') hush(); };
 
  // tap pada tombol speaker: bedakan tap-tunggal (putar ulang / ikut default) vs tap-ganda <400ms (mute master)
- function canvasPos(e){
-  const cv=document.getElementById('c'); if(!cv) return null;
-  const r=cv.getBoundingClientRect();
-  const px=(e.clientX-r.left)*(cv.width/Math.max(1,r.width)), py=(e.clientY-r.top)*(cv.height/Math.max(1,r.height));
-  const s=(typeof S!=='undefined'&&S)?S:1, oxv=(typeof ox!=='undefined')?ox:0, oyv=(typeof oy!=='undefined')?oy:0;
-  return { x:(px-oxv)/s, y:(py-oyv)/s };
- }
  addEventListener('pointerdown',e=>{
-  const p=canvasPos(e); if(!p)return;
   if(typeof cur==='undefined'||cur!=='play')return;
-  if(p.x>=BX-8&&p.x<=BX+BS+8&&p.y>=BY-8&&p.y<=BY+BS+8){
+  const P=spkGeo(),x=e.clientX*P.k,y=e.clientY*P.k;
+  if(x>=P.x-6&&x<=P.x+P.ss+6&&y>=P.y-6&&y<=P.y+P.ss+6){
    const now=Date.now();
    if(now-lastTap<400){ // tap ganda: bisu total / normal
     muted=!muted; try{localStorage.setItem(K_MUTE,muted?'1':'0');}catch(err){}
