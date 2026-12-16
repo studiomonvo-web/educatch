@@ -157,14 +157,14 @@ let R={};
 M.rain={init(){const c=L.c,v=L.v|0,o=[0,1,2,3,4].filter(k=>k!=c.f);let q=[];for(let i=0;i<c.n+1;i++)q.push(c.f);for(let i=0;i<c.x+1;i++)q.push(pick(o));shuffle(q);
 R={q,a:[],bx:200,tg:200,n:0,t:.6,v,bw:v==3?96:150,s:0,sv:0,ph:0,mv:0};
 if(v==4){R.a=q.map((f,i)=>{const hx=46+(i+.5)*308/q.length;return{f,hx,x:hx,y:245,vy:0,vx:0,r:0,vr:0,h:1}});R.q=[]}},
-draw(dt){const c=L.c,v=R.v,by=590,wd=v==2?Math.sin(T*.9)*150:0;tx(L.p,W/2,112,21,'#fff');
+draw(dt){const c=L.c,v=R.v,by=590,act=R.mv&&(T-(R.lastAct||-9)<2.5),wd=v==2?Math.sin(T*.9)*150:0;tx(L.p,W/2,112,21,'#fff');
 for(let i=0;i<c.n;i++)ci(W/2+(i-(c.n-1)/2)*26,146,i<R.n?10:7,i<R.n?'#fff':'rgba(255,255,255,.35)');
 const tag=['','KONTROL KEBALIK!','Angin kencang!','Keranjang kecil!','Ketuk buah supaya jatuh!'][v];if(tag)tx(tag,W/2,176,15,'#ffe27a');
 if(v==2)for(let i=0;i<5;i++){g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=3;g.beginPath();const y=250+i*70,x=((T*wd*.8+i*90)%480+480)%480;g.moveTo(x-40,y);g.lineTo(x,y);g.stroke()}
 if(v==4){R.ph+=dt;R.tg=200+Math.sin(R.ph*1.5)*125;rr(30,222,340,8,4,'#7a5a3a')}
-else if(!done){R.t-=dt;if(R.t<=0&&R.q.length){R.t=.85;R.a.push({f:R.q.shift(),x:R.mv?rnd(40,360):(Math.random()<.5?rnd(40,Math.max(48,R.bx-R.bw/2-24)):rnd(Math.min(352,R.bx+R.bw/2+24),360)),y:-30,vy:0,vx:0,r:0,vr:rnd(-3,3),h:0})}}
+else if(!done&&act){R.t-=dt;if(R.t<=0&&R.q.length){R.t=.85;R.a.push({f:R.q.shift(),x:R.mv?rnd(40,360):(Math.random()<.5?rnd(40,Math.max(48,R.bx-R.bw/2-24)):rnd(Math.min(352,R.bx+R.bw/2+24),360)),y:-30,vy:0,vx:0,r:0,vr:rnd(-3,3),h:0})}}
 R.bx+=(R.tg-R.bx)*Math.min(1,dt*(v==4?10:14));R.sv+=(-R.s*220-R.sv*10)*dt;R.s+=R.sv*dt;
-R.a.forEach(f=>{if(f.h)f.y=245+Math.sin(T*2+f.hx)*3;else{f.vy+=(f.b?900:480)*dt;f.y+=f.vy*dt;f.x+=(f.vx+(f.fl||!R.mv?0:wd))*dt;f.r+=f.vr*dt;
+R.a.forEach(f=>{if(f.h)f.y=245+Math.sin(T*2+f.hx)*3;else if(act){f.vy+=(f.b?900:480)*dt;f.y+=f.vy*dt;f.x+=(f.vx+(f.fl||!R.mv?0:wd))*dt;f.r+=f.vr*dt;
 if(!f.b&&!f.fl&&f.vy>0&&f.y>by+8&&f.y<by+45&&Math.abs(f.x-R.bx)<R.bw/2-12&&!done){
 if(f.f==c.f){f.g=1;R.n++;R.s=.3;R.sv=0;puff(f.x,by+10,PAL[f.f%5],10);tone(380+R.n*80,.3,'sine',.22);tone(760+R.n*160,.15,'sine',.1);buzz(15);if(R.n>=c.n)win()}
 else{f.b=1;f.vy=-420;f.vx=rnd(-170,170);f.vr=9;R.s=.2;R.sv=0;fail('Bukan buah itu! Tangkap yang diminta.')}}
@@ -176,8 +176,8 @@ g.translate(f.x,f.y);g.rotate(f.r+(f.h?Math.sin(T*2+f.hx)*.08:0));g.drawImage(im
 R.a=R.a.filter(f=>!f.g);
 g.fillStyle='rgba(20,20,40,.18)';g.beginPath();g.ellipse(R.bx,by+R.bw*.42,R.bw*.45,7,0,0,7);g.fill();
 g.save();g.translate(R.bx,by+60);g.scale(1+R.s*.5,1-R.s*.5);g.translate(-R.bx,-by-60);basket(R.bx,by,R.bw);g.restore()},
-down(p){if(R.v==4){let b=null,d=50;R.a.forEach(f=>{const k=Math.hypot(p.x-f.x,p.y-f.y);if(f.h&&k<d){d=k;b=f}});if(b){b.h=0;b.vy=0;b.vr=rnd(-4,4);b.vx=0;tone(520,.08,'triangle',.15);noise(.04,.1,2500)}}else this.move(p)},
-move(p){R.mv=1;if(R.v!=4)R.tg=Math.max(60,Math.min(340,R.v==1?W-p.x:p.x))},up(){}};
+down(p){if(R.v==4){let b=null,d=50;R.a.forEach(f=>{const k=Math.hypot(p.x-f.x,p.y-f.y);if(f.h&&k<d){d=k;b=f}});if(b){R.mv=1;R.lastAct=T;b.h=0;b.vy=0;b.vr=rnd(-4,4);b.vx=0;tone(520,.08,'triangle',.15);noise(.04,.1,2500)}}else this.move(p)},
+move(p){R.mv=1;R.lastAct=T;if(R.v!=4)R.tg=Math.max(60,Math.min(340,R.v==1?W-p.x:p.x))},up(){}};
 
 // ===== Ketapel v2: Kucing menarik ketapel — interaktif penuh =====
 // Kucing berdiri di belakang ketapel, tangannya memegang tali,
@@ -1341,7 +1341,7 @@ Kaki untuk|Berjalan|Melihat|Mendengar`};
 const BKP=Object.fromEntries(Object.entries(BK_).map(([k,v])=>[k,v.split('\n').map(r=>r.split('|'))]));
 const FAM=[[/Kimia/,'K','🧪','#e3f2fd'],[/Biologi/,'B','🌱','#e8f5e9'],[/Fisika/,'F'],[/Indonesia/,'ID','📖','#fff3e0'],[/Inggris/,'EN','📖','#e8eaf6'],[/Pancasila|Agama|karakter/,'P','🕊️','#fffde7'],[/Sejarah|IPS|geografi|Geografi/,'S','🏛️','#efebe9'],[/Ekonomi/,'E','💰','#f1f8e9'],[/Informatika/,'I','💻','#e0f7fa'],[/Seni/,'A','🎨','#fce4ec'],[/PJOK|kebugaran|Motorik/,'O','⚽','#e8f5e9'],[/IPAS|IPA|Sains|Alam/,'N','🔬','#e0f2f1'],[/Bahasa & literasi|Sosial|Kemandirian|Kesiapan|Nilai/,'T','⭐','#fff8e1'],[/Bumi/,'','🌍','#e1f5fe']];
 {const o=M.calc;M.calc={land:1,init(){SKIN=null;const f=FAM.find(a=>a[0].test(L.s||''));if(f&&f[2])SKIN={e:f[2],bg:f[3]};
- if(f&&gi!==14&&BKP[f[1]]&&!/Matematika|Numerasi/.test(L.s)&&L.c.q){const b=BKP[f[1]][(li*7+gi*3)%BKP[f[1]].length],a=b[1];L.c={q:b[0]+' = ?',a,o:shuffle([a,b[2],b[3]])};L.e=a+' jawabannya. Coba lagi ya!'}
+ if(f&&gi<0&&BKP[f[1]]&&!/Matematika|Numerasi/.test(L.s)&&L.c.q)/*v57-logicfix2: bank BKP dimatikan total — soal level tidak pernah diganti soal bank per-subjek*/{const b=BKP[f[1]][(li*7+gi*3)%BKP[f[1]].length],a=b[1];L.c={q:b[0]+' = ?',a,o:shuffle([a,b[2],b[3]])};L.e=a+' jawabannya. Coba lagi ya!'}// v57-logicfix: bank soal BKP per-subjek (indeks li, bukan topik level) tidak lagi menimpa L.c untuk SD–SMA; soal level LV dipakai apa adanya
  o.init()},draw:o.draw,down:o.down,move:o.move,up:o.up}}
 function plugShape(x,y,c,t,sc,fl){g.save();g.translate(x,y);g.scale(sc,sc);if(SKIN){rr(-48,-42,96,100,20,fl>0?'#ff5a5a':c);rr(-40,-36,80,26,12,'rgba(255,255,255,.3)');tx(SKIN.e,0,-8,30,'#fff');tx(t,0,34,t.length>10?12:t.length>6?15:t.length>3?19:24,'#fff')}else{rr(-17,-34,9,30,3,'#d8dee9');rr(8,-34,9,30,3,'#d8dee9');rr(-30,-8,60,62,16,fl>0?'#ff5a5a':c);rr(-24,-4,48,12,8,'rgba(255,255,255,.28)');tx(t,0,28,t.length>4?19:t.length>2?24:30,'#fff')}g.restore()}
 
@@ -1408,7 +1408,7 @@ up(){const k=LR.dr;LR.dr=null;if(!k)return;const i=LR.sl.findIndex(s=>!s.c&&Math
 M.lab={land:1,init(){lab[L.X.k].init()},draw(dt){lab[L.X.k].draw(dt)},down(p){lab[L.X.k].down(p)},move(p){lab[L.X.k].move(p)},up(p){lab[L.X.k].up(p)}};
 const mkL=(s,x)=>({m:'lab',s,t:x.n,X:x,c:{},p:x.n,e:x.k==='rank'?'Cek lagi urutannya ya.':'Coba lagi pelan-pelan ya.',h:['Perhatikan alat dan meternya.','Garis hijau = target.','Putar atau seret alatnya pelan-pelan.']});
 LV[14]=[...DS,...Object.entries({Kimia:FAMS.K,Fisika:FAMS.F,Biologi:FAMS.B,IPAS:FAMS.N}).flatMap(([s,a])=>a.map(x=>mkL(s,x))),...RB.map((x,i)=>mkL(i?'Geografi':'Sejarah',x))];
-{const sd=startLevel;startLevel=function(){sd();if(gi<2||gi>=14||(L.m!=='calc'&&L.m!=='lab'))return;const s=L.s||'';if(/Matematika|Numerasi|Teknologi/.test(s))return;let a=null;if(/Kimia/.test(s))a=FAMS.K;else if(/Fisika/.test(s))a=FAMS.F;else if(/Biologi/.test(s))a=FAMS.B;else if(/IPAS|IPA|Sains|Alam/.test(s))a=FAMS.N;else if(/Sejarah/.test(s))a=[RB[0]];else if(/IPS|eografi|Ekonomi/.test(s))a=RB;if(!a)return;L.X=L.X||a[(li*5+gi)%a.length];L.m='lab';L.t=L.X.n;setWH(800,450);M.lab.init()}}
+{const sd=startLevel;startLevel=function(){sd();if(gi<14||(L.m!=='calc'&&L.m!=='lab'))return;const s=L.s||'';if(/Matematika|Numerasi|Teknologi/.test(s))return;let a=null;if(/Kimia/.test(s))a=FAMS.K;else if(/Fisika/.test(s))a=FAMS.F;else if(/Biologi/.test(s))a=FAMS.B;else if(/IPAS|IPA|Sains|Alam/.test(s))a=FAMS.N;else if(/Sejarah/.test(s))a=[RB[0]];else if(/IPS|eografi|Ekonomi/.test(s))a=RB;if(!a)return;L.X=L.X||a[(li*5+gi)%a.length];L.m='lab';L.t=L.X.n;setWH(800,450);M.lab.init()}}// v57-logicfix: wrapper subjek→lab generik (FAMS/RB) dimatikan untuk kurikulum SD–SMA (gi<14): dulu IPS/Sejarah/Ekonomi/IPA/Kimia/dll selalu dibelokkan ke lab isi tetap (rank gunung/planet, tuang garam, dll) yang tidak memakai soal level. Kini level memakai modul+materi LV-nya sendiri. Gi=14 (LAB SERU) tidak berubah.
 
 
 
@@ -1495,7 +1495,7 @@ down(p){if(L.X.g==='egg'&&Math.hypot(p.x-LF.sx,p.y-LF.sy)<60){LF.sd=1;LF.px=p.x;
 move(p){if(LF.sd){const dx=Math.abs(p.x-LF.px);LF.px=p.x;LF.sx=Math.max(100,Math.min(740,p.x));LF.sy=Math.max(60,Math.min(130,p.y));LF.em+=dx*.08;while(LF.em>1){LF.em--;LF.gr.push({x:LF.sx+rnd(-8,8),y:LF.sy+34,vy:60})}}else if(LF.dr){LF.dr.tx=p.x;LF.dr.ty=p.y}},
 up(){LF.sd=0;const o=LF.dr;LF.dr=null;if(!o)return;if(o.x>385&&o.x<675){o.st=1;o.vy=0}else{o.x=o.hx;o.y=o.hy;o.st=0}}}});
 function wt(x,y,v,r){ci(x,y+3,r,'rgba(0,0,0,.25)');ci(x,y,r,'#78909c');g.strokeStyle='#37474f';g.lineWidth=3;g.stroke();tx(v,x,y,r*.9,'#fff')}
-{const sd=startLevel;startLevel=function(){sd();if(gi>=14||!L||L.m==='dis')return;const s=L.s||'',q=(s+' '+(L.t||'')+' '+(L.p||'')).toLowerCase();let a=null;
+{const sd=startLevel;startLevel=function(){sd();return;/*v57-logicfix2: wrapper B dimatikan TOTAL termasuk TK — untuk TK ia mengubah reveal/wipe jadi calc berisi soal bank BKP ("Mata untuk = ?") yang tidak sesuai topik level, dan sisanya routing keyword ke lab FAMS generik. TK kini memakai modul LV asalnya (reveal/crank/rain/play52 dengan soal level sendiri).*/const s=L.s||'',q=(s+' '+(L.t||'')+' '+(L.p||'')).toLowerCase();let a=null;if(gi>=2||!L||L.m==='dis')return;
  if(gi<2&&/Numerasi|Matematika|logika/i.test(s))return;
  if(/siang|malam|fase bulan|matahari terbit|terbenam/.test(q))a=SKY;else if(/apung|tenggelam|massa jenis/.test(q))a=FLT;else if(/Seni|warna|pelangi/i.test(q))a=MIX;else if(/Kimia/.test(s))a=FAMS.K;else if(/Fisika/.test(s))a=FAMS.F;else if(/Biologi/.test(s))a=FAMS.B;else if(/Matematika|Numerasi|logika/.test(s))a=gi<2?SCL.slice(0,3):MATH;else if(/IPAS|IPA|Sains|Alam|Bumi/.test(s))a=FAMS.N;else if(/Sejarah/.test(s))a=[RB[0]];else if(/IPS|eografi|Ekonomi/.test(s))a=RB;
  if(a){L.X=a[(li*5+gi)%a.length];L.m='lab';L.t=L.X.n;setWH(800,450);M.lab.init();return}
@@ -1552,7 +1552,7 @@ draw(dt){LW.t+=dt;const c=L.X,done_=LW.sl.every(s=>s.f);g.save();g.textAlign='ce
 down(p){LW.dr=null;let b=1e9;LW.lt.forEach(l=>{const d=Math.hypot(p.x-l.x,p.y-l.y);if(l.in<0&&d<44&&d<b){b=d;LW.dr=l}});if(LW.dr){tone(520,.05,'triangle',.12);buzz(8)}},
 move(p){const l=LW.dr;if(l){l.x=p.x;l.y=p.y-16;l.tx=l.x;l.ty=l.y}},
 up(){const l=LW.dr;LW.dr=null;if(!l)return;const i=LW.sl.findIndex(s=>!s.f&&Math.abs(l.x-s.x)<LW.sp*.55+8&&Math.abs(l.y-s.y)<70);if(i>=0&&LW.sl[i].ch===l.ch){const s=LW.sl[i];s.f=l;l.in=i;l.tx=s.x;l.ty=s.y;l.sq=.3;tone(440+i*70,.3);puff(s.x,s.y,l.c,8)}else{l.tx=l.hx;l.ty=l.hy;tone(200,.12,'square',.07);buzz([20,20]);if(i>=0)fail('Bukan huruf itu.')}}};
-{const sd=startLevel;startLevel=function(){sd();if(gi>=14||!L||L.m==='dis'||L.m==='lab')return;if(gi<2&&/Numerasi|Matematika|logika/i.test(L.s||''))return;const s=L.s||'';let k='ID';if(gi<2)k='TK';else if(/Inggris/.test(s))k='EN';else if(/Pancasila|PKn|Kewarganegaraan|karakter/i.test(s))k='PK';else if(/Agama|Budi/.test(s))k='AG';else if(/PJOK|kebugaran|Motorik|Olahraga/.test(s))k='OR';else if(/Informatika|Komputer|logika/.test(s))k='IT';const b=WBP[k];L.X=b[(li*5+gi*3)%b.length];L.m='lab';L.t=L.X.n;setWH(800,450);M.lab.init()}}
+{const sd=startLevel;startLevel=function(){sd();return;const s=L.s||'';let k='ID';/*v57-logicfix2: routing WBP per-subjek DIMATIKAN TOTAL (termasuk TK): dulu semua level TK non-lab/non-numerasi dipaksa jadi lab susun-kata WBP, lalu dirotasi wrapper terakhir jadi sling/catch/crane — materi level hilang. Level kini memakai modul LV asalnya.*/if(gi>=2||!L||L.m==='dis'||L.m==='lab')return;if(gi<2&&/Numerasi|Matematika|logika/i.test(L.s||''))return;if(gi<2)k='TK';else if(/Inggris/.test(s))k='EN';else if(/Pancasila|PKn|Kewarganegaraan|karakter/i.test(s))k='PK';else if(/Agama|Budi/.test(s))k='AG';else if(/PJOK|kebugaran|Motorik|Olahraga/.test(s))k='OR';else if(/Informatika|Komputer|logika/.test(s))k='IT';const b=WBP[k];L.X=b[(li*5+gi*3)%b.length];L.m='lab';L.t=L.X.n;setWH(800,450);M.lab.init()}}
 
 
 // v21: interaksi "satisfying" ala colok: kabel Verlet menempel pada huruf, tarikan elastis (spring lag + tilt), magnet snap, squash/stretch, percikan, getar & suara
@@ -1590,7 +1590,7 @@ draw(dt){const c=L.X,w=c.w;LC.t+=dt;LC.sp-=dt;if(LC.sp<=0){LC.sp=.7;const ch=Mat
  g.save();g.translate(LC.bx,372);g.rotate(Math.max(-.4,Math.min(.4,LC.vx*.0009)));g.scale(1-LC.sq*.3*Math.sin(LC.t*30),1+LC.sq*.4*Math.sin(LC.t*30));ink(()=>{g.moveTo(-62,-36);g.lineTo(-48,42);g.lineTo(48,42);g.lineTo(62,-36)},'#c8693f',4);for(let i=-1;i<=1;i++)line(()=>{g.moveTo(i*28,-30);g.lineTo(i*22,38)},2.5,'#8d4b2a');line(()=>{g.moveTo(-56,0);g.lineTo(56,0)},2.5,'#8d4b2a');g.restore()},
 down(p){LC.tx=Math.max(70,Math.min(730,p.x))},move(p){LC.tx=Math.max(70,Math.min(730,p.x))},up(){}};
 const SL0={x:130,y:335};
-function slB(){const w=L.X.w;return{ch:Math.random()<.45?w[LSl.idx]||w[0]:pick([...w,...LAL]),x:rnd(340,740),y:rnd(190,330),ph:rnd(0,6),sh:0}}
+function slB(){const w=L.X.w;/*v57-logicfix2: gelembung huruf di slot grid tetap (dulu rnd penuh → 7 gelembung saling tumpuk di kanan)*/const SLOTS=[[350,200],[470,200],[590,200],[705,200],[410,290],[565,290],[705,290]];const occ=(typeof LSl!=='undefined'&&LSl.bub)?LSl.bub:[];let best=SLOTS[0],bd=-1;for(const s2 of SLOTS){let md=1e9;for(const b2 of occ){const d=Math.hypot(b2.x-s2[0],b2.y-s2[1]);if(d<md)md=d}if(md>bd){bd=md;best=s2}}return{ch:Math.random()<.45?w[LSl.idx]||w[0]:pick([...w,...LAL]),x:best[0],y:best[1],ph:rnd(0,6),sh:0}}
 lab.sling={init(){LSl={idx:0,b:{x:SL0.x,y:SL0.y,vx:0,vy:0,fly:0},dr:0,bub:[],t:0,rs:0};for(let i=0;i<7;i++)LSl.bub.push(slB())},
 draw(dt){const c=L.X,b=LSl.b;LSl.t+=dt;if(!LSl.bub.some(q=>q.ch===c.w[LSl.idx])&&LSl.idx<c.w.length)LSl.bub[0]=slB(),LSl.bub[0].ch=c.w[LSl.idx];
  if(b.fly){b.vy+=640*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;LSl.bub.forEach((q,i)=>{const qx=q.x,qy=q.y+Math.sin(LSl.t*1.4+q.ph)*8;if(b.fly&&Math.hypot(b.x-qx,b.y-qy)<40){b.fly=0;LSl.rs=.35;if(q.ch===c.w[LSl.idx]){LSl.idx++;tone(440+LSl.idx*90,.3);noise(.05,.2,1500,'bandpass');puff(qx,qy,lc(q.ch),14);buzz(18);LSl.bub[i]=slB();if(LSl.idx>=c.w.length&&!done){say(c.w+'!',3);win()}}else{q.sh=.5;tone(170,.12,'square',.08);buzz([20,20]);fail('Bukan huruf itu.')}}});if(b.fly&&(b.y>H+40||b.x>W+40||b.x<-40)){b.fly=0;LSl.rs=.3}}
@@ -1614,7 +1614,7 @@ draw(dt){const c=L.X,S=LCr;S.t+=dt;if(S.st===0){S.cx+=(S.tx-S.cx)*Math.min(1,dt*
  for(const s of [-1,1]){line(()=>{g.moveTo(S.cx,S.cy);g.lineTo(S.cx+s*(10+S.op*22),S.cy+24);g.lineTo(S.cx+s*(4+S.op*14),S.cy+44)},7,INK);line(()=>{g.moveTo(S.cx,S.cy);g.lineTo(S.cx+s*(10+S.op*22),S.cy+24);g.lineTo(S.cx+s*(4+S.op*14),S.cy+44)},4,'#cfd8dc')}ci(S.cx,S.cy,10,'#ffb300');g.strokeStyle=INK;g.lineWidth=3;g.stroke();
  if(S.held)glyph(S.held.ch,S.cx,S.cy+46,44,lc(S.held.ch),Math.sin(S.t*8)*.1)},
 down(p){if(LCr.st===0)LCr.tx=Math.max(60,Math.min(700,p.x))},move(p){if(LCr.st===0)LCr.tx=Math.max(60,Math.min(700,p.x))},up(){if(LCr.st===0){LCr.st=1;tone(300,.1,'sawtooth',.06)}}};
-{const sd=startLevel;startLevel=function(){sd();if(gi>=14||!L||L.m!=='lab'||!L.X||(L.X.k!=='word'&&!L.X._w))return;if(!L.X._w)L.X={...L.X,_w:1};const k=['word','catch','sling','crane'][(li*3+gi)%4];L.X.k=k;L.t=L.X.n;setWH(800,450);M.lab.init()}}
+{const sd=startLevel;startLevel=function(){sd();return;/*v57-logicfix2: rotasi paritas word→catch/sling/crane DIMATIKAN — mekanik lab tidak boleh ditentukan nomor level, hanya dari data level*/if(gi>=14||!L||L.m!=='lab'||!L.X||(L.X.k!=='word'&&!L.X._w))return;if(!L.X._w)L.X={...L.X,_w:1};const k=['word','catch','sling','crane'][(li*3+gi)%4];L.X.k=k;L.t=L.X.n;setWH(800,450);M.lab.init()}}
 
 </script>
 
@@ -3007,10 +3007,11 @@ Object.assign(window.BGX = window.BGX || {}, {
       if (/dialog|percakapan|situasi|pesan|surat|cerita|tokoh|watak/.test(q)) set('story', 'Percakapan situasional');
       else if (/kalimat|menyusun kalimat|susunan kata/.test(q)) set('v23sen', 'Susun kalimat');
     } else if (/geografi|sejarah|\bips\b/.test(s)) {
-      if (/peta|wilayah|pulau|benua|migrasi/.test(q)) set('v23map', 'Peta kepulauan');
-      else if (/iklim|ketinggian|gunung|cuaca|suhu|sumber daya|tambang|hujan/.test(q)) set('atlas', 'Iklim & ketinggian');
-      else if (/zaman|praaksara|kerajaan|kemerdekaan|proklamasi|peristiwa|sejarah|jalur/.test(q)) set('timeline', 'Linimasa');
-      // v57: sisa topik geo/sej/ips tetap soal generator (bukan urutan peristiwa generik)
+      // v57-logicfix: routing IPS ke atlas/timeline/v23map DICABUT. atlas24 & timeline24 isinya
+      // game generik tetap (ketinggian→suhu, EV24 fixed) yang tidak memakai soal level sama sekali —
+      // IPS jadi game yang tidak nyambung dengan materinya. Semua level IPS kini tetap modul
+      // asalnya (calc→play52 kartu jawaban teks di v52), yang memuat Q&A level yang sebenarnya.
+      // (branch lama: peta→v23map [modul tak terdefinisi], iklim→atlas, sejarah→timeline)
     } else if (/seni|prakarya/.test(s)) {
       if (/musik|nada|irama|lagu|ingatan/.test(q)) set('compose', 'Pola nada');
       else if (/warna|campur|lukis|gambar|rupa/.test(q)) set('__mix', 'Campur warna');
@@ -3027,6 +3028,11 @@ Object.assign(window.BGX = window.BGX || {}, {
       if (/anggaran|uang|tabungan|belanja|keuangan|konsumen|produsen|pasar|harga|bank|biaya|pendapatan/.test(q)) set('v23bud', 'Anggaran');
     }
     if (!m) return;
+    // v57-logicfix2: lab generik isi-tetap (story/civic/healthlab/binary/timeline/atlas/compose/
+    // molecule/ramp/geom + campur warna) TIDAK lagi mengambil alih level: isinya tidak memakai
+    // soal/topik level sama sekali (target biner dari li/gi, situasi civic tetap, EV timeline
+    // tetap). Modul v25* yang menghasilkan masalah dari topik level tetap diizinkan di bawah.
+    if (V24KEYS.indexOf(m) >= 0 || m === '__mix') return;
     if (m === '__mix') {
       if (typeof MIX === 'undefined' || !M.lab) return;
       const mx = MIX[(li * 3 + gi) % MIX.length];
@@ -3807,7 +3813,7 @@ function pillHUD(x,y,w,h,kind,text){ // pill flat ala referensi: kuning utk bint
  const tw=g.measureText(String(text)).width,avail=w-h*1.15;
  if(tw>avail&&avail>10){fz=Math.max(10,Math.floor(fz*avail/tw));g.font='700 '+fz+'px "FredokaK","Trebuchet MS",sans-serif'}
  g.fillText(String(text),x+h*.62+(w-h*1.15)/2,y+h/2+1);
- if(kind==='star')star46(x+h*.52,y+h/2,h*.58,true);else{g.save();g.translate(x+h*.52,y+h/2);const isz=h*.62;g.drawImage(spr(12),-isz/2,-isz/2,isz,isz);g.restore()}}
+  if(kind==='star')star46(x+h*.5,y+h/2,h*.34,true);else{g.save();g.translate(x+h*.52,y+h/2);const isz=h*.62;g.drawImage(spr(12),-isz/2,-isz/2,isz,isz);g.restore()}} // v57-logicfix2: HW.star menggambar di luar radius nominalnya — bintang diperkecil kuat agar tidak keluar pill / nabrak tombol speaker
 function banner(cx,cy,text,sub,col){const ch=cv.height,bh=ch*.088;let z=fitZ(text,bh*.56,cv.width*.34,700);g.font='700 '+Math.round(z*1.04)+'px '+F46;const tw=Math.max(g.measureText(text).width+bh*1.3,ch*.42),x=cx-tw/2,y=cy-bh/2,lw=Math.max(2.5,ch*.0055);
  const _bim=BTN46[col==='#ffb020'?'banner_amber':col==='#7b5cff'?'banner_purple':col==='#2fb5e8'?'banner_blue':'banner_red'];
  if(ok46(_bim)){const TW=tw/.7414,TH=bh/.7684;g.drawImage(_bim,cx-TW/2,cy-TH/2,TW,TH)}
@@ -5718,9 +5724,15 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
   init(){
    const c=L.c||{},q=c.q||L.t||'Ayo bermain!',a=String(c.a??'').trim(),opts=(c.o||[]).map(String);
    P={mode:'catchnum',score:0,t:0,spawn:0,items:[],bx:W/2,tx:W/2,shake:0,round:0,fruits:[],basket:0,drag:null,cards:[],answer:a,choices:opts,q};
-   const ar=parseArith(q),isNum=/^-?\d+(\.\d+)?$/.test(a);
-   const resOk=ar&&isNum&&Math.abs(ar.res-parseFloat(a))<1e-9;
-   if(!isNum&&(opts.length>=2)){
+    const ar=parseArith(q),isNum=/^-?\d+(\.\d+)?$/.test(a);
+    // v57-logicfix: game buah (collect) & balon angka (catchnum) HANYA untuk Matematika/Numerasi.
+    // Mapel lain (IPS, IPA, Bahasa, Informatika, dll) selalu kartu jawaban teks — soalnya pilihan
+    // kata/angka sesuai materi level, bukan gameplay hitung buah. Dulu semua calc dipaksa ke
+    // play52 tanpa cek mapel, sehingga IPS terasa seperti "game tarik apel".
+    const subj52=String(L.s||'').toLowerCase();
+    const isMath52=/matematika|numerasi/.test(subj52);
+    const resOk=isMath52&&ar&&isNum&&Math.abs(ar.res-parseFloat(a))<1e-9;
+    if((!isNum||!isMath52)&&(opts.length>=2)){
     P.mode='dragcard';P.sub=L.t||'Pilih yang benar dengan menyeret';
     this.deal52();
    }else if(resOk&&ar.op==='+'&&ar.a+ar.b<=24){
@@ -5755,7 +5767,7 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
    if(!P)return;
    P.t+=dt;
    const c=L.c||{};
-   hdr24(P.q,L.t+' · '+P.sub);
+    hdr24(P.q,P.sub); // v57-logicfix2: dulu L.t+' · '+P.sub — untuk dragcard P.sub==L.t (topik) sehingga pill menampilkan topik dobel
    if(P.mode==='collect')this.drawCollect52(dt);
    else if(P.mode==='catchnum')this.drawCatch52(dt);
    else if(P.mode==='dragcard')this.drawCards52(dt);
@@ -5811,24 +5823,46 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
    g.restore();
    tx('⭐ '+P.score+'/3',W/2,168,18,'#ffe27a');
   },
-  drawCards52(dt){
-   // kotak ajaib
-   const pulse=1+Math.sin(P.t*3)*.03;
-   g.save();g.translate(W/2,168);g.scale(pulse,pulse);g.translate(-W/2,-168);
-   rr(W/2-160,118,320,100,20,'#8a5a33',null);rr(W/2-138,132,276,72,14,'#5d3c1e',null);
-   tx('KOTAK AJAIB',W/2,152,14,'#ffd166');tx('seret atau ketuk kartu ke sini',W/2,182,13,'#ffffffbb');
-   g.restore();
-   P.cards.forEach(cd=>{
-    if(!cd.drag){cd.x+=(cd.hx-cd.x)*Math.min(1,dt*10);cd.y+=(cd.hy-cd.y)*Math.min(1,dt*10)}
-    const w=cd.text.length>10?196:168,h=64,x=cd.drag?cd.x-w/2:cd.x-w/2,y=cd.drag?cd.y-h/2-26:cd.y-h/2+bob0(cd);
-    // bayangan + kartu kertas
-    rr(x+3,y+4,w,h,14,'#33200f',null);rr(x,y,w,h,14,'#fff6e2',null);
-    tx(emo52(cd.text),x+26,y+h/2,28,'#20233a');
-    let z=17;g.save();g.font='800 '+z+'px "Trebuchet MS",sans-serif';while(z>10&&g.measureText(cd.text).width>w-56){z--;g.font='800 '+z+'px "Trebuchet MS",sans-serif'}g.restore();
-    tx(cd.text,x+w/2+14,y+h/2,z,'#20233a');
-   });
-   tx('Ronde '+(P.round+1)+'/3',W/2,402,16,'#ffe27a');
-  },
+   drawCards52(dt){
+    // v57-logicfix2 layout: kotak JAWABAN di y165–245 — di bawah pill soal hdr24 (y122–149)
+    // dan baris ke-2 soal (~y111). Dulu kotak y118 menimpa keduanya: pill terpotong kotak,
+    // baris soal ke-2 tertutup tepi atas kotak. Hitbox di up() diselaraskan (y150–260).
+    const pulse=1+Math.sin(P.t*3)*.03;
+    g.save();g.translate(W/2,205);g.scale(pulse,pulse);g.translate(-W/2,-205);
+    rr(W/2-160,165,320,80,20,'#8a5a33',null);rr(W/2-138,178,276,54,14,'#5d3c1e',null);
+    // v57-logicfix3: teks kotak digambar fillText langsung, BUKAN tx() — wrapper tx v45
+    // mengonversi warna terang (lum>.66) menjadi tinta gelap bila onDark(x,y) gagal
+    // mengenali rect kotak ini, sehingga teks di atas cokelat tua nyaris tak terlihat.
+    g.save();g.textAlign='center';g.textBaseline='middle';
+    g.font='800 16px "NunitoK","Trebuchet MS",sans-serif';g.fillStyle='#ffe27a';g.fillText('KOTAK JAWABAN',W/2,196);
+    g.font='800 13px "NunitoK","Trebuchet MS",sans-serif';g.fillStyle='#ffffff';g.fillText('seret atau ketuk kartu ke sini',W/2,220);
+    g.restore();
+    g.restore();
+    // teks kartu: bungkus maks 2 baris diukur dengan font AKTUAL yang menggambar (NunitoK via
+    // setter v53). Dulu hanya mengecilkan font dgn metrik Trebuchet → teks panjang tetap luber
+    // melewati tepi kartu (mis. "Pertama tempat anak tumbuh dan belajar").
+    const lines52=(text,maxW)=>{
+     let z=16;const fits=(zz)=>{g.save();g.font='800 '+zz+'px "NunitoK","Trebuchet MS",sans-serif';
+      const words=String(text).split(' '),ls=[];let cur='';
+      for(const wd of words){const t=cur?cur+' '+wd:wd;if(g.measureText(t).width<=maxW||!cur)cur=t;else{ls.push(cur);cur=wd}}
+      if(cur)ls.push(cur);g.restore();return ls};
+     let ls=fits(z);while(ls.length>2&&z>10){z--;ls=fits(z)}
+     if(ls.length>2)ls=[ls[0],ls.slice(1).join(' ')];
+     return{ls,z};
+    };
+    P.cards.forEach(cd=>{
+     if(!cd.drag){cd.x+=(cd.hx-cd.x)*Math.min(1,dt*10);cd.y+=(cd.hy-cd.y)*Math.min(1,dt*10)}
+     const w=cd.text.length>10?196:168,h=72,x=cd.x-w/2,y=cd.drag?cd.y-h/2-26:cd.y-h/2+bob0(cd);
+     // bayangan + kartu kertas
+     rr(x+3,y+4,w,h,14,'#33200f',null);rr(x,y,w,h,14,'#fff6e2',null);
+     const iconX=gi<2;
+     if(iconX)tx(emo52(cd.text),x+26,y+h/2,28,'#20233a'); // v57-logicfix: ikon emoji (sering 🍎) hanya TK; SD+ kartu teks murni
+     const{ls,z}=lines52(cd.text,w-(iconX?52:28));
+     const cx=iconX?x+52+(w-52)/2:x+w/2;
+     ls.forEach((ln,k)=>tx(ln,cx,y+h/2+(k-(ls.length-1)/2)*19,z,'#20233a'));
+    });
+    tx('Ronde '+(P.round+1)+'/3',W/2,415,16,'#ffe27a');
+   },
   down(p){
    if(!P||done)return;
    if(P.mode==='collect'){
@@ -5866,9 +5900,9 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
     // v57-fix: ketukan pada kartu = langsung coba jawaban (tidak wajib menyeret jauh ke atas);
     // kotak jatuhnya juga diperlebar toleransinya
     const tapped=Math.hypot(p.x-(d.sx??p.x),p.y-(d.sy??p.y))<16;
-    const inBox=tapped||(p.x>W/2-190&&p.x<W/2+190&&p.y>98&&p.y<240);
+     const inBox=tapped||(p.x>W/2-190&&p.x<W/2+190&&p.y>150&&p.y<262); // selaras kotak y165–245 (v57-logicfix2)
     if(inBox&&d.correct){
-     P.round++;puff(W/2,168,'#7dff9a',16);tone(620,.16,'sine',.15);buzz(16);
+      P.round++;puff(W/2,205,'#7dff9a',16);tone(620,.16,'sine',.15);buzz(16);
      if(P.round>=3){say('Tiga ronde selesai. Kamu hebat!',4);win()}
      else this.deal52();
     }else if(inBox){fail('Bukan kartu itu. Seret kartu yang lain.');tone(170,.14,'sawtooth',.09);buzz([20,20])}
@@ -6091,11 +6125,11 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
  const HINTS=['Ups! Coba lagi ya, kamu pasti bisa!','Hampir! Sekali lagi!','Tenang, kucing percaya sama kamu!'];
 
  function drawSplash(now){
-  const t=(now-P53.t0)/1000;if(t<0||t>2.6)return;
-  const inT=ease(t/.55),out=t>1.9?Math.min(1,(t-1.9)/.7):0,a=1-out,cw=cv.width,ch=cv.height;
+  const t=(now-P53.t0)/1000;if(t<0||t>1.8)return; // v57-logicfix2: splash diperpendek 2.6s→1.8s (fade mulai 1.2s)
+  const inT=ease(t/.55),out=t>1.2?Math.min(1,(t-1.2)/.6):0,a=1-out,cw=cv.width,ch=cv.height;
   g.save();g.setTransform(1,0,0,1,0,0);
   g.globalAlpha=a; // splash di atas bgpack langsung — tanpa tirai krem
-  const cx=cw/2,cy=ch*.46,k=Math.min(S,cw/900);
+  const cx=cw/2,cy=ch*.24,k=Math.min(S,cw/900); // v57-logicfix2: dari tengah layar (.46) ke atas (.24) agar tidak menimpa kotak/kartu gameplay
   // sinar berputar
   g.save();g.translate(cx,cy);g.rotate(now/1900);g.globalAlpha=.30*a;const R=Math.hypot(cw,ch);
   for(let i=0;i<14;i++){g.rotate(Math.PI/7);g.beginPath();g.moveTo(0,0);g.lineTo(-R*.05,-R);g.lineTo(R*.05,-R);g.closePath();g.fillStyle=i%2?'#ffe08a':'#ffd0a0';g.fill()}g.restore();
@@ -6103,7 +6137,7 @@ window.MATERI={"TK A":[{"s":"Numerasi awal","t":"mengenal banyak dan sedikit","r
    const maxw=Math.min(720,cw/k*.92);
    // teks misi besar ala slam (TEMBAK!): TANPA pill/kotak apa pun — langsung huruf chunky di atas bg
    const ls53=wrapT(P53.title,maxw).slice(0,2);
-   let ts=54;g.font='700 54px x';const lw0=Math.max.apply(null,ls53.map(l=>g.measureText(l).width));if(lw0>maxw)ts=Math.max(20,54*maxw/lw0);
+   let ts=32;g.font='700 32px x';const lw0=Math.max.apply(null,ls53.map(l=>g.measureText(l).width));if(lw0>maxw)ts=Math.max(16,32*maxw/lw0); // v57-logicfix2: cap 54→32px
    g.font='700 '+ts+'px x';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
    const lh53=ts*1.12,y53=-(ls53.length-1)*lh53/2;
    ls53.forEach((l,i)=>{const y=y53+i*lh53;

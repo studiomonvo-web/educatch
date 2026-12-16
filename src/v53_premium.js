@@ -122,11 +122,11 @@
  const HINTS=['Ups! Coba lagi ya, kamu pasti bisa!','Hampir! Sekali lagi!','Tenang, kucing percaya sama kamu!'];
 
  function drawSplash(now){
-  const t=(now-P53.t0)/1000;if(t<0||t>2.6)return;
-  const inT=ease(t/.55),out=t>1.9?Math.min(1,(t-1.9)/.7):0,a=1-out,cw=cv.width,ch=cv.height;
+  const t=(now-P53.t0)/1000;if(t<0||t>1.8)return; // v57-logicfix2: splash diperpendek 2.6s→1.8s (fade mulai 1.2s)
+  const inT=ease(t/.55),out=t>1.2?Math.min(1,(t-1.2)/.6):0,a=1-out,cw=cv.width,ch=cv.height;
   g.save();g.setTransform(1,0,0,1,0,0);
   g.globalAlpha=a; // splash di atas bgpack langsung — tanpa tirai krem
-  const cx=cw/2,cy=ch*.46,k=Math.min(S,cw/900);
+  const cx=cw/2,cy=ch*.24,k=Math.min(S,cw/900); // v57-logicfix2: dari tengah layar (.46) ke atas (.24) agar tidak menimpa kotak/kartu gameplay
   // sinar berputar
   g.save();g.translate(cx,cy);g.rotate(now/1900);g.globalAlpha=.30*a;const R=Math.hypot(cw,ch);
   for(let i=0;i<14;i++){g.rotate(Math.PI/7);g.beginPath();g.moveTo(0,0);g.lineTo(-R*.05,-R);g.lineTo(R*.05,-R);g.closePath();g.fillStyle=i%2?'#ffe08a':'#ffd0a0';g.fill()}g.restore();
@@ -134,7 +134,7 @@
    const maxw=Math.min(720,cw/k*.92);
    // teks misi besar ala slam (TEMBAK!): TANPA pill/kotak apa pun — langsung huruf chunky di atas bg
    const ls53=wrapT(P53.title,maxw).slice(0,2);
-   let ts=54;g.font='700 54px x';const lw0=Math.max.apply(null,ls53.map(l=>g.measureText(l).width));if(lw0>maxw)ts=Math.max(20,54*maxw/lw0);
+   let ts=32;g.font='700 32px x';const lw0=Math.max.apply(null,ls53.map(l=>g.measureText(l).width));if(lw0>maxw)ts=Math.max(16,32*maxw/lw0); // v57-logicfix2: cap 54→32px
    g.font='700 '+ts+'px x';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
    const lh53=ts*1.12,y53=-(ls53.length-1)*lh53/2;
    ls53.forEach((l,i)=>{const y=y53+i*lh53;

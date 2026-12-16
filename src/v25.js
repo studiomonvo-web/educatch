@@ -761,10 +761,11 @@ Object.assign(window.BGX = window.BGX || {}, {
       if (/dialog|percakapan|situasi|pesan|surat|cerita|tokoh|watak/.test(q)) set('story', 'Percakapan situasional');
       else if (/kalimat|menyusun kalimat|susunan kata/.test(q)) set('v23sen', 'Susun kalimat');
     } else if (/geografi|sejarah|\bips\b/.test(s)) {
-      if (/peta|wilayah|pulau|benua|migrasi/.test(q)) set('v23map', 'Peta kepulauan');
-      else if (/iklim|ketinggian|gunung|cuaca|suhu|sumber daya|tambang|hujan/.test(q)) set('atlas', 'Iklim & ketinggian');
-      else if (/zaman|praaksara|kerajaan|kemerdekaan|proklamasi|peristiwa|sejarah|jalur/.test(q)) set('timeline', 'Linimasa');
-      // v57: sisa topik geo/sej/ips tetap soal generator (bukan urutan peristiwa generik)
+      // v57-logicfix: routing IPS ke atlas/timeline/v23map DICABUT. atlas24 & timeline24 isinya
+      // game generik tetap (ketinggian→suhu, EV24 fixed) yang tidak memakai soal level sama sekali —
+      // IPS jadi game yang tidak nyambung dengan materinya. Semua level IPS kini tetap modul
+      // asalnya (calc→play52 kartu jawaban teks di v52), yang memuat Q&A level yang sebenarnya.
+      // (branch lama: peta→v23map [modul tak terdefinisi], iklim→atlas, sejarah→timeline)
     } else if (/seni|prakarya/.test(s)) {
       if (/musik|nada|irama|lagu|ingatan/.test(q)) set('compose', 'Pola nada');
       else if (/warna|campur|lukis|gambar|rupa/.test(q)) set('__mix', 'Campur warna');
@@ -781,6 +782,11 @@ Object.assign(window.BGX = window.BGX || {}, {
       if (/anggaran|uang|tabungan|belanja|keuangan|konsumen|produsen|pasar|harga|bank|biaya|pendapatan/.test(q)) set('v23bud', 'Anggaran');
     }
     if (!m) return;
+    // v57-logicfix2: lab generik isi-tetap (story/civic/healthlab/binary/timeline/atlas/compose/
+    // molecule/ramp/geom + campur warna) TIDAK lagi mengambil alih level: isinya tidak memakai
+    // soal/topik level sama sekali (target biner dari li/gi, situasi civic tetap, EV timeline
+    // tetap). Modul v25* yang menghasilkan masalah dari topik level tetap diizinkan di bawah.
+    if (V24KEYS.indexOf(m) >= 0 || m === '__mix') return;
     if (m === '__mix') {
       if (typeof MIX === 'undefined' || !M.lab) return;
       const mx = MIX[(li * 3 + gi) % MIX.length];

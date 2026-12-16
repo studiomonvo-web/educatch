@@ -100,9 +100,15 @@
   init(){
    const c=L.c||{},q=c.q||L.t||'Ayo bermain!',a=String(c.a??'').trim(),opts=(c.o||[]).map(String);
    P={mode:'catchnum',score:0,t:0,spawn:0,items:[],bx:W/2,tx:W/2,shake:0,round:0,fruits:[],basket:0,drag:null,cards:[],answer:a,choices:opts,q};
-   const ar=parseArith(q),isNum=/^-?\d+(\.\d+)?$/.test(a);
-   const resOk=ar&&isNum&&Math.abs(ar.res-parseFloat(a))<1e-9;
-   if(!isNum&&(opts.length>=2)){
+    const ar=parseArith(q),isNum=/^-?\d+(\.\d+)?$/.test(a);
+    // v57-logicfix: game buah (collect) & balon angka (catchnum) HANYA untuk Matematika/Numerasi.
+    // Mapel lain (IPS, IPA, Bahasa, Informatika, dll) selalu kartu jawaban teks — soalnya pilihan
+    // kata/angka sesuai materi level, bukan gameplay hitung buah. Dulu semua calc dipaksa ke
+    // play52 tanpa cek mapel, sehingga IPS terasa seperti "game tarik apel".
+    const subj52=String(L.s||'').toLowerCase();
+    const isMath52=/matematika|numerasi/.test(subj52);
+    const resOk=isMath52&&ar&&isNum&&Math.abs(ar.res-parseFloat(a))<1e-9;
+    if((!isNum||!isMath52)&&(opts.length>=2)){
     P.mode='dragcard';P.sub=L.t||'Pilih yang benar dengan menyeret';
     this.deal52();
    }else if(resOk&&ar.op==='+'&&ar.a+ar.b<=24){
@@ -137,7 +143,7 @@
    if(!P)return;
    P.t+=dt;
    const c=L.c||{};
-   hdr24(P.q,L.t+' · '+P.sub);
+    hdr24(P.q,P.sub); // v57-logicfix2: dulu L.t+' · '+P.sub — untuk dragcard P.sub==L.t (topik) sehingga pill menampilkan topik dobel
    if(P.mode==='collect')this.drawCollect52(dt);
    else if(P.mode==='catchnum')this.drawCatch52(dt);
    else if(P.mode==='dragcard')this.drawCards52(dt);
@@ -193,24 +199,46 @@
    g.restore();
    tx('⭐ '+P.score+'/3',W/2,168,18,'#ffe27a');
   },
-  drawCards52(dt){
-   // kotak ajaib
-   const pulse=1+Math.sin(P.t*3)*.03;
-   g.save();g.translate(W/2,168);g.scale(pulse,pulse);g.translate(-W/2,-168);
-   rr(W/2-160,118,320,100,20,'#8a5a33',null);rr(W/2-138,132,276,72,14,'#5d3c1e',null);
-   tx('KOTAK AJAIB',W/2,152,14,'#ffd166');tx('seret atau ketuk kartu ke sini',W/2,182,13,'#ffffffbb');
-   g.restore();
-   P.cards.forEach(cd=>{
-    if(!cd.drag){cd.x+=(cd.hx-cd.x)*Math.min(1,dt*10);cd.y+=(cd.hy-cd.y)*Math.min(1,dt*10)}
-    const w=cd.text.length>10?196:168,h=64,x=cd.drag?cd.x-w/2:cd.x-w/2,y=cd.drag?cd.y-h/2-26:cd.y-h/2+bob0(cd);
-    // bayangan + kartu kertas
-    rr(x+3,y+4,w,h,14,'#33200f',null);rr(x,y,w,h,14,'#fff6e2',null);
-    tx(emo52(cd.text),x+26,y+h/2,28,'#20233a');
-    let z=17;g.save();g.font='800 '+z+'px "Trebuchet MS",sans-serif';while(z>10&&g.measureText(cd.text).width>w-56){z--;g.font='800 '+z+'px "Trebuchet MS",sans-serif'}g.restore();
-    tx(cd.text,x+w/2+14,y+h/2,z,'#20233a');
-   });
-   tx('Ronde '+(P.round+1)+'/3',W/2,402,16,'#ffe27a');
-  },
+   drawCards52(dt){
+    // v57-logicfix2 layout: kotak JAWABAN di y165–245 — di bawah pill soal hdr24 (y122–149)
+    // dan baris ke-2 soal (~y111). Dulu kotak y118 menimpa keduanya: pill terpotong kotak,
+    // baris soal ke-2 tertutup tepi atas kotak. Hitbox di up() diselaraskan (y150–260).
+    const pulse=1+Math.sin(P.t*3)*.03;
+    g.save();g.translate(W/2,205);g.scale(pulse,pulse);g.translate(-W/2,-205);
+    rr(W/2-160,165,320,80,20,'#8a5a33',null);rr(W/2-138,178,276,54,14,'#5d3c1e',null);
+    // v57-logicfix3: teks kotak digambar fillText langsung, BUKAN tx() — wrapper tx v45
+    // mengonversi warna terang (lum>.66) menjadi tinta gelap bila onDark(x,y) gagal
+    // mengenali rect kotak ini, sehingga teks di atas cokelat tua nyaris tak terlihat.
+    g.save();g.textAlign='center';g.textBaseline='middle';
+    g.font='800 16px "NunitoK","Trebuchet MS",sans-serif';g.fillStyle='#ffe27a';g.fillText('KOTAK JAWABAN',W/2,196);
+    g.font='800 13px "NunitoK","Trebuchet MS",sans-serif';g.fillStyle='#ffffff';g.fillText('seret atau ketuk kartu ke sini',W/2,220);
+    g.restore();
+    g.restore();
+    // teks kartu: bungkus maks 2 baris diukur dengan font AKTUAL yang menggambar (NunitoK via
+    // setter v53). Dulu hanya mengecilkan font dgn metrik Trebuchet → teks panjang tetap luber
+    // melewati tepi kartu (mis. "Pertama tempat anak tumbuh dan belajar").
+    const lines52=(text,maxW)=>{
+     let z=16;const fits=(zz)=>{g.save();g.font='800 '+zz+'px "NunitoK","Trebuchet MS",sans-serif';
+      const words=String(text).split(' '),ls=[];let cur='';
+      for(const wd of words){const t=cur?cur+' '+wd:wd;if(g.measureText(t).width<=maxW||!cur)cur=t;else{ls.push(cur);cur=wd}}
+      if(cur)ls.push(cur);g.restore();return ls};
+     let ls=fits(z);while(ls.length>2&&z>10){z--;ls=fits(z)}
+     if(ls.length>2)ls=[ls[0],ls.slice(1).join(' ')];
+     return{ls,z};
+    };
+    P.cards.forEach(cd=>{
+     if(!cd.drag){cd.x+=(cd.hx-cd.x)*Math.min(1,dt*10);cd.y+=(cd.hy-cd.y)*Math.min(1,dt*10)}
+     const w=cd.text.length>10?196:168,h=72,x=cd.x-w/2,y=cd.drag?cd.y-h/2-26:cd.y-h/2+bob0(cd);
+     // bayangan + kartu kertas
+     rr(x+3,y+4,w,h,14,'#33200f',null);rr(x,y,w,h,14,'#fff6e2',null);
+     const iconX=gi<2;
+     if(iconX)tx(emo52(cd.text),x+26,y+h/2,28,'#20233a'); // v57-logicfix: ikon emoji (sering 🍎) hanya TK; SD+ kartu teks murni
+     const{ls,z}=lines52(cd.text,w-(iconX?52:28));
+     const cx=iconX?x+52+(w-52)/2:x+w/2;
+     ls.forEach((ln,k)=>tx(ln,cx,y+h/2+(k-(ls.length-1)/2)*19,z,'#20233a'));
+    });
+    tx('Ronde '+(P.round+1)+'/3',W/2,415,16,'#ffe27a');
+   },
   down(p){
    if(!P||done)return;
    if(P.mode==='collect'){
@@ -248,9 +276,9 @@
     // v57-fix: ketukan pada kartu = langsung coba jawaban (tidak wajib menyeret jauh ke atas);
     // kotak jatuhnya juga diperlebar toleransinya
     const tapped=Math.hypot(p.x-(d.sx??p.x),p.y-(d.sy??p.y))<16;
-    const inBox=tapped||(p.x>W/2-190&&p.x<W/2+190&&p.y>98&&p.y<240);
+     const inBox=tapped||(p.x>W/2-190&&p.x<W/2+190&&p.y>150&&p.y<262); // selaras kotak y165–245 (v57-logicfix2)
     if(inBox&&d.correct){
-     P.round++;puff(W/2,168,'#7dff9a',16);tone(620,.16,'sine',.15);buzz(16);
+      P.round++;puff(W/2,205,'#7dff9a',16);tone(620,.16,'sine',.15);buzz(16);
      if(P.round>=3){say('Tiga ronde selesai. Kamu hebat!',4);win()}
      else this.deal52();
     }else if(inBox){fail('Bukan kartu itu. Seret kartu yang lain.');tone(170,.14,'sawtooth',.09);buzz([20,20])}

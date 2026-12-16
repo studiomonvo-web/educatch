@@ -104,7 +104,7 @@ function pillHUD(x,y,w,h,kind,text){ // pill flat ala referensi: kuning utk bint
  const tw=g.measureText(String(text)).width,avail=w-h*1.15;
  if(tw>avail&&avail>10){fz=Math.max(10,Math.floor(fz*avail/tw));g.font='700 '+fz+'px "FredokaK","Trebuchet MS",sans-serif'}
  g.fillText(String(text),x+h*.62+(w-h*1.15)/2,y+h/2+1);
- if(kind==='star')star46(x+h*.52,y+h/2,h*.58,true);else{g.save();g.translate(x+h*.52,y+h/2);const isz=h*.62;g.drawImage(spr(12),-isz/2,-isz/2,isz,isz);g.restore()}}
+  if(kind==='star')star46(x+h*.5,y+h/2,h*.34,true);else{g.save();g.translate(x+h*.52,y+h/2);const isz=h*.62;g.drawImage(spr(12),-isz/2,-isz/2,isz,isz);g.restore()}} // v57-logicfix2: HW.star menggambar di luar radius nominalnya — bintang diperkecil kuat agar tidak keluar pill / nabrak tombol speaker
 function banner(cx,cy,text,sub,col){const ch=cv.height,bh=ch*.088;let z=fitZ(text,bh*.56,cv.width*.34,700);g.font='700 '+Math.round(z*1.04)+'px '+F46;const tw=Math.max(g.measureText(text).width+bh*1.3,ch*.42),x=cx-tw/2,y=cy-bh/2,lw=Math.max(2.5,ch*.0055);
  const _bim=BTN46[col==='#ffb020'?'banner_amber':col==='#7b5cff'?'banner_purple':col==='#2fb5e8'?'banner_blue':'banner_red'];
  if(ok46(_bim)){const TW=tw/.7414,TH=bh/.7684;g.drawImage(_bim,cx-TW/2,cy-TH/2,TW,TH)}
