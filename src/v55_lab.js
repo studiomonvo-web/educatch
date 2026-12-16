@@ -28,7 +28,7 @@
  M.prism55={land:1,
   init(){const k=L.k||0,ids=[0,2,4,6].sort(()=>Math.random()-.5).slice(0,2+k).sort((a,b)=>a-b),fy0=R(175,275);
    const ang=(fy,c)=>(fy-225)*.0035+(c-3)*.07;
-   PR={fy:fy0>225?100:350,fy0,ids,ang,fl:ids.map(c=>({c,y:225+Math.tan(ang(fy0,c))*350,lit:0})),drag:false,all:0,tol:k===2?10:14}},
+   PR={fy:fy0>225?100:350,fy0,ids,ang,fl:ids.map(c=>({c,y:225+Math.tan(ang(fy0,c))*350,lit:0})),drag:false,all:0,mv:0,tol:k===2?10:14}},
   draw(dt){const s=PR;hills('#d7f0cf','#eaf8df');goal();
    const a=Math.atan2(225-s.fy,260),sx=70+Math.cos(a)*52,sy=s.fy+Math.sin(a)*52;
    // sinar masuk
@@ -50,8 +50,8 @@
     g.setLineDash([5,4]);g.strokeStyle=RB[f.c];g.lineWidth=3;g.beginPath();g.arc(0,0,28,0,7);g.stroke();g.setLineDash([]);
     for(let i=0;i<6;i++){g.rotate(Math.PI/3);g.fillStyle=f.lit>.5?RB[f.c]:'#e4e0d6';g.strokeStyle=INK;g.lineWidth=2;g.beginPath();g.arc(15,0,11*(1+f.lit*.15),0,7);g.fill();g.stroke()}
     g.fillStyle=f.lit>.5?'#fff3a0':'#cfc8b8';g.beginPath();g.arc(0,0,9,0,7);g.fill();g.stroke();g.restore()});
-   s.all=all?s.all+dt:0;if(s.all>.7&&!done)win()},
-  down(p){const s=PR;if(Math.abs(p.x-70)<90&&Math.abs(p.y-s.fy)<60){s.drag=true;s.fy=cl(p.y,90,380)}},
+   s.all=all?s.all+dt:0;if(s.all>.7&&s.mv&&!done)win() /*mv: menang hanya setelah pemain menyeret senter*/},
+  down(p){const s=PR;if(Math.abs(p.x-70)<90&&Math.abs(p.y-s.fy)<60){s.drag=true;s.mv=1;s.fy=cl(p.y,90,380)}},
   move(p){if(PR.drag)PR.fy=cl(p.y,90,380)},
   up(){if(PR.drag&&!done)say('Geser pelan-pelan sampai warnanya pas!');PR.drag=false}};
  for(let k=0;k<3;k++)add('prism55',k,['Pelangi dari Prisma','Pelangi dari Prisma 2','Pelangi Ahli'][k],'Geser senter sampai warna sinar kena bunga yang sama','Prisma memecah cahaya putih menjadi warna pelangi');
@@ -163,7 +163,7 @@
   init(){const k=L.k||0,n=1+k,E=['\u{1F41F}','\u2B50','\u{1F33B}'];IC={lamp:{x:130,y:150,d:0},b:[...Array(n)].map((_,i)=>({x:n===1?400:200+i*200,y:300,m:0,e:E[i],done:0})),tm:0}},
   draw(dt){const s=IC;s.tm+=dt;hills('#d7f0cf','#eaf8df');goal();
    g.fillStyle='#e9d9b8';g.fillRect(0,330,W,H-330);g.strokeStyle='#c9b48a';g.lineWidth=3;g.beginPath();g.moveTo(0,330);g.lineTo(W,330);g.stroke();
-   let all=1;s.b.forEach(b=>{const d=Math.hypot(s.lamp.x-b.x,s.lamp.y-(b.y-60));if(!b.done){b.m=Math.min(1,b.m+dt*.2*Math.max(0,1-d/260));if(b.m>=1){b.done=1;puff(b.x,b.y-40,'#7ec8f0',14);tone(660,.3,'sine',.25)}}if(!b.done)all=0;
+   let all=1;s.b.forEach(b=>{const d=Math.hypot(s.lamp.x-b.x,s.lamp.y-(b.y-60));if(!b.done){b.m=Math.min(1,b.m+(s.lamp.d?dt:0)*.2*Math.max(0,1-d/260)) /*es mencair hanya saat lampu dipegang*/;if(b.m>=1){b.done=1;puff(b.x,b.y-40,'#7ec8f0',14);tone(660,.3,'sine',.25)}}if(!b.done)all=0;
     const bw=190,bh=150*(1-b.m*.9),w2=bw*(1-b.m*.2);g.save();g.fillStyle='rgba(120,200,250,.45)';g.beginPath();g.ellipse(b.x,331,60+b.m*90,10+b.m*10,0,0,7);g.fill();
     const fy=b.done?331-30-Math.abs(Math.sin(s.tm*6))*24:331-bh*.45;emo(b.e,b.x,fy,54);
     if(!b.done){g.fillStyle='rgba(175,225,255,'+(.75-b.m*.3)+')';g.strokeStyle='#5aa8d8';g.lineWidth=4;g.beginPath();g.roundRect(b.x-w2/2,331-bh,w2,bh,18);g.fill();g.stroke();g.fillStyle='rgba(255,255,255,.55)';g.beginPath();g.roundRect(b.x-w2/2+12,331-bh+10,14,bh*.5,7);g.fill();
@@ -183,7 +183,7 @@
  M.shadow55={land:1,
   init(){const k=L.k||0,lx0=R(50,210),ly0=R(120,330),ox=330,wall=720,h0=80,yo=225;
    const pr=(lx,ly,y)=>ly+(y-ly)*(wall-lx)/(ox-lx);
-   SH={lx:lx0>130?60:230,ly:lx0>130?340:100,lx0,ly0,ox,wall,h0,yo,pr,tt:pr(lx0,ly0,yo-h0/2),tb:pr(lx0,ly0,yo+h0/2),d:0,hold:0,tol:k===2?9:13}},
+   SH={lx:lx0>130?60:230,ly:lx0>130?340:100,lx0,ly0,ox,wall,h0,yo,pr,tt:pr(lx0,ly0,yo-h0/2),tb:pr(lx0,ly0,yo+h0/2),d:0,hold:0,mv:0,tol:k===2?9:13}},
   draw(dt){const s=SH;hills('#d7f0cf','#eaf8df');goal();
    g.fillStyle='#e9d9b8';g.fillRect(s.wall,0,14,H);g.strokeStyle=INK;g.lineWidth=3;g.strokeRect(s.wall,-3,14,H+6);
    const top=s.pr(s.lx,s.ly,s.yo-s.h0/2),bot=s.pr(s.lx,s.ly,s.yo+s.h0/2),okT=Math.abs(top-s.tt)<s.tol,okB=Math.abs(bot-s.tt-(s.tb-s.tt))<s.tol;
@@ -198,8 +198,8 @@
    emo('\u{1F333}',s.ox,s.yo,s.h0*1.05);
    sunDraw(s.lx,s.ly,22,T*1.5);
    if(!s.d&&!done)tx('Seret lampunya!',s.lx,s.ly-48,16,'#fff');
-   if(okT&&okB){s.hold+=dt;if(s.hold>.8&&!done){puff(s.wall-20,(top+bot)/2,'#2fcf6e',14);tone(880,.3,'sine',.3);win()}}else s.hold=0},
-  down(p){const s=SH;if(Math.hypot(p.x-s.lx,p.y-s.ly)<70)s.d=1},
+   if(okT&&okB&&s.mv){s.hold+=dt;if(s.hold>.8&&!done){puff(s.wall-20,(top+bot)/2,'#2fcf6e',14);tone(880,.3,'sine',.3);win()}}else s.hold=0},
+  down(p){const s=SH;if(Math.hypot(p.x-s.lx,p.y-s.ly)<70){s.d=1;s.mv=1}},
   move(p){const s=SH;if(s.d){s.lx=cl(p.x,40,285);s.ly=cl(p.y,70,400)}},
   up(){const s=SH;if(s.d&&!done)say('Dekat lampu = bayangan besar. Jauh = kecil!');s.d=0}};
  for(let k=0;k<3;k++)add('shadow55',k,['Main Bayangan','Main Bayangan 2','Main Bayangan Ahli'][k],'Geser lampu sampai bayangan pas di kotak hijau','Makin dekat lampu ke benda, makin besar bayangannya');

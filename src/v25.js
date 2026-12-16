@@ -150,7 +150,11 @@ M.v25func = {
     const txv = pick([-3, -2, 2, 3]);
     const at = [.5, 1, 1.5, 2][(li + gi) % 4];
     const ct = [-3, -2, 0, 1, 2][(li * 2 + gi) % 5];
-    G25 = { a: 1, c: 0, tx: txv, ty: at * txv * txv + ct, dr: '' }; L.S = G25;
+    let a0 = 1, c0 = 0, tries = 0; // titik awal SELALU belum terpecahkan (jangan sampai kurva awal kebetulan melewati bintang)
+    do { a0 = Math.round((.2 + Math.random() * 2.2) * 10) / 10; c0 = Math.round((-4 + Math.random() * 8) * 2) / 2; tries++; }
+    while (Math.abs(a0 * txv * txv + c0 - (at * txv * txv + ct)) < .6 && tries < 40);
+    if (Math.abs(a0 * txv * txv + c0 - (at * txv * txv + ct)) < .6) { a0 = Math.max(.2, at - .7); c0 = ct; }
+    G25 = { a: a0, c: c0, tx: txv, ty: at * txv * txv + ct, dr: '' }; L.S = G25;
     L.p = 'Atur a dan c agar kurva melewati bintang';
   },
   draw() {
